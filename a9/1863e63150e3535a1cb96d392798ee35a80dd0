@@ -1,0 +1,91 @@
+.本机/云端交接/film/.script_control.py
+  s_5c8230dec889aa::t_67272a80554834 1-9
+.本机/云端交接/film/1213-210940-loop.result
+  s_5c8230dec889aa::t_826f7241e2c1d2 1-28
+.本机/云端交接/film/after-1213-210940-loop.json
+  s_2519db89a6a204::t_04db2e62fd071a 1-19
+.本机/云端交接/film/asset-check-1213-211552-57636.json
+  s_2519db89a6a204::t_cbd2019f0e611f 1-19
+.本机/云端交接/film/asset-check-1213-213705-50153.json
+  s_386abe0f7167c9::t_88045347632666 1-19
+.本机/云端交接/film/asset-check-1213-214212-50281.json
+  s_386abe0f7167c9::t_8544d7305ce7d8 1-19
+.本机/云端交接/film/assets.py
+  s_5c8230dec889aa::t_da8d8710e42745 1-98
+.本机/云端交接/film/backstage.xml
+  s_2519db89a6a204::t_c4c7e4c466a3a2 1-19
+.本机/云端交接/film/before-1213-210940-loop.json
+  s_2519db89a6a204::t_ed6b3dd1f3ea98 1-19
+.本机/云端交接/film/deliver.py
+  s_2519db89a6a204::t_6f05452083ac40 1-250
+.本机/云端交接/film/ear.xml
+  s_2519db89a6a204::t_0101f881463459 1-9
+.本机/云端交接/film/eyes.xml
+  s_5c8230dec889aa::t_2ec540e1b82b37 1-7
+.本机/云端交接/film/first.xml
+  s_2519db89a6a204::t_c3ad0109f199ec 1-5
+.本机/云端交接/film/hero.xml
+  s_2519db89a6a204::t_7ace03e7160565 1-9
+.本机/云端交接/film/hook.xml
+  s_2519db89a6a204::t_73fda0884fc62d 1-3
+.本机/云端交接/film/indexlinks.py
+  s_5c8230dec889aa::t_4cac224e3901ee 1-60
+.本机/云端交接/film/kit1.xml
+  s_5c8230dec889aa::t_d51f0e5096ef9f 1-6
+.本机/云端交接/film/kit2.xml
+  s_5c8230dec889aa::t_63daf2db1c2b6e 1-9
+.本机/云端交接/film/kit4.xml
+  s_386abe0f7167c9::t_58ea4ebe8178ab 1-5
+.本机/云端交接/film/landscape.xml
+  s_2519db89a6a204::t_484796371efab4 1-3
+.本机/云端交接/film/legacy.xml
+  s_2519db89a6a204::t_4c3f7a21307b37 1-10
+.本机/云端交接/film/loop.py
+  s_5c8230dec889aa::t_95eb782b085640 1-38
+.本机/云端交接/film/loop.xml
+  s_2519db89a6a204::t_a50d9bb005f7c9 1-6
+.本机/云端交接/film/making.xml
+  s_5c8230dec889aa::t_775e4384ada4c0 1-15
+.本机/云端交接/film/mobile.xml
+  s_2519db89a6a204::t_d453031a0c72de 1-11
+.本机/云端交接/film/orbit.xml
+  s_2519db89a6a204::t_13e3cecefa0018 1-4
+.本机/云端交接/film/pair.xml
+  s_5c8230dec889aa::t_88e58962b2c37f 1-6
+.本机/云端交接/film/phone.xml
+  s_2519db89a6a204::t_ef968afaecf0b9 1-5
+.本机/云端交接/film/pocket.xml
+  s_2519db89a6a204::t_bed9960c93c759 1-3
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.56-trip",
+  "base_commit_sha": "a91863e63150e3535a1cb96d392798ee35a80dd0",
+  "prompts": {},
+  "sessions": {
+    "s_2519db89a6a204": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f7b-325e-77e3-aae6-f3dbdd94a87c",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "MingfeiJi <67701820+MingfeiJi@users.noreply.github.com>"
+    },
+    "s_386abe0f7167c9": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a9b-8a65-7011-9c08-0d60177f8e10",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "MingfeiJi <67701820+MingfeiJi@users.noreply.github.com>"
+    },
+    "s_5c8230dec889aa": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26ae5-ec7c-70a2-8919-e44a73cb466f",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "MingfeiJi <67701820+MingfeiJi@users.noreply.github.com>"
+    }
+  }
+}
