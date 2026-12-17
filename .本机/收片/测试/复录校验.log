@@ -1,0 +1,8 @@
+街景精绘.mp4 129 亮度、对比度、帧差下限 112.20389 56.401073 7.857222 剪接点 []
+重录.mp4 1170 亮度、对比度、帧差下限 5.802292 2.1312835 1.3186805 剪接点 [222, 240, 291, 351, 492, 670, 809, 1011]
+Traceback (most recent call last):
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/touraudit.py", line 33, in <module>
+    verify(wide,129);verify(whole,1170)
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/touraudit.py", line 20, in verify
+    assert min(quality.std(axis=1))>6 and min(steps)>.03
+AssertionError

@@ -1,0 +1,36 @@
+竖屏 画格完整
+Sun Dec 13 18:41:05 2026 python3 teaser.py --vertical
+已处理 120 帧
+已处理 240 帧
+已处理 360 帧
+合成 360 帧
+preview.mp4 48.13 MB [('h264', '15.000000'), ('aac', '15.000000')]
+Sun Dec 13 18:41:58 2026 python3 补拍预告核对.py --vertical
+['花过虹桥-十五秒竖屏.mp4', 50472727, 1080, 1920, 360, 24, 15.0, '48000', 2, -12.7, -2.0, 29.82, 0, 0, '']
+{'电影': '花过虹桥-十五秒竖屏.mp4', '尺寸': [1080, 1920], '画格': 360, '镜内帧段': [25, 40], '补拍前相邻亮度变化的二阶差分中位': 7.2194, '补拍后相邻亮度变化的二阶差分中位': 1.729, '其余镜头亮度绝对差均值': 0.0795, '其他镜头最大帧差': 0.306, '文件SHA256': 'c98a34ee6fe27803d87ce224eaf386b9653de59af1ca71703ecfa60d6d2a9ec9'}
+Sun Dec 13 18:42:08 2026 python3 解说底片.py 竖屏
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/制作/解说底片.py", line 12, in <module>
+    from interlude import new,ring,f,env,np,write,wav,S,F
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/制作/interlude.py", line 2, in <module>
+    from mix import wav,H,S,F,db,join,signal
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/制作/mix.py", line 3, in <module>
+    from scipy import signal,ndimage
+ModuleNotFoundError: No module named 'scipy'
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/接片.py", line 138, in <module>
+    release(key)
+    ~~~~~~~^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/接片.py", line 78, in release
+    go('解说底片.py',side)
+    ~~^^^^^^^^^^^^^^^^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/接片.py", line 15, in go
+    def go(*a):call(D,'python3',*a)
+               ~~~~^^^^^^^^^^^^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/接片.py", line 14, in call
+    sp.run(args,cwd=where,check=True,env=dict(os.environ,**(env or {})))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.3_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '('python3', '解说底片.py', '竖屏')' returned non-zero exit status 1.

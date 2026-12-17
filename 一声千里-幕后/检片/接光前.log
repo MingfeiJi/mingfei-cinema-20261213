@@ -1,0 +1,6 @@
+已归档 这一枝不卖
+已归档 第三声从哪儿来
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/接光前.py", line 22, in <module>
+    assert len(x)==len(y)==399
+AssertionError

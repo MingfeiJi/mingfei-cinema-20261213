@@ -1,0 +1,21 @@
+{
+ "片名": "花过虹桥-竖屏.mp4",
+ "文件字节": 201899272,
+ "帧": 2160,
+ "视频": [
+  "h264",
+  "24/1",
+  1080,
+  1920,
+  "yuv420p",
+  "bt709",
+  "90.000000"
+ ],
+ "声音": [
+  "aac",
+  "90.000000",
+  "48000",
+  2
+ ],
+ "响度": "Integrated loudness:\n    I:         -15.0 LUFS\n    Threshold: -25.7 LUFS\n\n  Loudness range:\n    LRA:        10.4 LU\n    Threshold: -35.6 LUFS\n    LRA low:   -22.4 LUFS\n    LRA high:  -12.0 LUFS\n\n  True peak:\n    Peak:       -1.8 dBFS"
+}

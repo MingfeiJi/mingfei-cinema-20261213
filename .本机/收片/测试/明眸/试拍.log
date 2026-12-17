@@ -1,0 +1,35 @@
+00:02.688  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/23-夜问.blend"
+场景 竖屏23 [64, 65, 66, 71] True
+00:08.188  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏23/_00064.png'
+计时 竖屏23 64 (463, 644, 930, 818) 5.208
+00:13.053  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏23/_00065.png'
+计时 竖屏23 65 (465, 641, 925, 815) 4.876
+00:16.751  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏23/_00066.png'
+计时 竖屏23 66 (466, 639, 919, 812) 3.674
+00:19.912  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏23/_00071.png'
+计时 竖屏23 71 (465, 634, 887, 804) 3.175
+00:19.940  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/11-不答.blend"
+场景 竖屏11 [3, 28, 49, 80] True
+00:24.477  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏11/_00003.png'
+计时 竖屏11 3 (326, 930, 727, 1090) 4.332
+00:28.948  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏11/_00028.png'
+计时 竖屏11 28 (439, 823, 819, 991) 4.421
+00:32.074  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏11/_00049.png'
+计时 竖屏11 49 (464, 748, 813, 903) 3.13
+00:36.521  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏11/_00080.png'
+计时 竖屏11 80 (433, 749, 750, 897) 4.454
+00:36.550  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/09-分花.blend"
+场景 横屏09 [73] True
+00:40.138  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/横屏09/_00073.png'
+计时 横屏09 73 (953, 157, 1225, 310) 3.304
+00:40.151  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/15-听见了.blend"
+场景 横屏15 [8] True
+00:43.167  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/横屏15/_00008.png'
+计时 横屏15 8 (687, 443, 1050, 588) 2.813
+00:43.181  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/08-春来.blend"
+场景 竖屏08 [67] True
+00:47.043  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/眼光/竖屏08/_00067.png'
+计时 竖屏08 67 (266, 773, 425, 882) 3.416
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

@@ -1,0 +1,23 @@
+横屏预告.json 10 360
+NEXT 23-夜问 2026-12-13 06:53:41
+00:04.577  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/23-夜问.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/23-夜问.blend 842 True 22 1 missing []
+01:08.327  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/23-夜问/_00004.png'
+RENDER 4 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/23-夜问/_00004.png 63.478
+FINISHED 23-夜问 63.77
+NEXT 22-汴京月 2026-12-13 06:54:45
+01:08.357  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/22-汴京月.blend 5885 True 22 1 missing []
+01:55.728  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/22-汴京月/_00110.png'
+RENDER 110 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/22-汴京月/_00110.png 46.634
+FINISHED 22-汴京月 47.88
+NEXT 26-送你啦 2026-12-13 06:55:33
+01:56.316  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/镜头/26-送你啦.blend 844 True 19 1 missing []
+02:53.558  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/帧/26-送你啦/_00040.png 55.902
+FINISHED 26-送你啦 57.33
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit
+原生 3840 × 2160 画格已核对 3

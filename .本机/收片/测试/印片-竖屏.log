@@ -1,0 +1,93 @@
+竖屏 画格完整
+Sun Dec 13 19:12:29 2026 python3 finalcut.py --vertical
+已处理 120 帧
+已处理 240 帧
+已处理 360 帧
+已处理 480 帧
+已处理 600 帧
+已处理 720 帧
+已处理 840 帧
+已处理 960 帧
+已处理 1080 帧
+已处理 1200 帧
+已处理 1320 帧
+已处理 1440 帧
+已处理 1560 帧
+已处理 1680 帧
+已处理 1800 帧
+已处理 1920 帧
+已处理 2040 帧
+已处理 2160 帧
+合成 2160 帧
+花过虹桥-竖屏.mp4 192.48 MB [('h264', '90.000000'), ('aac', '90.000000')]
+花过虹桥-竖屏-无歌词.mp4 193.45 MB [('h264', '90.000000'), ('aac', '90.000000')]
+Sun Dec 13 19:15:24 2026 python3 finalcut.py --single --vertical --from-frame 1224 --name 花过虹桥-竖屏副歌
+已处理 120 帧
+已处理 240 帧
+已处理 360 帧
+已处理 480 帧
+已处理 600 帧
+已处理 720 帧
+已处理 840 帧
+合成 936 帧
+花过虹桥-竖屏副歌.mp4 92.38 MB [('h264', '39.000000'), ('aac', '39.000000')]
+Sun Dec 13 19:16:17 2026 python3 audit.py /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/成片/花过虹桥-竖屏副歌.mp4 1224 2160
+花过虹桥-竖屏副歌 936 复看 4 1225突变 2157近纯色 2158近纯色 2159近纯色
+Integrated loudness: I: -13.4 LUFS Threshold: -24.1 LUFS Loudness range: LRA: 10.8 LU Threshold: -34.0 LUFS LRA low: -22.5 LUFS LRA high: -11.7 LUFS True peak: Peak: -1.9 dBFS
+Sun Dec 13 19:16:23 2026 python3 splitshots.py --vertical
+/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/剪辑/竖屏镜头 27 段已校验
+Sun Dec 13 19:16:26 2026 python3 逐段比对.py --vertical
+竖屏 与无歌词版逐帧相同 27 2160
+Sun Dec 13 19:17:02 2026 python3 audit.py /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/成片/花过虹桥-竖屏.mp4
+花过虹桥-竖屏 2160 复看 4 169突变 2157近纯色 2158近纯色 2159近纯色
+Integrated loudness: I: -15.0 LUFS Threshold: -25.7 LUFS Loudness range: LRA: 10.4 LU Threshold: -35.6 LUFS LRA low: -22.4 LUFS LRA high: -12.0 LUFS True peak: Peak: -1.8 dBFS
+Sun Dec 13 19:17:16 2026 python3 audit.py /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/成片/花过虹桥-竖屏-无歌词.mp4
+花过虹桥-竖屏-无歌词 2160 复看 4 169突变 2157近纯色 2158近纯色 2159近纯色
+Integrated loudness: I: -15.0 LUFS Threshold: -25.7 LUFS Loudness range: LRA: 10.4 LU Threshold: -35.6 LUFS LRA low: -22.4 LUFS LRA high: -12.0 LUFS True peak: Peak: -1.8 dBFS
+Sun Dec 13 19:17:29 2026 python3 -c from audit import inspectcast;inspectcast(True)
+PNG已解码 01-灯下海棠 76
+PNG已解码 02-画里有船 92
+PNG已解码 03-汴河醒来 92
+PNG已解码 04-歇拍 78
+PNG已解码 05-天亮啦 118
+PNG已解码 06-半篓春风 56
+PNG已解码 07-早茶 69
+PNG已解码 08-春来 72
+PNG已解码 09-分花 76
+PNG已解码 10-簪花 61
+PNG已解码 11-不答 89
+PNG已解码 12-桨声 71
+PNG已解码 13-循声 59
+PNG已解码 14-信号 57
+PNG已解码 15-听见了 73
+PNG已解码 16-落桅 85
+PNG已解码 17-花过虹桥 121
+PNG已解码 18-桥上人 75
+PNG已解码 19-相认 66
+PNG已解码 20-入水 60
+PNG已解码 21-千盏 74
+PNG已解码 22-汴京月 140
+PNG已解码 23-夜问 82
+PNG已解码 24-几文钱 67
+PNG已解码 25-不卖 88
+PNG已解码 26-送你啦 79
+PNG已解码 27-花落画心 84
+竖帧序列 2160 复看 0 
+核验 花过虹桥-竖屏.mp4 2160 201831679 9e30ceebd7e10
+核验 花过虹桥-竖屏-无歌词.mp4 2160 202846211 9e56a0f208a99
+核验 花过虹桥-竖屏副歌.mp4 936 96868373 f89e47962a5f7
+收片完成 竖屏 Sun Dec 13 19:17:54 2026
+Sun Dec 13 19:17:54 2026 python3 人物特写.py
+完成片段 0 37
+完成片段 37 100
+完成片段 137 57
+完成片段 194 144
+完成片段 338 66
+完成片段 404 55
+完成片段 459 75
+完成片段 534 45
+完成片段 579 57
+花娘造型待检.mp4 65.81 MB [('h264', '26.500000'), ('aac', '26.500000')]
+已另存 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/成片/画里卖花人-近看-20261213-191754-429785.mp4
+核验 花娘-从首版到银幕.mp4 636 69008526 260046dab26cb
+收片完成 人物篇 Sun Dec 13 19:18:24 2026

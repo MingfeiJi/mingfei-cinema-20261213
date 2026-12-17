@@ -1,0 +1,111 @@
+[
+ {
+  "key": 17,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.371,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/17-花过虹桥"
+ },
+ {
+  "key": 18,
+  "samples": 17,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.302,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/18-桥上人"
+ },
+ {
+  "key": 19,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.386,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/19-相认"
+ },
+ {
+  "key": 20,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.324,
+  "upright": true,
+  "folder": "竖帧/20-入水"
+ },
+ {
+  "key": 21,
+  "samples": 17,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.286,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/21-千盏"
+ },
+ {
+  "key": 22,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.357,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/22-汴京月"
+ },
+ {
+  "key": 23,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.276,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/23-夜问"
+ },
+ {
+  "key": 24,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.31,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/24-几文钱"
+ },
+ {
+  "key": 25,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.051,
+  "blur": 0.25,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/25-不卖"
+ },
+ {
+  "key": 26,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.051,
+  "blur": 0.33,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/26-送你啦"
+ },
+ {
+  "key": 27,
+  "blur": 0.313,
+  "samples": 12,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/27-花落画心",
+  "min_samples": 5
+ }
+]

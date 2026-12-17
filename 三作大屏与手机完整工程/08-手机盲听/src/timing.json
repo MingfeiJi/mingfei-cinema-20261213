@@ -1,0 +1,446 @@
+{
+ "width": 1080,
+ "height": 1920,
+ "FPS": 30,
+ "sampleRate": 44100,
+ "frames": 641,
+ "cuts": [
+  {
+   "name": "listen",
+   "frame": 0,
+   "bank": "original",
+   "first": 0,
+   "last": 9,
+   "start": 0.106,
+   "end": 4.024789115646259,
+   "fadeIn": 0.022,
+   "fadeOut": 0.124,
+   "level": 1,
+   "events": [
+    {
+     "index": 0,
+     "at": 0.18733333333333335,
+     "source": 0.29333333333333333,
+     "pitch": 69,
+     "hz": 441.08670339190166,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 1,
+     "at": 0.5165850340136054,
+     "source": 0.6225850340136054,
+     "pitch": 72,
+     "hz": 524.5673842594925,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 2,
+     "at": 0.8338639455782314,
+     "source": 0.9398639455782314,
+     "pitch": 76,
+     "hz": 660.6309452644745,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 3,
+     "at": 1.1331836734693876,
+     "source": 1.2391836734693877,
+     "pitch": 79,
+     "hz": 785.6515371389255,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 4,
+     "at": 1.7677414965986396,
+     "source": 1.8737414965986396,
+     "pitch": 76,
+     "hz": 660.8235453077759,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 5,
+     "at": 2.102979591836735,
+     "source": 2.208979591836735,
+     "pitch": 77,
+     "hz": 699.8005684257325,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 6,
+     "at": 2.6896462585034016,
+     "source": 2.7956462585034014,
+     "pitch": 76,
+     "hz": 660.8853858279957,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 7,
+     "at": 3.012911564625851,
+     "source": 3.1189115646258507,
+     "pitch": 74,
+     "hz": 589.0131227030449,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 8,
+     "at": 3.3421632653061226,
+     "source": 3.4481632653061225,
+     "pitch": 72,
+     "hz": 524.3118830017643,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 9,
+     "at": 3.617537414965987,
+     "source": 3.723537414965987,
+     "pitch": 69,
+     "hz": 441.21937953322936,
+     "hidden": false,
+     "wrong": false
+    }
+   ]
+  },
+  {
+   "name": "mask",
+   "frame": 128,
+   "bank": "take",
+   "first": 0,
+   "last": 9,
+   "start": 0.106,
+   "end": 4.024789115646259,
+   "fadeIn": 0.022,
+   "fadeOut": 0.124,
+   "level": 1,
+   "events": [
+    {
+     "index": 0,
+     "at": 4.454,
+     "source": 0.29333333333333333,
+     "pitch": 69,
+     "hz": 441.08670313530797,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 1,
+     "at": 4.783251700680272,
+     "source": 0.6225850340136054,
+     "pitch": 72,
+     "hz": 524.567384094957,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 2,
+     "at": 5.100530612244898,
+     "source": 0.9398639455782314,
+     "pitch": 76,
+     "hz": 660.6309459055071,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 3,
+     "at": 5.399850340136054,
+     "source": 1.2391836734693877,
+     "pitch": 79,
+     "hz": 785.6515367771298,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 4,
+     "at": 6.034408163265306,
+     "source": 1.8737414965986396,
+     "pitch": 76,
+     "hz": 660.8235449121332,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 5,
+     "at": 6.363659863945578,
+     "source": 2.2029931972789116,
+     "pitch": 75,
+     "hz": 623.4191549067486,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 6,
+     "at": 6.956312925170068,
+     "source": 2.7956462585034014,
+     "pitch": 76,
+     "hz": 660.7409653584185,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 7,
+     "at": 7.2795782312925175,
+     "source": 3.1189115646258507,
+     "pitch": 74,
+     "hz": 588.9068872680284,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 8,
+     "at": 7.608829931972789,
+     "source": 3.4481632653061225,
+     "pitch": 72,
+     "hz": 524.3101104335523,
+     "hidden": true,
+     "wrong": false
+    },
+    {
+     "index": 9,
+     "at": 7.884204081632653,
+     "source": 3.723537414965987,
+     "pitch": 69,
+     "hz": 441.2201465010883,
+     "hidden": true,
+     "wrong": false
+    }
+   ]
+  },
+  {
+   "name": "singleGood",
+   "frame": 282,
+   "bank": "original",
+   "first": 5,
+   "last": 5,
+   "start": 2.176979591836735,
+   "end": 2.770979591836735,
+   "fadeIn": 0.017,
+   "fadeOut": 0.223,
+   "level": 0.88,
+   "events": [
+    {
+     "index": 5,
+     "at": 9.432,
+     "source": 2.208979591836735,
+     "pitch": 77,
+     "hz": 699.8005684257325,
+     "hidden": false,
+     "wrong": false
+    }
+   ]
+  },
+  {
+   "name": "singleBad",
+   "frame": 314,
+   "bank": "take",
+   "first": 5,
+   "last": 5,
+   "start": 2.1709931972789116,
+   "end": 2.764993197278912,
+   "fadeIn": 0.017,
+   "fadeOut": 0.223,
+   "level": 0.88,
+   "events": [
+    {
+     "index": 5,
+     "at": 10.498666666666669,
+     "source": 2.2029931972789116,
+     "pitch": 75,
+     "hz": 623.4191549067486,
+     "hidden": false,
+     "wrong": true
+    }
+   ]
+  },
+  {
+   "name": "compareGood",
+   "frame": 350,
+   "bank": "original",
+   "first": 3,
+   "last": 9,
+   "start": 1.1421836734693878,
+   "end": 4.024789115646259,
+   "fadeIn": 0.057,
+   "fadeOut": 0.124,
+   "level": 1,
+   "events": [
+    {
+     "index": 3,
+     "at": 11.763666666666666,
+     "source": 1.2391836734693877,
+     "pitch": 79,
+     "hz": 785.6515371389255,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 4,
+     "at": 12.398224489795918,
+     "source": 1.8737414965986396,
+     "pitch": 76,
+     "hz": 660.8235453077759,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 5,
+     "at": 12.733462585034014,
+     "source": 2.208979591836735,
+     "pitch": 77,
+     "hz": 699.8005684257325,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 6,
+     "at": 13.32012925170068,
+     "source": 2.7956462585034014,
+     "pitch": 76,
+     "hz": 660.8853858279957,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 7,
+     "at": 13.643394557823129,
+     "source": 3.1189115646258507,
+     "pitch": 74,
+     "hz": 589.0131227030449,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 8,
+     "at": 13.972646258503401,
+     "source": 3.4481632653061225,
+     "pitch": 72,
+     "hz": 524.3118830017643,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 9,
+     "at": 14.248020408163265,
+     "source": 3.723537414965987,
+     "pitch": 69,
+     "hz": 441.21937953322936,
+     "hidden": false,
+     "wrong": false
+    }
+   ]
+  },
+  {
+   "name": "compareBad",
+   "frame": 448,
+   "bank": "take",
+   "first": 3,
+   "last": 9,
+   "start": 1.1421836734693878,
+   "end": 4.024789115646259,
+   "fadeIn": 0.057,
+   "fadeOut": 0.124,
+   "level": 1,
+   "events": [
+    {
+     "index": 3,
+     "at": 15.030333333333333,
+     "source": 1.2391836734693877,
+     "pitch": 79,
+     "hz": 785.6515367771298,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 4,
+     "at": 15.664891156462586,
+     "source": 1.8737414965986396,
+     "pitch": 76,
+     "hz": 660.8235449121332,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 5,
+     "at": 15.994142857142856,
+     "source": 2.2029931972789116,
+     "pitch": 75,
+     "hz": 623.4191549067486,
+     "hidden": false,
+     "wrong": true
+    },
+    {
+     "index": 6,
+     "at": 16.586795918367347,
+     "source": 2.7956462585034014,
+     "pitch": 76,
+     "hz": 660.7409653584185,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 7,
+     "at": 16.910061224489798,
+     "source": 3.1189115646258507,
+     "pitch": 74,
+     "hz": 588.9068872680284,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 8,
+     "at": 17.23931292517007,
+     "source": 3.4481632653061225,
+     "pitch": 72,
+     "hz": 524.3101104335523,
+     "hidden": false,
+     "wrong": false
+    },
+    {
+     "index": 9,
+     "at": 17.514687074829933,
+     "source": 3.723537414965987,
+     "pitch": 69,
+     "hz": 441.2201465010883,
+     "hidden": false,
+     "wrong": false
+    }
+   ]
+  },
+  {
+   "name": "finale",
+   "frame": 550,
+   "bank": "original",
+   "first": 35,
+   "last": 35,
+   "start": 13.564993197278913,
+   "end": 16.37732426303855,
+   "fadeIn": 0.047,
+   "fadeOut": 0.176,
+   "level": 0.85,
+   "events": [
+    {
+     "index": 35,
+     "at": 18.41133333333333,
+     "source": 13.642993197278912,
+     "pitch": 69,
+     "hz": 441.17821205944597,
+     "hidden": false,
+     "wrong": false
+    }
+   ]
+  }
+ ],
+ "focus": 5,
+ "original": 77,
+ "changed": 75,
+ "delta": -2,
+ "mixSHA256": "ed12f609fe357bd88dd8e24d2e8eeda150e99d914b42d70eaafb0767fae444f0",
+ "posterFrame": 29
+}

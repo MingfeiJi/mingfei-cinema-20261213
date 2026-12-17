@@ -1,0 +1,123 @@
+NEXT 23-夜问 2026-12-13 04:45:21
+00:00.817  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/23-夜问.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/23-夜问.blend 841 True 22 1 missing []
+00:15.995  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/23-夜问/_00041.png'
+RENDER 41 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/23-夜问/_00041.png 14.966
+FINISHED 23-夜问 15.2
+NEXT 26-送你啦 2026-12-13 04:45:36
+00:16.017  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend 843 True 19 1 missing []
+00:35.770  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/26-送你啦/_00040.png 19.159
+FINISHED 26-送你啦 19.77
+NEXT 22-汴京月 2026-12-13 04:45:56
+00:35.790  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend 5884 True 22 1 missing []
+00:51.883  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/22-汴京月/_00070.png'
+RENDER 70 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/22-汴京月/_00070.png 14.445
+FINISHED 22-汴京月 16.2
+NEXT 17-花过虹桥 2026-12-13 04:46:12
+00:51.996  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend 2411 True 20 1 missing []
+01:07.848  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/17-花过虹桥/_00060.png'
+RENDER 60 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/17-花过虹桥/_00060.png 14.752
+FINISHED 17-花过虹桥 15.9
+NEXT 18-桥上人 2026-12-13 04:46:28
+01:07.895  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/18-桥上人.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/18-桥上人.blend 518 True 18 1 missing []
+01:24.943  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/18-桥上人/_00038.png'
+RENDER 38 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/18-桥上人/_00038.png 16.227
+FINISHED 18-桥上人 17.06
+NEXT 25-不卖 2026-12-13 04:46:45
+01:24.957  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/25-不卖.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/25-不卖.blend 843 True 21 1 missing []
+01:43.607  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/25-不卖/_00044.png'
+RENDER 44 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/25-不卖/_00044.png 18.14
+FINISHED 25-不卖 18.67
+NEXT 21-千盏 2026-12-13 04:47:04
+01:43.632  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/21-千盏.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/21-千盏.blend 3139 True 18 1 missing []
+01:56.132  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/21-千盏/_00037.png'
+RENDER 37 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/21-千盏/_00037.png 11.193
+FINISHED 21-千盏 12.53
+NEXT 16-落桅 2026-12-13 04:47:16
+01:56.158  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/16-落桅.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/16-落桅.blend 1580 True 19 1 missing []
+02:09.163  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/16-落桅/_00042.png'
+RENDER 42 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/16-落桅/_00042.png 12.372
+FINISHED 16-落桅 13.07
+NEXT 03-汴河醒来 2026-12-13 04:47:30
+02:09.234  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/03-汴河醒来.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/03-汴河醒来.blend 1801 True 20 1 missing []
+02:22.722  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/03-汴河醒来/_00046.png'
+RENDER 46 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/03-汴河醒来/_00046.png 12.681
+FINISHED 03-汴河醒来 13.56
+NEXT 13-循声 2026-12-13 04:47:43
+02:22.801  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/13-循声.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/13-循声.blend 452 True 19 1 missing []
+02:37.584  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/13-循声/_00030.png'
+RENDER 30 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/13-循声/_00030.png 13.924
+FINISHED 13-循声 14.81
+NEXT 20-入水 2026-12-13 04:47:58
+02:37.605  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/20-入水.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/20-入水.blend 161 True 21 1 missing []
+02:51.313  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/20-入水/_00030.png'
+RENDER 30 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/20-入水/_00030.png 13.281
+FINISHED 20-入水 13.72
+NEXT 19-相认 2026-12-13 04:48:12
+02:51.324  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/19-相认.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/19-相认.blend 3025 True 19 1 missing []
+03:11.094  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/19-相认/_00033.png'
+RENDER 33 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/19-相认/_00033.png 18.745
+FINISHED 19-相认 19.82
+NEXT 24-几文钱 2026-12-13 04:48:32
+03:11.195  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/24-几文钱.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/24-几文钱.blend 671 True 19 1 missing []
+03:28.975  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/24-几文钱/_00034.png'
+RENDER 34 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/24-几文钱/_00034.png 16.601
+FINISHED 24-几文钱 17.83
+NEXT 12-桨声 2026-12-13 04:48:49
+03:29.013  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/12-桨声.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/12-桨声.blend 624 True 19 1 missing []
+03:44.687  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/12-桨声/_00036.png'
+RENDER 36 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/12-桨声/_00036.png 14.914
+FINISHED 12-桨声 15.72
+NEXT 14-信号 2026-12-13 04:49:05
+03:44.732  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/14-信号.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/14-信号.blend 236 True 17 1 missing []
+03:55.858  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/14-信号/_00014.png'
+RENDER 14 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/14-信号/_00014.png 10.714
+FINISHED 14-信号 11.14
+NEXT 09-分花 2026-12-13 04:49:16
+03:55.870  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/09-分花.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/09-分花.blend 423 True 15 1 missing []
+04:09.927  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/09-分花/_00038.png'
+RENDER 38 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/09-分花/_00038.png 13.505
+FINISHED 09-分花 14.07
+NEXT 08-春来 2026-12-13 04:49:30
+04:09.983  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/08-春来.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/08-春来.blend 1287 True 11 1 missing []
+04:27.831  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/08-春来/_00036.png'
+RENDER 36 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/08-春来/_00036.png 17.075
+FINISHED 08-春来 17.91
+NEXT 07-早茶 2026-12-13 04:49:48
+04:27.876  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/07-早茶.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/07-早茶.blend 162 True 16 1 missing []
+04:44.561  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/07-早茶/_00034.png'
+RENDER 34 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/07-早茶/_00034.png 16.275
+FINISHED 07-早茶 16.72
+NEXT 06-半篓春风 2026-12-13 04:50:05
+04:44.586  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/06-半篓春风.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/06-半篓春风.blend 650 True 13 1 missing []
+04:59.603  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/06-半篓春风/_00028.png'
+RENDER 28 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/06-半篓春风/_00028.png 14.536
+FINISHED 06-半篓春风 15.08
+NEXT 04-歇拍 2026-12-13 04:50:20
+04:59.697  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/04-歇拍.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/04-歇拍.blend 1287 True 11 1 missing []
+05:13.808  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/04-歇拍/_00039.png'
+RENDER 39 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/先行画格/04-歇拍/_00039.png 12.965
+FINISHED 04-歇拍 14.17
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

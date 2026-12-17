@@ -1,0 +1,75 @@
+00:01.434  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/05-天亮啦.blend 486 False 4 1 missing []
+00:06.925  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/05-天亮啦/_00059.png 5.146
+00:07.150  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend 487 False 4 1 missing []
+00:12.167  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/05-天亮啦/_00059.png 4.68
+样本 ['05-天亮啦', 59, '横屏', 109368, 0.0, 0, 0]
+00:12.256  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/05-天亮啦.blend 486 False 4 1 missing []
+00:16.765  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/05-天亮啦/_00059.png 3.99
+00:16.851  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend 487 False 4 1 missing []
+00:21.976  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/05-天亮啦/_00059.png 4.9
+样本 ['05-天亮啦', 59, '竖屏', 109368, 0.0, 0, 0]
+00:22.600  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend 2411 False 4 1 missing []
+00:27.277  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/17-花过虹桥/_00060.png'
+RENDER 60 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/17-花过虹桥/_00060.png 3.816
+00:27.517  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend 2412 False 4 1 missing []
+00:30.954  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/17-花过虹桥/_00060.png'
+RENDER 60 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/17-花过虹桥/_00060.png 2.773
+样本 ['17-花过虹桥', 60, '横屏', 109368, 0.0, 0, 0]
+00:31.072  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend 2411 False 4 1 missing []
+00:34.659  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/17-花过虹桥/_00060.png'
+RENDER 60 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/17-花过虹桥/_00060.png 2.895
+00:34.967  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend 2412 False 4 1 missing []
+00:39.377  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/17-花过虹桥/_00060.png'
+RENDER 60 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/17-花过虹桥/_00060.png 2.787
+样本 ['17-花过虹桥', 60, '竖屏', 109368, 0.0, 0, 0]
+00:39.590  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend 843 False 4 1 missing []
+00:45.141  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/26-送你啦/_00040.png 4.766
+00:45.261  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/26-送你啦.blend 844 False 4 1 missing []
+00:49.061  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/26-送你啦/_00040.png 3.514
+样本 ['26-送你啦', 40, '横屏', 109368, 0.0, 0, 0]
+00:49.171  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/26-送你啦.blend 843 False 4 1 missing []
+00:54.553  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/26-送你啦/_00040.png 4.942
+00:54.662  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/26-送你啦.blend 844 False 4 1 missing []
+00:59.463  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/26-送你啦/_00040.png 4.434
+样本 ['26-送你啦', 40, '竖屏', 109368, 0.0, 0, 0]
+00:59.608  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend 5884 False 4 1 missing []
+01:05.192  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/22-汴京月/_00070.png'
+RENDER 70 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单横/22-汴京月/_00070.png 4.273
+01:05.513  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/22-汴京月.blend 5885 False 4 1 missing []
+01:10.829  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/22-汴京月/_00070.png'
+RENDER 70 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双横/22-汴京月/_00070.png 3.943
+样本 ['22-汴京月', 70, '横屏', 109368, 0.0, 0, 0]
+01:11.280  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/22-汴京月.blend 5884 False 4 1 missing []
+01:17.987  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/22-汴京月/_00070.png'
+RENDER 70 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/单竖/22-汴京月/_00070.png 3.896
+01:18.173  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/22-汴京月.blend"
+SCENE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/22-汴京月.blend 5885 False 4 1 missing []
+01:23.185  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/22-汴京月/_00070.png'
+RENDER 70 /Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/双机位比图含快门/双竖/22-汴京月/_00070.png 3.622
+样本 ['22-汴京月', 70, '竖屏', 109368, 0.0, 0, 0]
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

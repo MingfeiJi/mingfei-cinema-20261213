@@ -1,0 +1,29 @@
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/看剪辑接口.py:17: DeprecationWarning: 'TextStrip.frame_final_duration' is expected to be removed in Blender 6.0
+  print('text properties', t and [(a,getattr(t,a,None)) for a in ['location','anchor_x','anchor_y','align_x','align_y','wrap_width','font_size','shadow_angle','use_shadow','use_outline','box_color','color','shadow_blur','frame_final_duration','left_handle','right_handle','blend_type','content_start']])
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/看剪辑接口.py:19: DeprecationWarning: 'MovieStrip.frame_duration' is expected to be removed in Blender 6.0
+  print('dur',m.frame_duration,a.frame_duration)
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/看剪辑接口.py:19: DeprecationWarning: 'SoundStrip.frame_duration' is expected to be removed in Blender 6.0
+  print('dur',m.frame_duration,a.frame_duration)
+wm ['Animation', 'Compositing', 'Geometry Nodes', 'Layout', 'Modeling', 'Rendering', 'Scripting', 'Sculpting', 'Shading', 'Texture Paint', 'UV Editing'] 1
+editor ['active_strip', 'channels', 'strips', 'strips_all']
+StripsTopLevel.new_movie(name, filepath, channel, frame_start, fit_method='ORIGINAL', stream=0)
+Add a new movie strip
+StripsTopLevel.new_sound(name, filepath, channel, frame_start, stream=0)
+Add a new sound strip
+StripsTopLevel.new_effect(name, type, channel, frame_start, length=0, input1=None, input2=None)
+Add a new effect strip
+SequenceEditor ['active_strip', 'cache_final_size', 'cache_raw_size', 'channels', 'display_stack', 'meta_stack', 'overlay_frame', 'proxy_dir', 'proxy_storage', 'selected_retiming_keys', 'show_missing_media', 'show_overlay_frame', 'strips', 'strips_all', 'use_cache_final', 'use_cache_raw', 'use_prefetch']
+MovieStrip ['alpha_mode', 'animation_offset_end', 'animation_offset_start', 'bl_system_properties_get', 'blend_alpha', 'blend_type', 'channel', 'color_multiply', 'color_saturation', 'color_tag', 'colorspace_settings', 'connections', 'content_duration', 'content_end', 'content_start', 'content_trim_end', 'content_trim_start', 'crop', 'duration', 'effect_fader', 'elements', 'filepath', 'fps', 'invalidate_cache', 'left_handle', 'left_handle_offset', 'metadata', 'move_to_meta', 'multiply_alpha', 'mute', 'name', 'parent_meta', 'proxy', 'reload_if_needed', 'retiming_keys', 'right_handle', 'right_handle_offset', 'select', 'select_left_handle', 'select_right_handle', 'show_retiming_keys', 'split', 'stereo_3d_format', 'stream_index', 'strip_elem_from_frame', 'strobe', 'swap', 'transform', 'type', 'use_default_fade', 'use_deinterlace', 'use_flip_x', 'use_flip_y', 'use_float', 'use_multiview', 'use_proxy', 'use_reverse_frames', 'views_format']
+SoundStrip ['animation_offset_end', 'animation_offset_start', 'bl_system_properties_get', 'blend_alpha', 'blend_type', 'channel', 'color_tag', 'connections', 'content_duration', 'content_end', 'content_start', 'content_trim_end', 'content_trim_start', 'duration', 'effect_fader', 'invalidate_cache', 'left_handle', 'left_handle_offset', 'move_to_meta', 'mute', 'name', 'pan', 'parent_meta', 'pitch_correction', 'retiming_keys', 'right_handle', 'right_handle_offset', 'select', 'select_left_handle', 'select_right_handle', 'show_retiming_keys', 'show_waveform', 'sound', 'sound_offset', 'split', 'strip_elem_from_frame', 'swap', 'type', 'use_default_fade', 'volume']
+TextStrip ['abs_space_line', 'alignment_x', 'alpha_mode', 'anchor_x', 'anchor_y', 'bl_system_properties_get', 'blend_alpha', 'blend_type', 'box_color', 'box_margin', 'box_roundness', 'channel', 'color', 'color_multiply', 'color_saturation', 'color_tag', 'connections', 'content_duration', 'content_end', 'content_start', 'crop', 'duration', 'effect_fader', 'font', 'font_size', 'input_count', 'invalidate_cache', 'left_handle', 'left_handle_offset', 'location', 'move_to_meta', 'multiply_alpha', 'mute', 'name', 'outline_color', 'outline_width', 'parent_meta', 'proxy', 'right_handle', 'right_handle_offset', 'select', 'select_left_handle', 'select_right_handle', 'shadow_angle', 'shadow_blur', 'shadow_color', 'shadow_offset', 'show_retiming_keys', 'space_line', 'split', 'strip_elem_from_frame', 'strobe', 'swap', 'text', 'textbox_state', 'transform', 'type', 'use_absolute_line_spacing', 'use_bold', 'use_box', 'use_default_fade', 'use_deinterlace', 'use_flip_x', 'use_flip_y', 'use_float', 'use_italic', 'use_outline', 'use_proxy', 'use_reverse_frames', 'use_shadow', 'wrap_width']
+SequenceTimelineChannel ['mute', 'name', 'number']
+text properties [('location', Vector((0.5, 0.5))), ('anchor_x', 'CENTER'), ('anchor_y', 'CENTER'), ('align_x', None), ('align_y', None), ('wrap_width', 1.0), ('font_size', 60.0), ('shadow_angle', 1.1344640254974365), ('use_shadow', False), ('use_outline', False), ('box_color', bpy.data.scenes['Scene'].sequence_editor.strips_all["词"].box_color), ('color', bpy.data.scenes['Scene'].sequence_editor.strips_all["词"].color), ('shadow_blur', 0.0), ('frame_final_duration', 21), ('left_handle', 1), ('right_handle', 22), ('blend_type', 'ALPHA_OVER'), ('content_start', 1.0)]
+channel1 Channel 0 Channel 1 129
+dur 168 2160
+strips ['__bool__', '__contains__', '__delattr__', '__delitem__', '__doc__', '__doc__', '__getattribute__', '__getitem__', '__iter__', '__len__', '__module__', '__setattr__', '__setitem__', '__slots__', 'bl_rna', 'find', 'foreach_get', 'foreach_set', 'get', 'items', 'keys', 'new_clip', 'new_effect', 'new_image', 'new_mask', 'new_meta', 'new_movie', 'new_scene', 'new_sound', 'remove', 'rna_type', 'values']
+file formats ['AVIF', 'JPEG', 'OPEN_EXR', 'PNG', 'WEBP', 'BMP', 'CINEON', 'DPX', 'IRIS', 'JPEG2000', 'HDR', 'TARGA', 'TARGA_RAW', 'TIFF', 'OPEN_EXR_MULTILAYER', 'FFMPEG']
+output no
+system /Applications/Blender.app/Contents/Resources/5.2/datafiles/fonts
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

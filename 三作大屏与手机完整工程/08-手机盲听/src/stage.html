@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+ <meta name="color-scheme" content="light">
+ <title>听见错音 · 山雨初歇</title>
+ <link rel="stylesheet" href="../assets/score.css">
+ <style>
+  * {margin:0;box-sizing:border-box}
+  html,body {width:100%;height:100%;display:grid;place-items:center;overflow:hidden;background:#181711}
+  canvas {aspect-ratio:9/16;height:min(100dvh,177.777778vw);width:auto;display:block;cursor:pointer;touch-action:manipulation}
+ </style>
+</head>
+<body>
+ <canvas id="paper" width="1080" height="1920" aria-label="听见错音，点画面或按空格播放和暂停" tabindex="0"></canvas>
+ <script src="../assets/audio.js"></script>
+ <script src="ear.js"></script>
+ <script src="reference.js"></script>
+ <script src="engraving.js"></script>
+ <script src="sound.js"></script>
+ <script src="portrait.js"></script>
+</body>
+</html>

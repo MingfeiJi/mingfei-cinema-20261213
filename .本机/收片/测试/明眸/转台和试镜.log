@@ -1,0 +1,22 @@
+00:00.933  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('02-花娘-全身三视图.png', 1, True), ('03-罗娘-头部三视图.png', 3, False), ('04-茶娘与船工-头部三视图.png', 6, False)]
+00:03.754  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/场景/Blender/核对-汴河人物-四人转台.blend"
+Info: Saved as "核对-汴河人物-四人转台.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('02-花娘-全身三视图.png', 1, True), ('03-罗娘-头部三视图.png', 3, False), ('04-茶娘与船工-头部三视图.png', 6, False)]
+已验 Blender/汴河人物-四人转台.blend 256 4 1
+00:05.924  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-转身赠花.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('02-花娘-全身三视图.png', 1, True)]
+00:06.570  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/场景/Blender/核对-花娘-转身赠花.blend"
+Info: Saved as "核对-花娘-转身赠花.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('02-花娘-全身三视图.png', 1, True)]
+已验 Blender/花娘-转身赠花.blend 76 2 1
+00:07.099  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend"
+00:07.263  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/11-不答.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('07-汴京远城-朝霞.png', 1, False)]
+00:09.538  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/场景/片场/镜头/核对-11-不答.blend"
+Info: Saved as "核对-11-不答.blend"
+贴图 [('01-花娘-头部三视图.png', 3, False), ('07-汴京远城-朝霞.png', 1, False)]
+已验 片场/镜头/11-不答.blend 462 2 2
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

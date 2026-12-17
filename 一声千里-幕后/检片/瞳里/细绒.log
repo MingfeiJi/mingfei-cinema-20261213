@@ -1,0 +1,17 @@
+00:00.988  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/眨眼.blend"
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/瞳里.py:53: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if not m.use_nodes:continue
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/瞳里.py:31: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(title);m.use_nodes=True
+建场通过 127 设备 GPU 角膜 89040 灯市 44
+00:09.088  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/小样/_0123.png'
+瞳里 123 7.31
+00:19.103  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/小样/_0141.png'
+瞳里 141 10.035
+00:24.246  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/小样/_0094.png'
+瞳里 94 5.119
+00:31.874  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/小样/_0103.png'
+瞳里 103 7.579
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

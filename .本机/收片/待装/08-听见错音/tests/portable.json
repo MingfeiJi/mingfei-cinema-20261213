@@ -1,0 +1,15 @@
+{
+  "offline": true,
+  "indexSHA256": "0c410806eea26a7ca69f5375b626457ca04b0c1d26fffb3bc512275aab811a0d",
+  "externalRequests": [],
+  "errors": [],
+  "microphoneDetected": 44,
+  "midiBytes": 677,
+  "beforeRevealHidden": true,
+  "markRestored": true,
+  "abFocus": 2,
+  "mobileMicReturn": true,
+  "readBackMicMIDI": 44,
+  "maxMidiDriftMs": 0.51,
+  "credited": true
+}

@@ -1,0 +1,48 @@
+{
+  "detectorSHA256": "904527dc7bd432f84e2028dd209ca77faaad11cc59b59d4da20978f00f182337",
+  "scores": [
+    {
+      "name": "波萨诺瓦",
+      "key": "05_BN3-119-G_solo_mic.wav",
+      "wavSHA256": "38f4482cf1e54ae2d4e029960b8fccdd896c2385a17fcd29f6565c06fa74129d",
+      "annotationsSHA256": "a3c6077fe7609fc804ea9e19d09f2c19bf30a3bdb0f3dea34643bd6b745b8956",
+      "n": 62,
+      "found": 59,
+      "match": 51,
+      "miss": 11,
+      "extra": 8
+    },
+    {
+      "name": "爵士",
+      "key": "04_Jazz1-200-B_solo_mic.wav",
+      "wavSHA256": "4f567c6c6501ae25086ed7423eb3f9d3c653c002d3fb75373d17bf3136730bda",
+      "annotationsSHA256": "819a9158166326ab6ba86df0a94067e09a73fdb7a3c656bd5717ab74084963a7",
+      "n": 65,
+      "found": 56,
+      "match": 41,
+      "miss": 24,
+      "extra": 15
+    },
+    {
+      "name": "放克",
+      "key": "03_Funk1-97-C_solo_mic.wav",
+      "wavSHA256": "efbe697c928f77cddb8ee612919c86f9ee04ff1490f89c6dd16284f8ded3c5c8",
+      "annotationsSHA256": "46dc1bcff371345eeddf79cf25eda81cce1d4d28749aee6ed65bb23ff32138a7",
+      "n": 105,
+      "found": 98,
+      "match": 80,
+      "miss": 25,
+      "extra": 18
+    }
+  ],
+  "total": {
+    "n": 232,
+    "match": 172,
+    "extra": 41,
+    "miss": 60,
+    "found": 213,
+    "precision": 0.8075117370892019,
+    "recall": 0.7413793103448276,
+    "f1": 0.7730337078651686
+  }
+}

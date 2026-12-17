@@ -1,0 +1,147 @@
+{
+  "detectorSHA256": "904527dc7bd432f84e2028dd209ca77faaad11cc59b59d4da20978f00f182337",
+  "scores": [
+    {
+      "name": "GuitarSet 04",
+      "key": "00_Rock2-142-D_solo_mic.wav",
+      "wavSHA256": "a85fbf8dec3090f8521b5d2878ee9e96229b11e2516c9adf9e188eddea810667",
+      "annotationsSHA256": "d19ecea1611f8d62c38a942a40319c180c98cd3f860624fba1019b8a0e058b23",
+      "n": 130,
+      "found": 93,
+      "match": 70,
+      "miss": 60,
+      "extra": 23
+    },
+    {
+      "name": "GuitarSet 05",
+      "key": "02_Funk3-98-A_solo_mic.wav",
+      "wavSHA256": "17816ba0df63878efd655b7807c3f114b7b2c03fe242e925c846fa428446aad0",
+      "annotationsSHA256": "da32c528fa3cf705f000eafa77583434a8ddf26667e4bb2cc8450eb515bc882a",
+      "n": 79,
+      "found": 85,
+      "match": 69,
+      "miss": 10,
+      "extra": 16
+    },
+    {
+      "name": "GuitarSet 06",
+      "key": "05_Jazz2-187-F#_solo_mic.wav",
+      "wavSHA256": "6e41c6d76dc0cdcd516741ba7d668f8f3ced93585fb6fae50ba13311315f4e95",
+      "annotationsSHA256": "5932b70524a4deb19c753cafe17507268894d375a3386ddfd1a9012b67148159",
+      "n": 61,
+      "found": 58,
+      "match": 44,
+      "miss": 17,
+      "extra": 14
+    },
+    {
+      "name": "GuitarSet 07",
+      "key": "00_SS3-98-C_solo_mic.wav",
+      "wavSHA256": "57574b363a2a277e1b8cfa43325b31867a443eafe3addf0e6bc99bc8f982393b",
+      "annotationsSHA256": "40cfc470ddeba36ba49cc3fc31796be9489866bd99b8e4307bf85bcfb00ddc90",
+      "n": 157,
+      "found": 100,
+      "match": 64,
+      "miss": 93,
+      "extra": 36
+    },
+    {
+      "name": "GuitarSet 08",
+      "key": "00_Jazz1-200-B_solo_mic.wav",
+      "wavSHA256": "d8df477ac8d17da5df76bbfafe94449b9f1c398e120db99d5765deeab59fbfb6",
+      "annotationsSHA256": "88e7bf017cb1521e64ed15bd85f7c8218b3b17f69e96396be3d87837f4208fe7",
+      "n": 53,
+      "found": 41,
+      "match": 37,
+      "miss": 16,
+      "extra": 4
+    },
+    {
+      "name": "GuitarSet 09",
+      "key": "02_BN1-147-Gb_solo_mic.wav",
+      "wavSHA256": "99c71715b672f4271f4eccb7b6193a6f2947f093ea8191e22feca3f156cf82e4",
+      "annotationsSHA256": "22cf34ad252d59ac9433efa63ada7369b32a50071c2c3d6174410fcf6870e2f1",
+      "n": 44,
+      "found": 46,
+      "match": 39,
+      "miss": 5,
+      "extra": 7
+    },
+    {
+      "name": "GuitarSet 10",
+      "key": "02_Jazz3-150-C_solo_mic.wav",
+      "wavSHA256": "a8fd7b466fed6838802ce6afdd1df2b8b990738b548005164a8a1b396ac52476",
+      "annotationsSHA256": "c489e238320f5ff22cd45e42104a1882453c3ccaced478e27ba949a195ce7773",
+      "n": 73,
+      "found": 74,
+      "match": 61,
+      "miss": 12,
+      "extra": 13
+    },
+    {
+      "name": "GuitarSet 11",
+      "key": "04_Jazz3-137-Eb_solo_mic.wav",
+      "wavSHA256": "bd0ee85baf2aa03e4479fccb5930db0ce5338c0788af02d2bc1ca12a6a5ae08b",
+      "annotationsSHA256": "96932738e6849cbeca88c28bde0b451977988fab67b1c4f9606b8f0348c20fa9",
+      "n": 79,
+      "found": 78,
+      "match": 57,
+      "miss": 22,
+      "extra": 21
+    },
+    {
+      "name": "GuitarSet 12",
+      "key": "02_BN1-129-Eb_solo_mic.wav",
+      "wavSHA256": "9a99f25ef470da34b6a85189d2895f64b59c20b653114b59b24cf7efa3239f13",
+      "annotationsSHA256": "10c132d9458cd7a926d20555fdec19e8ed7e6806e9c2d9057f790d975ee05448",
+      "n": 57,
+      "found": 58,
+      "match": 47,
+      "miss": 10,
+      "extra": 11
+    },
+    {
+      "name": "GuitarSet 13",
+      "key": "02_Funk2-119-G_solo_mic.wav",
+      "wavSHA256": "deb59f119b5b762656ad20fa1a15dbbf87e5d02bf7fbd88e324bc34422ea99d4",
+      "annotationsSHA256": "4751893bd08ea5e03ef357521b945fc9bee62faa8da45ccdbf22d76f8cc335f4",
+      "n": 109,
+      "found": 102,
+      "match": 87,
+      "miss": 22,
+      "extra": 15
+    },
+    {
+      "name": "GuitarSet 14",
+      "key": "04_Funk1-114-Ab_solo_mic.wav",
+      "wavSHA256": "baf346f568302a185484de83a2ec0a273b560eed501c16fed3f633e02c12dc4c",
+      "annotationsSHA256": "d776e276bace4ff07fe06d21e905464bbac995333685314ec2e9e2ecbc210fc3",
+      "n": 102,
+      "found": 72,
+      "match": 53,
+      "miss": 49,
+      "extra": 19
+    },
+    {
+      "name": "GuitarSet 15",
+      "key": "02_BN3-154-E_solo_mic.wav",
+      "wavSHA256": "77efacd7c3378e0c95fe246ceadbb7ce4b766206a871958092d584b7f59eaff8",
+      "annotationsSHA256": "e2acadcac771081b196fff72b61ca855e1e1ed07b54e119c9517d20c4dc0e044",
+      "n": 79,
+      "found": 81,
+      "match": 69,
+      "miss": 10,
+      "extra": 12
+    }
+  ],
+  "total": {
+    "n": 1023,
+    "match": 697,
+    "extra": 191,
+    "miss": 326,
+    "found": 888,
+    "precision": 0.7849099099099099,
+    "recall": 0.6813294232649071,
+    "f1": 0.7294610151753009
+  }
+}

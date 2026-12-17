@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>听见错音 · 钢琴盲听与自动扒谱</title>
+<link rel="stylesheet" href="fonts/score.css">
+<style>
+:root{color-scheme:light;--paper:#f8f4e7;--ink:#25211a;--red:#bf3525}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;min-height:100dvh;background:#171713;color:var(--ink);font:16px/1.6 "PingFang SC","Microsoft YaHei",sans-serif;display:grid;place-items:center}
+main{width:min(100vw,177.77778vh);width:min(100vw,177.77778dvh);position:relative;aspect-ratio:16/9;touch-action:manipulation;background:var(--paper)}
+canvas{width:100%;height:100%;display:block}
+#tools{position:absolute;inset:0}
+#tools>*{position:absolute;cursor:pointer;appearance:none;border:0;background:none;padding:0;color:transparent;touch-action:manipulation;border-radius:4px}
+#tools>*:hover{background:#8d6c4711}
+#tools>*:focus-visible{outline:3px solid #dc7749;outline-offset:1px}
+#tools>input{margin:0;opacity:.001;touch-action:none}
+#tools>input:focus-visible{opacity:1;accent-color:#c23c26}
+aside{position:absolute;left:50%;white-space:nowrap;top:12%;transform:translateX(-50%);padding:.5em 1em;background:#26231e;color:var(--paper);border-radius:2px;font-size:clamp(12px,1.15vw,23px);pointer-events:none;box-shadow:0 4px 25px #30211124}
+aside:empty{display:none}
+dialog{width:min(92%,600px);border:0;background:var(--paper);color:var(--ink);padding:28px 34px 36px;max-height:85vh;font-size:15px}
+dialog::backdrop{background:#1816109e;backdrop-filter:blur(5px)}
+dialog h2{font:700 32px 'Songti SC',serif;margin:.3em 0 .5em}
+dialog button{cursor:pointer;padding:.33em .77em;font-size:inherit;background:#24211d;color:var(--paper);border:none;border-radius:4px}
+dialog table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+dialog :is(td,th){padding:.35em;text-align:left;border-bottom:1px solid #d6cbb6}
+dialog button.close{float:right}
+dialog strong{color:#ad301d}
+dialog p{margin:.75em 0}
+small{color:#635c51}
+body.drop main{outline:5px inset #dca35c}
+@media (max-aspect-ratio:1/1){main{width:min(100vw,62.857vh);width:min(100vw,62.857dvh);aspect-ratio:880/1400}}
+</style>
+</head>
+<body>
+<main aria-label="听见错音">
+<canvas id="page" width="1920" height="1080" aria-label="钢琴声部、识别频率和实时琴键"></canvas>
+<div id="tools"></div>
+<aside role="status" aria-live="polite">正在听取音频…</aside>
+</main>
+<input type="file" accept="audio/*,.m4a,.wav,.mp3,.flac,.ogg,.aac" id="file" hidden>
+<dialog><button class="close">关闭</button><article></article></dialog>
+<script src="media/audio.js"></script>
+<script src="media/mic.js"></script>
+<script src="src/ear.js"></script>
+<script src="src/reference.js"></script>
+<script src="src/draw.js"></script>
+<script src="src/resonance.js"></script>
+<script src="src/engrave.js"></script>
+<script src="src/reveal.js"></script>
+<script src="src/app.js"></script>
+</body>
+</html>
+

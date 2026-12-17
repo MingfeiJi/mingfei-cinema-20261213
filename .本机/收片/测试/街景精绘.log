@@ -1,0 +1,19 @@
+225 351 0.77
+270 351 7.14
+315 351 14.1
+Traceback (most recent call last):
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/汴河一日/src/record.py", line 58, in <module>
+    b.close()
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/sync_api/_generated.py", line 14339, in close
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.close(reason=reason)))
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_browser.py", line 241, in close
+    raise e
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_browser.py", line 238, in close
+    await self._channel.send("close", None, {"reason": reason})
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 69, in send
+    return await self._connection.wrap_api_call(
+  File "/Users/temptrip/Library/Python/3.9/lib/python/site-packages/playwright/_impl/_connection.py", line 559, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+Exception: Browser.close: Connection closed while reading from the driver

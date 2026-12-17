@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0e1115"><title>鸣飞放映室 · 一声千里</title>
+<style>
+:root{color-scheme:dark;--bg:#0c0f12;--ink:#f2ead7;--gold:#e1bc7f;--hair:#ffffff21;--paper:#b8b7b1;--song:"Songti SC",STSong,"Noto Serif SC","Source Han Serif SC",serif;--sans:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);font:15px/1.6 var(--sans);background:radial-gradient(120% 46% at 16% -5%,#23303a66,transparent),var(--bg)}a,button{color:inherit;text-decoration:none;cursor:pointer}button{font:inherit;border:0;background:none;padding:0}button:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}a,button{transition:color .2s,background .2s}a:hover,button:hover{color:var(--gold)}svg{display:block;width:1.1em;height:1.1em;flex:none}
+.wrap{width:min(1320px,90vw);margin:auto}header,nav,.brand,.acts,.strip,.head,.entry,.navLink,.bar,.path,.film,.pill,.card-label,.thin,footer{display:flex;align-items:center}
+header{padding:27px 0 24px;border-bottom:1px solid var(--hair);justify-content:space-between;margin-bottom:30px}nav{gap:30px;font-size:14px;letter-spacing:1px;color:var(--paper)}.brand{gap:12px;font:600 23px/1.4 var(--song);letter-spacing:4px}.brand svg{color:var(--gold);width:34px;height:34px}
+.hero{display:grid;grid-template-columns:minmax(0,2fr) minmax(313px,1fr);gap:clamp(24px,3vw,52px);align-items:stretch}
+.key{display:block;width:100%;aspect-ratio:16/9;position:relative;overflow:hidden;background:#080b11;border-radius:4px;align-self:center;isolation:isolate}
+.key video,.key picture,.key img{object-fit:cover;display:block;width:100%;height:100%}.key picture,.key video{position:absolute;inset:0;pointer-events:none}.stamp{position:absolute;top:16px;left:20px;font-size:12px;letter-spacing:2px;text-shadow:0 1px 4px #0009;color:#fff4da}
+.rp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:#07101b99;color:var(--ink);border:1px solid #ffffff66;backdrop-filter:blur(5px);display:grid;place-items:center;opacity:0;transition:opacity .3s}.rp svg{width:25px;height:25px}.key:hover .rp,.key:focus-visible .rp{opacity:1}
+.text{display:flex;flex-direction:column;justify-content:center}.tag{display:flex;align-items:center;gap:12px;letter-spacing:.17em;color:var(--gold);font-size:13px}.tag:before{content:'';height:1px;width:27px;background:var(--gold)}
+h1,h2,h3,p{margin:0}h1{font:600 clamp(38px,3.25vw,54px)/1.28 var(--song);letter-spacing:.11em;margin:12px 0 14px}
+.text p{font:17px/1.85 var(--song);letter-spacing:.05em;color:#d5cebf;max-width:24em}
+.acts{gap:12px;margin:22px 0 24px;flex-wrap:wrap}.pill{padding:11px 18px;border-radius:3px;gap:9px;font-weight:550;font-size:14px;letter-spacing:.03em;background:#e7cb98;color:#1a1510;justify-content:center}.pill:hover{background:#f7e5c4;color:#150f09}
+.pill+ .pill{background:transparent;color:var(--ink);border:1px solid #fff4dd4a}.pill+.pill:hover{color:var(--gold);border-color:#d1b985}
+.thin{padding:12px 0;border-top:1px solid var(--hair);justify-content:space-between;font-size:13px;color:var(--paper);gap:12px}
+.thin:last-child{padding-bottom:0}.thin a{display:flex;align-items:center;gap:6px}.thin svg{height:1em;width:1em}
+.group{margin-top:48px;scroll-margin:24px}.head{gap:18px;margin-bottom:19px}h2{font:600 23px/1.45 var(--song);letter-spacing:.13em}.head:after{content:"";height:1px;background:var(--hair);flex:1}.meta{font-size:12px;color:#9b9e9f;letter-spacing:1.1px;font-variant-numeric:tabular-nums}
+.films{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,25px)}
+.film{flex-direction:column;align-items:stretch;text-align:left;gap:12px;position:relative}.shot{position:relative;overflow:hidden;border-radius:3px;aspect-ratio:16/9;background:#171719}
+.shot img{height:100%;width:100%;display:block;object-fit:cover;transition:transform .55s ease}.film:hover img{transform:scale(1.045)}
+.shot em{position:absolute;bottom:9px;right:9px;display:block;padding:2px 7px;background:#090c13d1;font:500 12px/1.6 var(--sans);letter-spacing:.03em;border-radius:2px;color:white;font-variant-numeric:tabular-nums}
+.card-label{gap:6px;justify-content:space-between}h3{font:600 20px/1.35 var(--song);letter-spacing:.068em}
+.card-label svg{color:var(--gold);width:18px;height:18px}.film small{font-size:13px;line-height:1.7;letter-spacing:.04em;color:var(--paper);margin-top:-7px}
+.tools{display:grid;grid-template-columns:1fr 1fr;column-gap:5vw}.entry{padding:16px 0;border-bottom:1px solid var(--hair);gap:17px;min-width:0}.entry img{width:90px;aspect-ratio:3/2;object-fit:cover;border-radius:2px}.entry strong{font:600 18px/1.3 var(--song);letter-spacing:.06em}.entry p{font-size:13px;color:var(--paper);margin-top:5px}.entry svg{margin-left:auto;color:var(--gold)}.entry:hover strong{color:var(--gold)}
+.path{border-bottom:1px solid var(--hair);padding:18px 0;justify-content:space-between;gap:16px}.path span{font:600 18px/1.55 var(--song);letter-spacing:.08em}
+.path em{color:var(--gold);font:500 10px/1.45 var(--sans);letter-spacing:.08em;min-width:3em;display:inline-block;vertical-align:middle}
+.path aside{display:flex;flex-wrap:wrap;gap:20px;color:var(--paper);font-size:14px}.path a{display:flex;gap:6px;align-items:center}.path a svg{width:14px}
+footer{justify-content:space-between;gap:16px;color:#999da0;padding:32px 0 52px;font-size:12px;line-height:1.94}footer span{max-width:75em}
+dialog{position:fixed;background:#050607;inset:0;width:100vw;height:100dvh;max-width:100%;max-height:100dvh;color:var(--ink);border:0;padding:0}dialog[open]{display:flex;flex-direction:column}dialog::backdrop{background:black}.bar{padding:max(12px,env(safe-area-inset-top)) 24px 12px;gap:22px;border-bottom:1px solid var(--hair);font-size:14px}.bar strong{margin-right:auto;font:600 20px var(--song);letter-spacing:.1em}.bar button,.bar a{display:flex;gap:7px;align-items:center;padding:7px 0}dialog video{flex:1;width:100%;height:0;object-fit:contain;display:block;background:black}.sub{display:flex;gap:20px;align-items:center;justify-content:center;flex-wrap:wrap;padding:13px 18px max(14px,env(safe-area-inset-bottom));border-top:1px solid var(--hair);color:var(--paper);font-size:13px}.sub span{font-variant-numeric:tabular-nums;color:var(--gold);margin-right:7px}html:has(dialog[open]){overflow:hidden}.bar [hidden]{display:none}
+@media(max-width:975px){.hero{grid-template-columns:1fr}.text{display:grid;grid-template-columns:1fr auto;column-gap:18px}.tag,h1,.text p{grid-column:1}.acts{grid-column:2;grid-row:1/4;margin:0;align-self:center}.thin{margin-top:18px;grid-column:1/-1}.thin:last-child{margin-top:0}.text p{max-width:100%;font-size:16px}.films{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:25px}.entry img{width:68px}.tools{column-gap:3.4vw}h1{font-size:35px;margin:8px 0}.path span{font-size:16px}.path aside{gap:13px}.group{margin-top:35px}}
+@media(max-width:680px){.wrap{width:91vw}header{margin-bottom:19px;padding:17px 0}.brand{font-size:19px;letter-spacing:2px;gap:8px}.brand svg{width:27px;height:27px}nav{gap:14px;font-size:13px;letter-spacing:.3px}.hero{gap:21px}.text{display:block}.acts{margin:17px 0;flex-wrap:nowrap}.acts .pill{flex:1;padding:11px 5px;font-size:14px}.thin{margin-top:0;font-size:12px}.thin:last-child{padding-top:11px}.text p{font-size:16px}.tools{grid-template-columns:1fr}.path{display:block;padding:15px 0}.path aside{margin-top:9px;margin-left:32px;gap:9px 19px}.path a{font-size:13px}.group{margin-top:34px}.head{margin-bottom:13px}h2{font-size:20px}h3{font-size:17px}.card-label svg{width:15px}.film small{font-size:12px}.film{gap:11px}.entry{padding:13px 0;gap:12px}.entry p{font-size:12px}.entry img{width:78px}.bar{font-size:13px;gap:13px;padding-left:13px;padding-right:13px}.bar strong{font-size:16px;white-space:nowrap}.bar button,.bar a{gap:3px;white-space:nowrap}.bar .fs{display:none}.sub{gap:7px 15px;font-size:12px}.shot em{font-size:10px;bottom:4px;right:4px}.stamp{display:none}.meta{letter-spacing:0;font-size:11px}.rp{display:none}footer{display:block;font-size:11px}footer a{display:block;margin-top:12px}nav a:first-child{display:none}}
+@media(max-width:359px){.brand{font-size:17px}.pill,.acts .pill{font-size:12px}.path aside{margin-left:0}.bar{gap:10px;font-size:12px}.bar strong{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+#fileWarn,#missing{background:rgba(130,67,32,.28);color:var(--ink);padding:18px 24px;line-height:1.9;margin:0 auto 16px;border-left:2px solid var(--gold);overflow-wrap:anywhere}#fileWarn{margin-top:14px;max-width:90%}#missing strong{color:var(--gold)}
+</style></head>
+<body id="top">
+<svg width="0" height="0" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<path id="petal" d="M20 16 Q13 11 15 5 Q20 -1 25 5 Q27 11 20 16Z"/>
+<symbol id="seal" viewBox="0 0 40 40"><g stroke="currentColor" stroke-width="1.5" fill="none"><use href="#petal"/><use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/><use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/><circle cx="20" cy="20" r="1.5"/></g></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 3.8 Q6 2 7.4 2.8L21 11q1.5 1 0 2L7.4 21.2Q6 22 6 20.2Z"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 16v5h18v-5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="1.6" fill="none"><rect x="5" y="1.5" width="14" height="21" rx="3"/><path d="M10 19.5h4"/></g></symbol>
+</defs></svg>
+<main class="wrap">
+<header><a class="brand" href="#top"><svg><use href="#seal"/></svg>鸣飞放映室</a><nav><a href="#movies">片单</a><a href="#scenes">进片场</a><a href="#studio">取片剪辑</a></nav></header>
+<div id="missing" role="status" hidden></div>
+<section class="hero">
+<a class="key" data-film="show" href="三作大屏与手机完整工程/一声千里/一声千里-4K.mp4" aria-label="播放一声千里"><video id="trailer" muted playsinline preload="metadata" poster="三作大屏与手机完整工程/一声千里/片头/抬眸-横屏.jpg" src="三作大屏与手机完整工程/一声千里/片头/抬眸-横屏.mp4"></video><span class="rp"><svg><use href="#play"/></svg></span></a>
+<div class="text"><span class="tag">三作联映　·　39 秒</span><h1>一声千里</h1><p>船工在汴河上敲了两下。五根谱线从纸上飞起来，第三声从冰环传回来。</p>
+<div class="acts"><a class="pill" data-film="show" data-screen="wide" href="三作大屏与手机完整工程/一声千里/一声千里-4K.mp4"><svg><use href="#play"/></svg>放映 4K</a><a class="pill" data-film="show" data-screen="tall" href="三作大屏与手机完整工程/一声千里/一声千里-竖屏.mp4"><svg><use href="#phone"/></svg>看竖屏</a></div>
+<div class="thin"><a href="三作大屏与手机完整工程/大屏放映.html">三作放映与对听 <svg><use href="#go"/></svg></a><a href="01-花过虹桥-放映室与汴河漫游/放映室.html">汴河放映室 <svg><use href="#go"/></svg></a></div>
+<div class="thin"><a href="三作大屏与手机完整工程/一声千里/横竖同帧.jpg">同一帧，两种取景 <svg><use href="#go"/></svg></a><a data-film="op" href="三作大屏与手机完整工程/一声千里/片头/抬眸-横屏.mp4">听三秒片头 <svg><use href="#play"/></svg></a></div></div>
+</section>
+<section id="movies" class="group"><div class="head"><h2>分场放映</h2><span class="meta">选一部，点画面播放</span></div><div class="films">
+<a href="01-花过虹桥-放映室与汴河漫游/成片/花过虹桥.mp4" data-film="mv" class="film"><div class="shot"><img src="04-花过虹桥-27个双机位场景/样张/横22-汴京月.jpg" alt=""><em>01:30</em></div><div class="card-label"><h3>花过虹桥</h3><svg><use href="#play"/></svg></div><small>卖花人与船工的汴河一日</small></a>
+<a href="01-花过虹桥-放映室与汴河漫游/成片/花娘-从首版到银幕.mp4" data-film="making" class="film"><div class="shot"><img src="04-花过虹桥-27个双机位场景/样张/横23-夜问.jpg" alt=""><em>00:26.5</em></div><div class="card-label"><h3>画里卖花人</h3><svg><use href="#play"/></svg></div><small>从街边的第一张脸到灯下特写</small></a>
+<a href="三作大屏与手机完整工程/08-琴谱大屏/听见错音-4K.mp4" data-film="note" class="film"><div class="shot"><img src="三作大屏与手机完整工程/放映海报/琴谱.jpg" alt=""><em>00:39</em></div><div class="card-label"><h3>听见错音</h3><svg><use href="#play"/></svg></div><small>三处改音，左右对听</small></a>
+<a href="三作大屏与手机完整工程/09-冰环大屏/日蚀线-4K.mp4" data-film="space" class="film"><div class="shot"><img src="三作大屏与手机完整工程/放映海报/冰环.jpg" alt=""><em>00:56</em></div><div class="card-label"><h3>日蚀线</h3><svg><use href="#play"/></svg></div><small>跟着探测器飞进冰带</small></a>
+</div></section>
+<section class="group" id="scenes"><div class="head"><h2>走进片场</h2></div><div class="tools">
+<a class="entry" href="01-花过虹桥-放映室与汴河漫游/对照/街角.html?focus=flower"><img src="01-花过虹桥-放映室与汴河漫游/对照/首版街道.jpg" alt=""><div><strong>回到花摊前</strong><p>按 B 切换并排和拖动对照，按 R 重看。</p></div><svg><use href="#go"/></svg></a>
+<a class="entry" href="01-花过虹桥-放映室与汴河漫游/群像/index.html"><img src="01-花过虹桥-放映室与汴河漫游/群像/角度/花娘/012.jpg" alt=""><div><strong>转动人物</strong><p>拖动看侧脸，按 C 切换素胎和上色。</p></div><svg><use href="#go"/></svg></a>
+<a class="entry" href="01-花过虹桥-放映室与汴河漫游/汴河一日/index.html"><img src="01-花过虹桥-放映室与汴河漫游/汴河一日/poster.jpg" alt=""><div><strong>漫游汴河</strong><p>按 5 走到花摊，按 3 登船。</p></div><svg><use href="#go"/></svg></a>
+<a class="entry" href="三作大屏与手机完整工程/08-听见错音/index.html"><img src="三作大屏与手机完整工程/放映海报/盲听.jpg" alt=""><div><strong>自己听一遍</strong><p>对听两句琴声，或选「听吉他」试真录音。</p></div><svg><use href="#go"/></svg></a>
+</div></section>
+<section class="group" id="studio"><div class="head"><h2>取片与剪辑</h2></div>
+<div class="path"><span><em>合辑</em>三作大屏与手机</span><aside><a href="三作大屏与手机完整工程/一声千里/片头/抬眸-横屏.jpg" download>横屏封面<svg><use href="#down"/></svg></a><a href="三作大屏与手机完整工程/一声千里/片头/抬眸-竖屏.jpg" download>竖屏封面<svg><use href="#down"/></svg></a><a href="三作大屏与手机完整工程/一声千里/一声千里-配解说.mp4" download>解说底片<svg><use href="#down"/></svg></a><a href="三作大屏与手机完整工程/发布文案.txt">配文与署名<svg><use href="#go"/></svg></a></aside></div>
+<div class="path"><span><em>01</em>花过虹桥 · 成片</span><aside><a href="01-花过虹桥-放映室与汴河漫游/成片/花过虹桥-十五秒横屏-4K.mp4" download>4K 先导片<svg><use href="#down"/></svg></a><a href="01-花过虹桥-放映室与汴河漫游/成片/花过虹桥-竖屏副歌.mp4" download>竖屏副歌<svg><use href="#down"/></svg></a><a href="01-花过虹桥-放映室与汴河漫游/发布/发布文案.txt">配文与署名<svg><use href="#go"/></svg></a><a href="01-花过虹桥-放映室与汴河漫游/发布/取片清单.json" download>取片清单<svg><use href="#down"/></svg></a></aside></div>
+<div class="path"><span><em>02</em>花过虹桥 · 剪辑</span><aside><a href="02-花过虹桥-剪辑工程与四条分轨/剪辑/选镜头.html">逐镜选片<svg><use href="#go"/></svg></a><a href="02-花过虹桥-剪辑工程与四条分轨/剪辑/花过虹桥-横屏剪辑.blend" download>横屏时间线<svg><use href="#down"/></svg></a><a href="02-花过虹桥-剪辑工程与四条分轨/剪辑/花过虹桥-竖屏剪辑.blend" download>竖屏时间线<svg><use href="#down"/></svg></a><a href="02-花过虹桥-剪辑工程与四条分轨/配乐/花过虹桥-环境与动作.wav" download>环境与动作<svg><use href="#down"/></svg></a></aside></div>
+<div class="path"><span><em>03</em>人物建模与配乐</span><aside><a href="03-花过虹桥-人物建模与音乐制作/设定/01-花娘-头部三视图.png">头部三视图<svg><use href="#go"/></svg></a><a href="03-花过虹桥-人物建模与音乐制作/设定/02-花娘-全身三视图.png">全身三视图<svg><use href="#go"/></svg></a><a href="03-花过虹桥-人物建模与音乐制作/Blender/汴河人物-四人转台.blend" download>四人转台<svg><use href="#down"/></svg></a><a href="03-花过虹桥-人物建模与音乐制作/Blender/花娘-转身赠花.blend" download>赠花表演<svg><use href="#down"/></svg></a></aside></div>
+<div class="path"><span><em>04</em>双机位场景</span><aside><a href="04-花过虹桥-27个双机位场景/选镜头.html">打开 27 个场景<svg><use href="#go"/></svg></a><a href="04-花过虹桥-27个双机位场景/选镜头.html#20">花瓣落水<svg><use href="#go"/></svg></a><a href="04-花过虹桥-27个双机位场景/选镜头.html#22">虹桥灯市<svg><use href="#go"/></svg></a></aside></div>
+<div class="path"><span><em>08</em>听见错音</span><aside><a href="三作大屏与手机完整工程/08-手机盲听/preview.mp4" data-film="guess">竖屏挑战 · 21 秒<svg><use href="#play"/></svg></a><a href="三作大屏与手机完整工程/08-手机盲听/preview.mp4" download>挑战原片<svg><use href="#down"/></svg></a><a href="三作大屏与手机完整工程/08-琴谱大屏/听见错音-4K.mp4" download>4K 原片<svg><use href="#down"/></svg></a></aside></div>
+<div class="path"><span><em>09</em>日蚀线</span><aside><a href="三作大屏与手机完整工程/09-日蚀线/preview.mp4" download>宽银幕原片<svg><use href="#down"/></svg></a><a href="三作大屏与手机完整工程/09-冰环大屏/日蚀线-4K.mp4" download>满幅 4K 原片<svg><use href="#down"/></svg></a></aside></div>
+</section>
+<footer><span>《听见错音》由可达鸭与鸣飞共同选题。钢琴采样由 Alexander Holm 录制，按 CC BY 3.0 授权。<br>人物设定、手卷和部分远景使用 AI 辅助创作。歌声与伴奏由 ACE-Step 合成。发片请保留相应作品的署名和创作说明。</span><a href="#top">回到片头 ↑</a></footer>
+</main>
+<dialog id="room" aria-label="影片放映"><div class="bar"><strong id="name"></strong><button id="switcher" title="V 切换横竖屏">切换</button><a download id="save">取原片<svg><use href="#down"/></svg></a><button class="fs" id="full" title="F 全屏">全屏</button><button id="quit" title="Esc 关闭">关闭</button></div><p id="fileWarn" role="status" hidden></p><video id="film" controls playsinline></video><div class="sub" id="jumps"></div></dialog>
+<script>
+const roots=["三作大屏与手机完整工程","01-花过虹桥-放映室与汴河漫游","02-花过虹桥-剪辑工程与四条分轨","03-花过虹桥-人物建模与音乐制作","04-花过虹桥-27个双机位场景"],[S,A]=roots.map(s=>s+'/'),p=S+'一声千里/',h=A+'成片/',id=k=>document.getElementById(k),room=id('room'),film=id('film'),sw=id('switcher'),tray=id('jumps')
+const data={
+ show:['一声千里',p+'一声千里-4K.mp4',p+'一声千里-竖屏.mp4',[[0,'花娘抬眼'],[4.625,'花落水面'],[6.5,'琴声接上'],[13.75,'谱线卷起'],[20.25,'驶入日蚀'],[26.75,'冰环回声'],[28.875,'月下送花']]],
+ op:['抬眸',p+'片头/抬眸-横屏.mp4',p+'片头/抬眸-竖屏.mp4',[[0,'从头听']]],
+ mv:['花过虹桥',h+'花过虹桥.mp4',h+'花过虹桥-竖屏.mp4',[[0,'画卷'],[14.4,'卖花'],[30.9,'簪花'],[42.4,'两声敲船'],[61.95,'花落水'],[67.5,'灯市'],[80.2,'这一枝不卖']]],
+ making:['画里卖花人',h+'花娘-从首版到银幕.mp4','',[[0,'开场'],[1.55,'街角'],[2.72,'提篮人'],[4.92,'花娘'],[5.72,'三视图'],[8.09,'金线开妆'],[14.09,'行舟'],[19.13,'灯市']]],
+ note:['听见错音',S+'08-琴谱大屏/听见错音-4K.mp4','',[[0,'跟谱盲听'],[15.17,'朱圈标错'],[18.70,'第一处'],[23.43,'第二处'],[28.29,'第三处'],[32.47,'尾声']]],
+ guess:['听见错音 · 挑战',S+'08-手机盲听/preview.mp4','',[[0,'原谱'],[4.267,'只听旋律'],[8.18,'想好了吗'],[9.267,'揭晓'],[11.7,'再听一次']]],
+ space:['日蚀线',S+'09-冰环大屏/日蚀线-4K.mp4','',[[0,'光圈'],[5.7,'掠过风暴'],[11.5,'翻入环下'],[22.75,'入影'],[31.875,'冰面日出'],[40.1,'远去'],[48.9,'三束光']]]
+}
+let key,tall=false,last=0,chosen
+const stamp=t=>String(Math.floor(Math.round(t)/60)).padStart(2,'0')+':'+String(Math.round(t)%60).padStart(2,'0')
+function project(when,play){
+ const item=data[key], src=item[tall?2:1], epoch=++last
+ id('name').textContent=item[0];sw.hidden=!item[2];sw.textContent=tall?'看横屏':'看竖屏'
+ id('save').href=src;id('save').download=src.split('/').pop()
+ id('fileWarn').hidden=true
+ film.onerror=()=>{if(epoch!==last||!room.open||!film.error)return;id('fileWarn').hidden=false;id('fileWarn').textContent='影片没能载入。请用浏览器打开这份网页，并确认「'+src.split('/')[0]+'」已解压到网页所在的文件夹，且文件夹名称没有改动。也可直接打开 '+src+'。'}
+ film.pause();film.onloadedmetadata=()=>{if(last===epoch&&when>0)film.currentTime=Math.min(when,Math.max(0,film.duration-.054))}
+ film.src=src;film.load()
+ if(play)film.play().catch(()=>{})
+}
+function openFilm(k,orientation){
+ key=k;tall=Boolean(data[key][2]&&(orientation?orientation==='tall':matchMedia('(orientation:portrait)').matches))
+ tray.replaceChildren();data[k][3].forEach(([sec,cap])=>{const a=document.createElement('button'),b=document.createElement('span');b.textContent=stamp(sec);a.append(b,cap);a.onclick=()=>{film.currentTime=sec;film.play().catch(()=>{})};tray.append(a)})
+ room.showModal();project(0,true)
+}
+document.querySelectorAll('a[data-film]').forEach(a=>a.onclick=e=>{if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey)return;e.preventDefault();chosen=a;openFilm(a.dataset.film,a.dataset.screen)})
+sw.onclick=()=>{if(data[key][2]){tall=!tall;project(film.currentTime,!film.paused)}}
+id('quit').onclick=()=>room.close();room.onclose=()=>{last++;film.pause();film.removeAttribute('src');film.load();if(chosen)chosen.focus({preventScroll:true})}
+function cinema(){if(film.requestFullscreen)film.requestFullscreen().catch(()=>{});else if(film.webkitEnterFullscreen)film.webkitEnterFullscreen()}
+id('full').onclick=cinema
+document.addEventListener('keydown',e=>{if(!room.open||e.metaKey||e.ctrlKey||e.altKey)return;if(e.code==='KeyV')sw.click();if(e.code==='KeyF')cinema()})
+const lost=new Set()
+function hint(m){const f=m.getAttribute('src').split('/')[0];if(!roots.includes(f))return;lost.add(f);const block=id('missing');block.hidden=false;block.textContent='没有载入'+[...lost].map(q=>'「'+q+'」').join('、')+'。请先解压这些包，保持文件夹原名，与这个网页并排放好，再刷新。其余已下载的作品仍可播放。'}
+for(const el of [...document.images,id('trailer')]){el.addEventListener('error',()=>hint(el));if(el.error||el.complete&&el.naturalWidth===0)hint(el)}
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches) id('trailer').play().catch(()=>{})
+</script></body></html>

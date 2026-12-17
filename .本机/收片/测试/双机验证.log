@@ -1,0 +1,100 @@
+00:01.382  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/05-天亮啦.blend"
+00:01.766  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend"
+00:01.929  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend"
+Info: Saved as "05-天亮啦.blend"
+场景 ['05-天亮啦  ·  横屏', '05-天亮啦  ·  竖屏']
+校对 5 05-天亮啦  ·  横屏 05-天亮啦  ·  竖屏 差值 0.0 8.697509770172474e-07 486 487 2
+00:02.135  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend 486 False 4 1 missing []
+00:05.268  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/05-天亮啦/_00059.png 2.984
+00:05.374  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend 487 False 4 1 missing []
+00:09.191  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/05-天亮啦/_00059.png 3.544
+单机位与双机位结果 ['05-天亮啦', 59, '横屏', 109368, 0.0, 0, 0]
+00:09.315  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend 486 False 4 1 missing []
+00:12.668  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/05-天亮啦/_00059.png 3.072
+00:12.745  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend 487 False 4 1 missing []
+00:15.775  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/05-天亮啦/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/05-天亮啦/_00059.png 2.729
+单机位与双机位结果 ['05-天亮啦', 59, '竖屏', 109368, 0.0, 0, 0]
+00:15.872  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/24-几文钱.blend"
+00:16.258  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend"
+00:16.426  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+Info: Saved as "24-几文钱.blend"
+场景 ['24-几文钱  ·  横屏', '24-几文钱  ·  竖屏']
+校对 24 24-几文钱  ·  横屏 24-几文钱  ·  竖屏 差值 0.0 4.452390811593432e-07 671 672 2
+00:16.732  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend 671 False 4 1 missing []
+00:20.061  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/24-几文钱/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/24-几文钱/_00035.png 3.186
+00:20.166  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend 672 False 4 1 missing []
+00:23.174  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/24-几文钱/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/24-几文钱/_00035.png 2.696
+单机位与双机位结果 ['24-几文钱', 35, '横屏', 109368, 0.0, 0, 0]
+00:23.272  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend 671 False 4 1 missing []
+00:26.510  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/24-几文钱/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/24-几文钱/_00035.png 3.052
+00:26.603  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend 672 False 4 1 missing []
+00:30.149  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/24-几文钱/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/24-几文钱/_00035.png 3.315
+单机位与双机位结果 ['24-几文钱', 35, '竖屏', 109368, 0.0, 0, 0]
+00:30.295  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/25-不卖.blend"
+00:31.189  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend"
+00:31.516  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend"
+Info: Saved as "25-不卖.blend"
+场景 ['25-不卖  ·  横屏', '25-不卖  ·  竖屏']
+校对 25 25-不卖  ·  横屏 25-不卖  ·  竖屏 差值 0.0 7.934570334100499e-07 843 844 2
+00:32.178  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend 843 False 4 1 missing []
+00:35.329  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/25-不卖/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/25-不卖/_00050.png 2.924
+00:35.454  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend 844 False 4 1 missing []
+00:38.922  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/25-不卖/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/25-不卖/_00050.png 3.096
+单机位与双机位结果 ['25-不卖', 50, '横屏', 109368, 0.0, 0, 0]
+00:39.039  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend 843 False 4 1 missing []
+00:42.063  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/25-不卖/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/25-不卖/_00050.png 2.784
+00:42.176  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend 844 False 4 1 missing []
+00:45.468  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/25-不卖/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/25-不卖/_00050.png 2.987
+单机位与双机位结果 ['25-不卖', 50, '竖屏', 109368, 0.0, 0, 0]
+00:45.605  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/26-送你啦.blend"
+00:46.282  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend"
+00:46.526  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend"
+Info: Saved as "26-送你啦.blend"
+场景 ['26-送你啦  ·  横屏', '26-送你啦  ·  竖屏']
+校对 26 26-送你啦  ·  横屏 26-送你啦  ·  竖屏 差值 0.0 5.972620122918215e-07 843 844 2
+00:46.799  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend 843 False 4 1 missing []
+00:49.803  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单横/26-送你啦/_00040.png 2.826
+00:49.908  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend 844 False 4 1 missing []
+00:52.691  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双横/26-送你啦/_00040.png 2.568
+单机位与双机位结果 ['26-送你啦', 40, '横屏', 109368, 0.0, 0, 0]
+00:52.789  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend 843 False 4 1 missing []
+00:56.666  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/单竖/26-送你啦/_00040.png 3.637
+00:56.765  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend 844 False 4 1 missing []
+01:00.010  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/26-送你啦/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/两版比对/双竖/26-送你啦/_00040.png 2.932
+单机位与双机位结果 ['26-送你啦', 40, '竖屏', 109368, 0.0, 0, 0]
+实测完毕 27 12
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

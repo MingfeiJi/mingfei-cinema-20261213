@@ -1,0 +1,26 @@
+{
+ "ok": true,
+ "identity": "bot",
+ "dry_run": true,
+ "data": {
+  "api": [
+   {
+    "method": "POST",
+    "url": "/open-apis/im/v1/messages",
+    "params": {
+     "receive_id_type": "open_id"
+    },
+    "body": {
+     "content": "{\"zh_cn\":{\"content\":[[{\"tag\":\"md\",\"text\":\"**鸣飞，三个选题都已提交，3/3 检查通过。**\\n\\n点片名就能到原文档里看。每项都附了简短讲解和完整交付链接。\\n\\n[04 《汴河一日》｜39 秒三维漫游](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnPwS4Zj1te9lEAQcwH9ReMf)，另附《花过虹桥》MV\\n\\n[08 《听见错音》｜4K 钢琴盲听](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnx17KIiL7IdwNfnIxPayGlh)\\n\\n[09 《日蚀线》｜56 秒 4K 短片](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnXpPabbIFUeW9SVrg3oKb4g)\\n\\n三条视频都已在飞书网页里点开试播，下载的原片也和提交前一致。\\n\\n[打开选题原文档](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb)　·　[查看完整交付文档《鸣飞放映室》](https://my.feishu.cn/docx/HE4Xd6T39o7Vdrx8l0zcV7Vlnbh)\"}]]}}",
+     "msg_type": "post",
+     "receive_id": "ou_fe0cb82d19d1fa90c7c9b231212a3edf",
+     "uuid": "mf-film-04-08-09-doc-final-20261214"
+    }
+   }
+  ],
+  "context": {
+   "app_id": "cli_aa21124a48b81bea",
+   "user_open_id": "ou_fe0cb82d19d1fa90c7c9b231212a3edf"
+  }
+ }
+}

@@ -1,0 +1,53 @@
+00:01.100  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 花娘 height 1.4770000371932983 parts 62
+00:26.601  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/花娘/_000.jpg'
+TURN 花娘 0 24.861
+00:35.300  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/花娘/_011.jpg'
+TURN 花娘 11 8.67
+00:42.891  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/花娘/_024.jpg'
+TURN 花娘 24 7.588
+00:52.888  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/花娘/_048.jpg'
+TURN 花娘 48 9.998
+00:52.896  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 罗娘 height 1.4929999504089355 parts 50
+01:03.986  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/罗娘/_000.jpg'
+TURN 罗娘 0 9.983
+01:09.810  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/罗娘/_011.jpg'
+TURN 罗娘 11 5.826
+01:18.207  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/罗娘/_024.jpg'
+TURN 罗娘 24 8.392
+01:22.764  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/罗娘/_048.jpg'
+TURN 罗娘 48 4.552
+01:22.768  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 茶娘 height 1.4610000047683716 parts 55
+01:33.201  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/茶娘/_000.jpg'
+TURN 茶娘 0 9.229
+01:38.284  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/茶娘/_011.jpg'
+TURN 茶娘 11 5.084
+01:45.317  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/茶娘/_024.jpg'
+TURN 茶娘 24 7.031
+01:50.185  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/茶娘/_048.jpg'
+TURN 茶娘 48 4.869
+01:50.194  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 船工 height 1.5640000495910644 parts 42
+02:01.737  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/船工/_000.jpg'
+TURN 船工 0 10.454
+02:08.909  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/船工/_011.jpg'
+TURN 船工 11 7.168
+02:13.648  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/船工/_024.jpg'
+TURN 船工 24 4.738
+02:21.705  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/船工/_048.jpg'
+TURN 船工 48 8.057
+02:21.715  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 素胎 height 1.4770000371932983 parts 62
+02:36.581  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/素胎/_000.jpg'
+TURN 素胎 0 14.022
+02:43.101  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/素胎/_011.jpg'
+TURN 素胎 11 6.515
+02:50.882  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/素胎/_024.jpg'
+TURN 素胎 24 7.778
+02:55.156  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/群像/角度/素胎/_048.jpg'
+TURN 素胎 48 4.273
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

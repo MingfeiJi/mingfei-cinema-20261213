@@ -1,0 +1,19 @@
+00:10.151  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-转身赠花.blend"
+00:10.788  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+ACTOR 花娘 height 1.4770000371932983 parts 62
+转台 花娘 96
+00:11.535  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+ACTOR 罗娘 height 1.4929999504089355 parts 50
+转台 罗娘 96
+00:12.123  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+ACTOR 茶娘 height 1.4610000047683716 parts 55
+转台 茶娘 96
+00:12.705  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+ACTOR 船工 height 1.5640000495910644 parts 42
+转台 船工 96
+00:13.165  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+ACTOR 素胎 height 1.4770000371932983 parts 62
+转台 素胎 96
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

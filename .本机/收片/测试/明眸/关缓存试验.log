@@ -1,0 +1,16 @@
+00:01.040  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/汴河人物-四人转台.blend"
+00:03.637  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/明眸/场景/Blender/核对-汴河人物-四人转台.blend"
+Info: Saved as "核对-汴河人物-四人转台.blend"
+不匹配 Blender/汴河人物-四人转台.blend ['images', 'pics']
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/逐格存场.py", line 79, in <module>
+    for src in todo:make(src)
+                    ~~~~^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/逐格存场.py", line 67, in make
+    raise RuntimeError('保留原场景')
+RuntimeError: 保留原场景
+
+Error: script failed, file: '../测试/逐格存场.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

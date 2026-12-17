@@ -1,0 +1,26 @@
+00:01.686  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/一眼汴京/循环剪辑.blend"
+00:01.789  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0001.png'
+00:01.964  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0019.png'
+00:02.087  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0040.png'
+00:02.144  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0042.png'
+00:02.320  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0043.png'
+00:02.406  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0045.png'
+00:02.510  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0095.png'
+00:02.701  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0116.png'
+00:02.847  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0117.png'
+00:03.217  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0186.png'
+00:03.556  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0256.png'
+00:03.664  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0257.png'
+00:03.858  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0283.png'
+00:03.959  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0308.png'
+00:04.092  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0359.png'
+00:04.145  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-0360.png'
+00:04.479  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/环-有字.png'
+Info: Saved as "循环剪辑.blend"
+时间线核过 4 4 2 16
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit
+逐帧变化 1.8209907 60.981796 接缝和切镜 [4.4998, 60.9818, 56.8638, 51.7673] 最低对比度 33.017315 亮度 28.167046 123.43717
+复开取样 [2.07121, 2.15435, 2.24612, 2.25844, 2.21311, 2.21932, 2.15153, 2.13232, 2.49189, 2.57186, 2.65199, 2.27724, 2.22003, 2.03421, 2.04761, 2.06285] 歌词像素差 55.0 108
+影片、时间线、重剪通过 一眼汴京.mp4 87096219 -15.1 -4.7

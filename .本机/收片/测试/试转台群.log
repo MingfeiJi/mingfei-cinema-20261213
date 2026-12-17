@@ -1,0 +1,43 @@
+00:01.059  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 罗娘 height 1.4929999504089355 parts 50
+00:05.642  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/罗娘/_000.jpg'
+TURN 罗娘 0 3.939
+00:09.774  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/罗娘/_011.jpg'
+TURN 罗娘 11 4.15
+00:12.602  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/罗娘/_024.jpg'
+TURN 罗娘 24 2.809
+00:15.092  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/罗娘/_048.jpg'
+TURN 罗娘 48 2.49
+00:15.099  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 茶娘 height 1.4610000047683716 parts 55
+00:19.755  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/茶娘/_000.jpg'
+TURN 茶娘 0 3.823
+00:22.154  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/茶娘/_011.jpg'
+TURN 茶娘 11 2.397
+00:26.737  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/茶娘/_024.jpg'
+TURN 茶娘 24 4.72
+00:30.355  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/茶娘/_048.jpg'
+TURN 茶娘 48 3.514
+00:30.420  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 船工 height 1.5640000495910644 parts 42
+00:35.462  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/船工/_000.jpg'
+TURN 船工 0 3.997
+00:38.862  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/船工/_011.jpg'
+TURN 船工 11 3.394
+00:42.300  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/船工/_024.jpg'
+TURN 船工 24 3.447
+00:44.958  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/船工/_048.jpg'
+TURN 船工 48 2.647
+00:44.975  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 素胎 height 1.4770000371932983 parts 62
+00:49.088  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/素胎/_000.jpg'
+TURN 素胎 0 3.348
+00:51.556  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/素胎/_011.jpg'
+TURN 素胎 11 2.472
+00:53.708  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/素胎/_024.jpg'
+TURN 素胎 24 2.756
+00:57.777  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/素胎/_048.jpg'
+TURN 素胎 48 3.404
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

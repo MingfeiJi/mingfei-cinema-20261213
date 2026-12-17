@@ -1,0 +1,27 @@
+00:00.816  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/05-天亮啦.blend"
+Info: Saved as "05-天亮啦.blend"
+SAVE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend
+00:01.435  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/05-天亮啦.blend"
+场景 ['05-天亮啦  ·  横屏', '05-天亮啦  ·  竖屏']
+校对 5 05-天亮啦  ·  横屏 05-天亮啦  ·  竖屏 差值 0.0 8.697509770172474e-07 486 487 2
+00:01.770  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/17-花过虹桥.blend"
+Info: Saved as "17-花过虹桥.blend"
+SAVE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend
+00:03.251  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/17-花过虹桥.blend"
+场景 ['17-花过虹桥  ·  横屏', '17-花过虹桥  ·  竖屏']
+校对 17 17-花过虹桥  ·  横屏 17-花过虹桥  ·  竖屏 差值 0.0 7.171630862501388e-07 2411 2412 2
+00:04.154  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/01-灯下海棠.blend"
+Info: Saved as "01-灯下海棠.blend"
+SAVE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/01-灯下海棠.blend
+00:04.375  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/01-灯下海棠.blend"
+场景 ['01-灯下海棠  ·  横屏', '01-灯下海棠  ·  竖屏']
+校对 1 01-灯下海棠  ·  横屏 01-灯下海棠  ·  竖屏 差值 0.0 8.087158249736603e-07 152 153 1
+00:04.447  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/镜头/23-夜问.blend"
+Info: Saved as "23-夜问.blend"
+SAVE /Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/23-夜问.blend
+00:05.256  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/片场/镜头/23-夜问.blend"
+场景 ['23-夜问  ·  横屏', '23-夜问  ·  竖屏']
+校对 23 23-夜问  ·  横屏 23-夜问  ·  竖屏 差值 0.0 7.524632970046241e-07 841 842 2
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

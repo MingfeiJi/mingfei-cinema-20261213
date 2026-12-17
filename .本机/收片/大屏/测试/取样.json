@@ -1,0 +1,50 @@
+[
+ {
+  "key": 23,
+  "samples": 22,
+  "min_samples": 9,
+  "threshold": 0.059,
+  "blur": 0.276,
+  "compression": 40,
+  "frames": [
+   4
+  ],
+  "size": [
+   3840,
+   2160
+  ],
+  "scale": 100
+ },
+ {
+  "key": 22,
+  "samples": 22,
+  "min_samples": 9,
+  "threshold": 0.059,
+  "blur": 0.357,
+  "compression": 40,
+  "frames": [
+   110
+  ],
+  "size": [
+   3840,
+   2160
+  ],
+  "scale": 100
+ },
+ {
+  "key": 26,
+  "samples": 19,
+  "min_samples": 9,
+  "threshold": 0.051,
+  "blur": 0.33,
+  "compression": 40,
+  "frames": [
+   40
+  ],
+  "size": [
+   3840,
+   2160
+  ],
+  "scale": 100
+ }
+]

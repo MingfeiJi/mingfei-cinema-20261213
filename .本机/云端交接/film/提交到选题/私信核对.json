@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "identity": "bot",
+ "data": {
+  "messages": [
+   {
+    "chat_id": "oc_a2b11f4ac6289b060a6af6b9c2313caa",
+    "content": "**鸣飞，三个选题都已提交，3/3 检查通过。**\n\n点片名就能到原文档里看。每项都附了简短讲解和完整交付链接。\n\n[04 《汴河一日》｜39 秒三维漫游](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnPwS4Zj1te9lEAQcwH9ReMf)，另附《花过虹桥》MV\n\n[08 《听见错音》｜4K 钢琴盲听](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnx17KIiL7IdwNfnIxPayGlh)\n\n[09 《日蚀线》｜56 秒 4K 短片](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnXpPabbIFUeW9SVrg3oKb4g)\n\n三条视频都已在飞书网页里点开试播，下载的原片也和提交前一致。\n\n[打开选题原文档](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb)　·　[查看完整交付文档《鸣飞放映室》](https://my.feishu.cn/docx/HE4Xd6T39o7Vdrx8l0zcV7Vlnbh)",
+    "create_time": "2026-12-14 11:52",
+    "deleted": false,
+    "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a2b11f4ac6289b060a6af6b9c2313caa&position=43",
+    "message_id": "om_x100b7ec2cedcb4acc3a998e7d757648",
+    "message_position": "43",
+    "msg_type": "post",
+    "sender": {
+     "id": "cli_aa21124a48b81bea",
+     "id_type": "app_id",
+     "name": "纪鸣飞的飞书 CLI",
+     "open_bot_id": "ou_fa5a8bbc03542bc800c79ecfdab6d0df",
+     "sender_i18n_names": {
+      "en_us": "纪鸣飞的飞书 CLI",
+      "zh_cn": "纪鸣飞的飞书 CLI"
+     },
+     "sender_type": "app",
+     "tenant_key": "2cb2b923d1cfd75d"
+    },
+    "updated": false
+   }
+  ],
+  "total": 1
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "ok": true,
+ "identity": "bot",
+ "data": {
+  "messages": [
+   {
+    "chat_id": "oc_a2b11f4ac6289b060a6af6b9c2313caa",
+    "content": "**工程包和文档都补齐了。**\n\n三条视频下方各有一份工程 ZIP 和一份操作与验收 PDF。点下面的片名就能定位到附件。\n\n[04 《汴河一日》｜三维漫游、三视图和 3 个 Blender 角色工程](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcnPxKYHXvR4VeDgL4N3wvSWb)\n\n[08 《听见错音》｜互动扒谱、真实吉他样例和手机盲听](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcn5bNX1Zy5kHaa2aGGGSA3dd)\n\n[09 《日蚀线》｜4K 原片、渲染源码和配乐脚本](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb#doxcna9xC8OQdZ7sZFJPVkUA2Ye)\n\n6 个附件都从原文档下载核对过，和提交文件一致。请完整解压后按 PDF 第一页的说明打开。\n\n[原选题文档](https://vvgz196r3dd.feishu.cn/docx/MQLhdtOgdoIi5ZxnALLcbfwqnGb)　·　[完整交付文档](https://my.feishu.cn/docx/HE4Xd6T39o7Vdrx8l0zcV7Vlnbh)",
+    "create_time": "2026-12-14 12:20",
+    "deleted": false,
+    "message_app_link": "https://applink.feishu.cn/client/chat/open?openChatId=oc_a2b11f4ac6289b060a6af6b9c2313caa&position=45",
+    "message_id": "om_x100b7ec2a72208a0de381a78995428f",
+    "message_position": "45",
+    "msg_type": "post",
+    "sender": {
+     "id": "cli_aa21124a48b81bea",
+     "id_type": "app_id",
+     "name": "纪鸣飞的飞书 CLI",
+     "open_bot_id": "ou_fa5a8bbc03542bc800c79ecfdab6d0df",
+     "sender_i18n_names": {
+      "en_us": "纪鸣飞的飞书 CLI",
+      "zh_cn": "纪鸣飞的飞书 CLI"
+     },
+     "sender_type": "app",
+     "tenant_key": "2cb2b923d1cfd75d"
+    },
+    "updated": false
+   }
+  ],
+  "total": 1
+ }
+}

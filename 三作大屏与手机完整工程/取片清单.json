@@ -1,0 +1,634 @@
+{
+ "project": "一声千里",
+ "recommended": "一声千里/一声千里-4K.mp4",
+ "phone": "一声千里/一声千里-竖屏.mp4",
+ "player": "大屏放映.html",
+ "press": "发布文案.txt",
+ "cover": "一声千里/封面.jpg",
+ "playerKeys": {
+  "1–5": "选择作品",
+  "Space": "播放或暂停",
+  "H": "隐藏或恢复界面",
+  "B": "按当前时间切换版本",
+  "F": "全屏",
+  "V": "切换横竖屏",
+  "← →": "暂停并逐帧",
+  "Esc": "退出全屏或恢复界面"
+ },
+ "files": [
+  {
+   "key": "show",
+   "version": "4K",
+   "title": "一声千里",
+   "file": "一声千里/一声千里-4K.mp4",
+   "bytes": 307104899,
+   "poster": "放映海报/星河.jpg",
+   "sha256": "32550b04d75112fa1d37b1391b4e4c6a2340eda0665d80f4a13b5184d5d4cdd6",
+   "player": "大屏放映.html?film=show",
+   "width": 3840,
+   "height": 2160,
+   "fps": 24,
+   "frames": 936,
+   "seconds": 39.0,
+   "audioHz": 48000,
+   "tip": "听船舷上的两声轻响。等谱线卷进星空，看冰带把最后一束光交给谁。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "船过虹桥",
+     "cue": "大屏放映.html?film=show&h=1&t=0"
+    },
+    {
+     "t": 4.625,
+     "title": "花落水面",
+     "cue": "大屏放映.html?film=show&h=1&t=4.625"
+    },
+    {
+     "t": 6.5,
+     "title": "琴声接上",
+     "cue": "大屏放映.html?film=show&h=1&t=6.5"
+    },
+    {
+     "t": 13.75,
+     "title": "谱线卷起",
+     "cue": "大屏放映.html?film=show&h=1&t=13.75"
+    },
+    {
+     "t": 20.25,
+     "title": "驶入日蚀",
+     "cue": "大屏放映.html?film=show&h=1&t=20.25"
+    },
+    {
+     "t": 26.75,
+     "title": "冰环回声",
+     "cue": "大屏放映.html?film=show&h=1&t=26.75"
+    },
+    {
+     "t": 28.875,
+     "title": "月下送花",
+     "cue": "大屏放映.html?film=show&h=1&t=28.875"
+    }
+   ]
+  },
+  {
+   "key": "show",
+   "version": "解说底片",
+   "title": "一声千里",
+   "file": "一声千里/一声千里-配解说.mp4",
+   "bytes": 109199694,
+   "poster": "放映海报/星河.jpg",
+   "sha256": "e00d838b281ad692c35fe504b88377f29a23756fbeef6f6c97e5174da3d0d843",
+   "player": "大屏放映.html?film=show&v=alt",
+   "width": 1920,
+   "height": 1080,
+   "fps": 24,
+   "frames": 936,
+   "seconds": 39.0,
+   "audioHz": 48000,
+   "tip": "这版留出说话的空间。歌声换成了敲船、风声和弦音，解说词可按自己的语速改。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "船过虹桥",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=0"
+    },
+    {
+     "t": 4.625,
+     "title": "花落水面",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=4.625"
+    },
+    {
+     "t": 6.5,
+     "title": "琴声接上",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=6.5"
+    },
+    {
+     "t": 13.75,
+     "title": "谱线卷起",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=13.75"
+    },
+    {
+     "t": 20.25,
+     "title": "驶入日蚀",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=20.25"
+    },
+    {
+     "t": 26.75,
+     "title": "冰环回声",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=26.75"
+    },
+    {
+     "t": 28.875,
+     "title": "月下送花",
+     "cue": "大屏放映.html?film=show&v=alt&h=1&t=28.875"
+    }
+   ]
+  },
+  {
+   "key": "show",
+   "version": "竖屏",
+   "title": "一声千里",
+   "file": "一声千里/一声千里-竖屏.mp4",
+   "bytes": 113913979,
+   "poster": "一声千里/封面-竖屏.jpg",
+   "sha256": "c5bee40f7836d54bfbf50d7e2393c227d9f3ce308be05b83d286be39d75ed346",
+   "player": "大屏放映.html?film=show&v=phone",
+   "width": 1080,
+   "height": 1920,
+   "fps": 24,
+   "frames": 936,
+   "seconds": 39.0,
+   "audioHz": 48000,
+   "tip": "桥上人的眼神、上下两行曲谱、斜穿竖屏的冰环，都按手机画面重新取景。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "船过虹桥",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=0"
+    },
+    {
+     "t": 4.625,
+     "title": "花落水面",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=4.625"
+    },
+    {
+     "t": 6.5,
+     "title": "琴声接上",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=6.5"
+    },
+    {
+     "t": 13.75,
+     "title": "谱线卷起",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=13.75"
+    },
+    {
+     "t": 20.25,
+     "title": "驶入日蚀",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=20.25"
+    },
+    {
+     "t": 26.75,
+     "title": "冰环回声",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=26.75"
+    },
+    {
+     "t": 28.875,
+     "title": "月下送花",
+     "cue": "大屏放映.html?film=show&v=phone&h=1&t=28.875"
+    }
+   ]
+  },
+  {
+   "key": "river",
+   "version": "4K",
+   "title": "花过虹桥",
+   "file": "04-行舟/花过虹桥-十五秒横屏-4K.mp4",
+   "bytes": 144573667,
+   "poster": "放映海报/花娘.jpg",
+   "sha256": "6233a3874a7dc0d2c714bb0878f971bac3133ad459857632fa282fa75ed31675",
+   "player": "大屏放映.html?film=river",
+   "width": 3840,
+   "height": 2160,
+   "fps": 24,
+   "frames": 360,
+   "seconds": 15.0,
+   "audioHz": 48000,
+   "tip": "从花娘眸光里的灯，到虹桥上空的月亮。船从脚下穿过，天色跟着一瓣花暗下来。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "花娘抬眼",
+     "cue": "大屏放映.html?film=river&h=1&t=0"
+    },
+    {
+     "t": 1.375,
+     "title": "船到桥下",
+     "cue": "大屏放映.html?film=river&h=1&t=1.375"
+    },
+    {
+     "t": 2.834,
+     "title": "越过桥面",
+     "cue": "大屏放映.html?film=river&h=1&t=2.834"
+    },
+    {
+     "t": 4.88,
+     "title": "涟漪",
+     "cue": "大屏放映.html?film=river&h=1&t=4.88"
+    },
+    {
+     "t": 6.5,
+     "title": "灯火满城",
+     "cue": "大屏放映.html?film=river&h=1&t=6.5"
+    },
+    {
+     "t": 10.375,
+     "title": "递花",
+     "cue": "大屏放映.html?film=river&h=1&t=10.375"
+    }
+   ]
+  },
+  {
+   "key": "river",
+   "version": "解说底片",
+   "title": "花过虹桥",
+   "file": "04-行舟/十五秒-横屏-配解说.mp4",
+   "bytes": 54675583,
+   "poster": "放映海报/花娘.jpg",
+   "sha256": "f71bc9e21ab4e7ae0c84fe74b44a8ca7a3e2f018e2e3281e8739a3f76ae48426",
+   "player": "大屏放映.html?film=river&v=alt",
+   "width": 1920,
+   "height": 1080,
+   "fps": 24,
+   "frames": 360,
+   "seconds": 15.0,
+   "audioHz": 48000,
+   "tip": "没有歌声、片名和歌词。开头两声敲船可以用来对准第一句旁白。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "花娘抬眼",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=0"
+    },
+    {
+     "t": 1.375,
+     "title": "船到桥下",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=1.375"
+    },
+    {
+     "t": 2.834,
+     "title": "越过桥面",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=2.834"
+    },
+    {
+     "t": 4.88,
+     "title": "涟漪",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=4.88"
+    },
+    {
+     "t": 6.5,
+     "title": "灯火满城",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=6.5"
+    },
+    {
+     "t": 10.375,
+     "title": "递花",
+     "cue": "大屏放映.html?film=river&v=alt&h=1&t=10.375"
+    }
+   ]
+  },
+  {
+   "key": "river",
+   "version": "竖屏",
+   "title": "花过虹桥",
+   "file": "04-行舟/花过虹桥-十五秒竖屏.mp4",
+   "bytes": 50472727,
+   "poster": "放映海报/竖屏海棠.jpg",
+   "sha256": "c98a34ee6fe27803d87ce224eaf386b9653de59af1ca71703ecfa60d6d2a9ec9",
+   "player": "大屏放映.html?film=river&v=phone",
+   "width": 1080,
+   "height": 1920,
+   "fps": 24,
+   "frames": 360,
+   "seconds": 15.0,
+   "audioHz": 48000,
+   "tip": "竖屏机位靠近花娘，桥和灯影从她身后升起来。留意右下角递向镜头的那枝花。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "花娘抬眼",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=0"
+    },
+    {
+     "t": 1.375,
+     "title": "船到桥下",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=1.375"
+    },
+    {
+     "t": 2.834,
+     "title": "越过桥面",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=2.834"
+    },
+    {
+     "t": 4.88,
+     "title": "涟漪",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=4.88"
+    },
+    {
+     "t": 6.5,
+     "title": "灯火满城",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=6.5"
+    },
+    {
+     "t": 10.375,
+     "title": "递花",
+     "cue": "大屏放映.html?film=river&v=phone&h=1&t=10.375"
+    }
+   ]
+  },
+  {
+   "key": "guess",
+   "version": "竖屏",
+   "title": "第几个音变了",
+   "file": "08-手机盲听/preview.mp4",
+   "bytes": 19553355,
+   "poster": "放映海报/盲听.jpg",
+   "sha256": "fb4250073334322ee4181f20d82ba67bf69cacb014875236ee6c48f16fd1b99a",
+   "player": "大屏放映.html?film=guess",
+   "width": 1080,
+   "height": 1920,
+   "fps": 30,
+   "frames": 641,
+   "seconds": 21.36667,
+   "audioHz": 44100,
+   "tip": "第一遍看着谱子听，第二遍在心里数到十。揭晓前，点一下暂停，记住你的答案。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "原谱",
+     "cue": "大屏放映.html?film=guess&h=1&t=0"
+    },
+    {
+     "t": 4.267,
+     "title": "只听旋律",
+     "cue": "大屏放映.html?film=guess&h=1&t=4.267"
+    },
+    {
+     "t": 8.18,
+     "title": "想好了吗",
+     "cue": "大屏放映.html?film=guess&h=1&t=8.18"
+    },
+    {
+     "t": 9.267,
+     "title": "揭晓",
+     "cue": "大屏放映.html?film=guess&h=1&t=9.267"
+    },
+    {
+     "t": 11.7,
+     "title": "再听一次",
+     "cue": "大屏放映.html?film=guess&h=1&t=11.7"
+    }
+   ]
+  },
+  {
+   "key": "keys",
+   "version": "4K",
+   "title": "山雨初歇",
+   "file": "08-琴谱大屏/听见错音-4K.mp4",
+   "bytes": 86062880,
+   "poster": "放映海报/琴谱.jpg",
+   "sha256": "2d2aa90019659add5f8caf3bf6431bf8bc39afe7a4f9b29e77ffa96e518aba7e",
+   "player": "大屏放映.html?film=keys",
+   "width": 3840,
+   "height": 2160,
+   "fps": 30,
+   "frames": 1165,
+   "seconds": 38.83333,
+   "audioHz": 44100,
+   "tip": "跟着金线听一遍，再看三枚朱圈落在哪里。点「亲自听谱」，试试导入自己的录音。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "跟谱盲听",
+     "cue": "大屏放映.html?film=keys&h=1&t=0"
+    },
+    {
+     "t": 15.17,
+     "title": "朱圈标错",
+     "cue": "大屏放映.html?film=keys&h=1&t=15.17"
+    },
+    {
+     "t": 18.7,
+     "title": "第一处",
+     "cue": "大屏放映.html?film=keys&h=1&t=18.7"
+    },
+    {
+     "t": 23.43,
+     "title": "第二处",
+     "cue": "大屏放映.html?film=keys&h=1&t=23.43"
+    },
+    {
+     "t": 28.29,
+     "title": "第三处",
+     "cue": "大屏放映.html?film=keys&h=1&t=28.29"
+    },
+    {
+     "t": 32.47,
+     "title": "尾声",
+     "cue": "大屏放映.html?film=keys&h=1&t=32.47"
+    }
+   ]
+  },
+  {
+   "key": "keys",
+   "version": "原画幅",
+   "title": "山雨初歇",
+   "file": "08-听见错音/preview.mp4",
+   "bytes": 20856791,
+   "poster": "放映海报/琴谱.jpg",
+   "sha256": "30890a0c6ed233ecfc77b7752f15e624debde06fea367f066514bdefdd743a04",
+   "player": "大屏放映.html?film=keys&v=alt",
+   "width": 1920,
+   "height": 1080,
+   "fps": 30,
+   "frames": 1165,
+   "seconds": 38.83333,
+   "audioHz": 44100,
+   "tip": "这一版按原来的 1920 × 1080 画布绘谱。切回 4K 重绘，回到同一颗琴键。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "跟谱盲听",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=0"
+    },
+    {
+     "t": 15.17,
+     "title": "朱圈标错",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=15.17"
+    },
+    {
+     "t": 18.7,
+     "title": "第一处",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=18.7"
+    },
+    {
+     "t": 23.43,
+     "title": "第二处",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=23.43"
+    },
+    {
+     "t": 28.29,
+     "title": "第三处",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=28.29"
+    },
+    {
+     "t": 32.47,
+     "title": "尾声",
+     "cue": "大屏放映.html?film=keys&v=alt&h=1&t=32.47"
+    }
+   ]
+  },
+  {
+   "key": "orbit",
+   "version": "4K",
+   "title": "日蚀线",
+   "file": "09-冰环大屏/日蚀线-4K.mp4",
+   "bytes": 323816900,
+   "poster": "放映海报/冰环.jpg",
+   "sha256": "790c54bc512b6395a4d995dacafcfcb71cf80c2298465cf85b53e34498c0152f",
+   "player": "大屏放映.html?film=orbit",
+   "width": 3840,
+   "height": 2160,
+   "fps": 24,
+   "frames": 1344,
+   "seconds": 56.0,
+   "audioHz": 48000,
+   "tip": "两短一长。探测器进影后，第三声迟迟不来。最后七秒，留意左下方的冰环。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "光圈",
+     "cue": "大屏放映.html?film=orbit&h=1&t=0"
+    },
+    {
+     "t": 5.7,
+     "title": "掠过风暴",
+     "cue": "大屏放映.html?film=orbit&h=1&t=5.7"
+    },
+    {
+     "t": 11.5,
+     "title": "翻入环下",
+     "cue": "大屏放映.html?film=orbit&h=1&t=11.5"
+    },
+    {
+     "t": 22.75,
+     "title": "入影",
+     "cue": "大屏放映.html?film=orbit&h=1&t=22.75"
+    },
+    {
+     "t": 31.875,
+     "title": "冰面日出",
+     "cue": "大屏放映.html?film=orbit&h=1&t=31.875"
+    },
+    {
+     "t": 40.1,
+     "title": "远去",
+     "cue": "大屏放映.html?film=orbit&h=1&t=40.1"
+    },
+    {
+     "t": 48.9,
+     "title": "三束光",
+     "cue": "大屏放映.html?film=orbit&h=1&t=48.9"
+    }
+   ]
+  },
+  {
+   "key": "orbit",
+   "version": "宽银幕",
+   "title": "日蚀线",
+   "file": "09-日蚀线/preview.mp4",
+   "bytes": 75672446,
+   "poster": "放映海报/冰环.jpg",
+   "sha256": "e2d0a92ad3bc38344c412682f6c23e929308e9f5de2a9eca15190459c0cc59e4",
+   "player": "大屏放映.html?film=orbit&v=alt",
+   "width": 1920,
+   "height": 1080,
+   "fps": 24,
+   "frames": 1344,
+   "seconds": 56.0,
+   "audioHz": 48000,
+   "tip": "宽银幕版的上下视野较窄。切换时保持同一时间，可以比较冰带的轮廓和太阳翼的投影。",
+   "cues": [
+    {
+     "t": 0,
+     "title": "光圈",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=0"
+    },
+    {
+     "t": 5.7,
+     "title": "掠过风暴",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=5.7"
+    },
+    {
+     "t": 11.5,
+     "title": "翻入环下",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=11.5"
+    },
+    {
+     "t": 22.75,
+     "title": "入影",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=22.75"
+    },
+    {
+     "t": 31.875,
+     "title": "冰面日出",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=31.875"
+    },
+    {
+     "t": 40.1,
+     "title": "远去",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=40.1"
+    },
+    {
+     "t": 48.9,
+     "title": "三束光",
+     "cue": "大屏放映.html?film=orbit&v=alt&h=1&t=48.9"
+    }
+   ]
+  }
+ ],
+ "opening": {
+  "seconds": 3,
+  "audio": "一声千里/片头/抬眸.wav",
+  "use": "可独立剪入片头，或仅取封面。联映原片未包含这三秒。",
+  "takes": [
+   {
+    "file": "一声千里/片头/抬眸-横屏.mp4",
+    "poster": "一声千里/片头/抬眸-横屏.jpg",
+    "sha256": "4fb5f61aa305c4ee367ea686e489f85a8ce2614d1ea8be2a815f2f67ec2a7b8d",
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 72
+   },
+   {
+    "file": "一声千里/片头/抬眸-竖屏.mp4",
+    "poster": "一声千里/片头/抬眸-竖屏.jpg",
+    "sha256": "24be760f8b3c23097ad1fd5d63acfe81e3787eb26f0310ec3432aea787ed48d1",
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "frames": 72
+   }
+  ]
+ },
+ "interactive": "08-听见错音/index.html",
+ "speaking": {
+  "video": "一声千里/一声千里-配解说.mp4",
+  "bed": "一声千里/声音/一声千里-解说底乐.wav",
+  "copy": "一声千里/解说示例.srt",
+  "tip": "6 段解说时间内贴近人声的音量已收低，尚未配人声。底片已有底乐，使用单独音轨前先静音。"
+ },
+ "credits": {
+  "piano": "Salamander Grand Piano v3 · Alexander Holm · CC BY 3.0 · edited, arranged, pitch-shifted and mixed",
+  "source": "https://github.com/sfzinstruments/SalamanderGrandPiano",
+  "license": "https://creativecommons.org/licenses/by/3.0/",
+  "team": "《听见错音》由可达鸭和鸣飞共同选题",
+  "AI": "角色与画面设定、远景、手卷和题字由 imagegen 辅助。女声与伴奏由 ACE-Step 合成。",
+  "guide": "发布文案.txt"
+ },
+ "edit": {
+  "cuts": "一声千里/剪点.csv",
+  "original": "一声千里/声音/一声千里.wav",
+  "stems": [
+   "一声千里/声音/分轨/01-船声与演唱.wav",
+   "一声千里/声音/分轨/02-钢琴.wav",
+   "一声千里/声音/分轨/03-日蚀与回声.wav",
+   "一声千里/声音/分轨/04-谱线与星光.wav"
+  ],
+  "timing": "所有分轨从零秒开始，24 位，48 kHz 立体声",
+  "notes": "一声千里/验收.md",
+  "compare": "08-听见错音/验收.md",
+  "vertical": "08-手机盲听/验收.md",
+  "space": "09-日蚀线/验收.md"
+ }
+}

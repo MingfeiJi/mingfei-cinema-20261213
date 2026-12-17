@@ -1,0 +1,242 @@
+[
+ {
+  "key": 23,
+  "samples": 22,
+  "min_samples": 9,
+  "threshold": 0.059,
+  "blur": 0.276,
+  "compression": 55,
+  "frames": [
+   41
+  ],
+  "folder": "测试/先行画格/23-夜问"
+ },
+ {
+  "key": 26,
+  "samples": 19,
+  "min_samples": 9,
+  "threshold": 0.051,
+  "blur": 0.33,
+  "compression": 55,
+  "frames": [
+   40
+  ],
+  "folder": "测试/先行画格/26-送你啦"
+ },
+ {
+  "key": 22,
+  "samples": 22,
+  "min_samples": 9,
+  "threshold": 0.059,
+  "blur": 0.357,
+  "compression": 55,
+  "frames": [
+   70
+  ],
+  "folder": "测试/先行画格/22-汴京月"
+ },
+ {
+  "key": 17,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.371,
+  "compression": 55,
+  "frames": [
+   60
+  ],
+  "folder": "测试/先行画格/17-花过虹桥"
+ },
+ {
+  "key": 18,
+  "samples": 18,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.302,
+  "compression": 55,
+  "frames": [
+   38
+  ],
+  "folder": "测试/先行画格/18-桥上人"
+ },
+ {
+  "key": 25,
+  "samples": 21,
+  "min_samples": 10,
+  "threshold": 0.051,
+  "blur": 0.25,
+  "compression": 55,
+  "frames": [
+   44
+  ],
+  "folder": "测试/先行画格/25-不卖"
+ },
+ {
+  "key": 21,
+  "samples": 18,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.286,
+  "compression": 55,
+  "frames": [
+   37
+  ],
+  "folder": "测试/先行画格/21-千盏"
+ },
+ {
+  "key": 16,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.347,
+  "compression": 55,
+  "frames": [
+   42
+  ],
+  "folder": "测试/先行画格/16-落桅"
+ },
+ {
+  "key": 3,
+  "samples": 20,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.304,
+  "compression": 55,
+  "frames": [
+   46
+  ],
+  "folder": "测试/先行画格/03-汴河醒来"
+ },
+ {
+  "key": 13,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.293,
+  "frames": [
+   30
+  ],
+  "folder": "测试/先行画格/13-循声"
+ },
+ {
+  "key": 20,
+  "samples": 21,
+  "min_samples": 9,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.324,
+  "frames": [
+   30
+  ],
+  "folder": "测试/先行画格/20-入水"
+ },
+ {
+  "key": 19,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.386,
+  "compression": 55,
+  "frames": [
+   33
+  ],
+  "folder": "测试/先行画格/19-相认"
+ },
+ {
+  "key": 24,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.31,
+  "compression": 55,
+  "frames": [
+   34
+  ],
+  "folder": "测试/先行画格/24-几文钱"
+ },
+ {
+  "key": 12,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.346,
+  "frames": [
+   36
+  ],
+  "folder": "测试/先行画格/12-桨声"
+ },
+ {
+  "key": 14,
+  "samples": 17,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.324,
+  "frames": [
+   14
+  ],
+  "folder": "测试/先行画格/14-信号"
+ },
+ {
+  "key": 9,
+  "samples": 15,
+  "min_samples": 6,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "frames": [
+   38
+  ],
+  "folder": "测试/先行画格/09-分花"
+ },
+ {
+  "key": 8,
+  "samples": 11,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "frames": [
+   36
+  ],
+  "folder": "测试/先行画格/08-春来"
+ },
+ {
+  "key": 7,
+  "samples": 16,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.31,
+  "compression": 55,
+  "frames": [
+   34
+  ],
+  "folder": "测试/先行画格/07-早茶"
+ },
+ {
+  "key": 6,
+  "samples": 13,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "frames": [
+   28
+  ],
+  "folder": "测试/先行画格/06-半篓春风"
+ },
+ {
+  "key": 4,
+  "samples": 11,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "frames": [
+   39
+  ],
+  "folder": "测试/先行画格/04-歇拍"
+ }
+]

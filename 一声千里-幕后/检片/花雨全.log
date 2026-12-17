@@ -1,0 +1,157 @@
+00:00.752  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/眨眼.blend"
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/花雨.py:27: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/花雨.py:101: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  if world.use_nodes:
+取景 73 [0.042, -0.08, 1.476] [0.062, -0.324, 1.302]
+取景 98 [0.032, -0.079, 1.483] [0.008, -0.33, 1.345]
+取景 126 [0.018, -0.085, 1.474] [-0.088, -0.321, 1.366]
+取景 143 [0.016, -0.086, 1.474] [-0.1, -0.318, 1.367]
+00:21.485  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0073.png'
+Info: Saved as "花雨.blend"
+花雨 73 20.23
+00:40.245  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0074.png'
+花雨 74 18.77
+00:54.923  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0075.png'
+花雨 75 14.67
+01:18.296  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0076.png'
+花雨 76 23.39
+01:36.151  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0077.png'
+花雨 77 17.82
+01:54.451  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0078.png'
+花雨 78 18.3
+02:07.955  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0079.png'
+花雨 79 13.5
+02:30.557  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0080.png'
+花雨 80 22.61
+02:46.545  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0081.png'
+花雨 81 15.96
+03:03.719  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0082.png'
+花雨 82 17.17
+03:16.997  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0083.png'
+花雨 83 13.3
+03:34.143  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0084.png'
+花雨 84 17.13
+03:52.217  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0085.png'
+花雨 85 18.05
+04:09.096  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0086.png'
+花雨 86 16.88
+04:23.345  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0087.png'
+花雨 87 14.28
+04:43.157  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0088.png'
+花雨 88 19.79
+05:01.859  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0089.png'
+花雨 89 18.68
+05:18.326  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0090.png'
+花雨 90 16.46
+05:31.608  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0091.png'
+花雨 91 13.28
+05:51.119  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0092.png'
+花雨 92 19.51
+06:07.974  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0093.png'
+花雨 93 16.85
+06:24.140  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0094.png'
+花雨 94 16.16
+06:39.751  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0095.png'
+花雨 95 15.61
+06:59.202  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0096.png'
+花雨 96 19.47
+07:16.850  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0097.png'
+花雨 97 17.6
+07:33.525  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0098.png'
+花雨 98 16.67
+07:46.981  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0099.png'
+花雨 99 13.45
+08:06.420  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0100.png'
+花雨 100 19.45
+08:22.655  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0101.png'
+花雨 101 16.22
+08:38.651  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0102.png'
+花雨 102 15.99
+08:53.292  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0103.png'
+花雨 103 14.72
+09:12.770  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0104.png'
+花雨 104 19.59
+09:29.521  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0105.png'
+花雨 105 16.54
+09:45.920  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0106.png'
+花雨 106 16.39
+10:00.272  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0107.png'
+花雨 107 14.35
+10:17.922  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0108.png'
+花雨 108 17.66
+10:35.880  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0109.png'
+花雨 109 17.95
+10:54.252  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0110.png'
+花雨 110 18.37
+11:08.989  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0111.png'
+花雨 111 14.73
+11:28.770  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0112.png'
+花雨 112 19.79
+11:46.847  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0113.png'
+花雨 113 18.05
+12:03.274  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0114.png'
+花雨 114 16.43
+12:21.740  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0115.png'
+花雨 115 18.46
+12:41.777  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0116.png'
+花雨 116 20.22
+12:59.365  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0117.png'
+花雨 117 17.38
+13:16.481  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0118.png'
+花雨 118 17.11
+13:33.139  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0119.png'
+花雨 119 16.65
+13:56.838  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0120.png'
+花雨 120 23.71
+14:15.416  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0121.png'
+花雨 121 18.56
+14:34.183  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0122.png'
+花雨 122 18.78
+14:51.828  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0123.png'
+花雨 123 17.63
+15:05.522  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0124.png'
+花雨 124 13.69
+15:21.959  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0125.png'
+花雨 125 16.43
+15:37.740  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0126.png'
+花雨 126 15.78
+15:55.354  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0127.png'
+花雨 127 17.61
+16:12.020  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0128.png'
+花雨 128 16.7
+16:33.979  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0129.png'
+花雨 129 21.94
+16:53.344  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0130.png'
+花雨 130 19.92
+17:10.677  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0131.png'
+花雨 131 16.75
+17:44.414  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0132.png'
+花雨 132 33.86
+18:02.749  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0133.png'
+花雨 133 18.22
+18:19.032  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0134.png'
+花雨 134 16.27
+18:31.711  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0135.png'
+花雨 135 12.67
+18:49.819  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0136.png'
+花雨 136 18.11
+19:06.247  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0137.png'
+花雨 137 16.43
+19:22.012  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0138.png'
+花雨 138 15.75
+19:44.200  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0139.png'
+花雨 139 22.24
+20:02.226  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0140.png'
+花雨 140 17.95
+20:19.819  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0141.png'
+花雨 141 17.58
+20:33.918  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0142.png'
+花雨 142 14.1
+20:52.111  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0143.png'
+花雨 143 18.19
+21:15.737  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/入夜/_0144.png'
+花雨 144 23.65
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

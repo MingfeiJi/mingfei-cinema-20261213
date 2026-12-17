@@ -1,0 +1,9 @@
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/atelier.py:23: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  scene.world.use_nodes=True
+Built 36 meshes 321909 GPU CPU
+00:24.064  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/calm0.png'
+00:30.425  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/calm36.png'
+00:36.453  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/calm90.png'
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

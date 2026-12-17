@@ -1,0 +1,17 @@
+00:01.507  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 104, in <module>
+    apply(k,True);apply(k,False)
+    ~~~~~^^^^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 76, in apply
+    info=[val for ob in bpy.data.objects if (val:=soften(ob))]
+                                                  ~~~~~~^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 52, in soften
+    assert err<.00065 and abs(k.data[i].co.x-a.x)<.00000015,(i,k.name,err)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: (56194, '启唇', 0.0006663565128286427)
+
+Error: script failed, file: '测试/柔颊.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

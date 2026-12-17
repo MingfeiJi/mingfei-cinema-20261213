@@ -1,0 +1,17 @@
+00:00.998  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/封面/瞳里.blend"
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/穿桥.py:111: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(title);m.use_nodes=True
+取向 13939 0.0008
+00:13.495  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/穿桥试镜/_0146.png'
+穿桥 146 10.64
+00:24.439  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/穿桥试镜/_0026.png'
+穿桥 26 10.905
+00:32.788  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/穿桥试镜/_0046.png'
+穿桥 46 8.385
+00:38.808  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/穿桥试镜/_0084.png'
+穿桥 84 5.976
+00:43.767  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/穿桥试镜/_0135.png'
+穿桥 135 5.011
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

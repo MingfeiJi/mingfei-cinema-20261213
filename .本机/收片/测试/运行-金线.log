@@ -1,0 +1,298 @@
+00:01.468  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend 79 True 19 1 missing []
+00:28.173  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00090.png'
+RENDER 90 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00090.png 26.246
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit
+00:00.693  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend 79 True 19 143 missing []
+00:11.583  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00001.png'
+RENDER 1 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00001.png 10.759
+00:20.630  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00002.png'
+RENDER 2 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00002.png 9.044
+00:29.911  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00003.png'
+RENDER 3 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00003.png 9.282
+00:39.482  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00004.png'
+RENDER 4 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00004.png 9.577
+00:50.015  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00005.png'
+RENDER 5 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00005.png 10.524
+00:59.788  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00006.png'
+RENDER 6 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00006.png 9.772
+01:09.531  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00007.png'
+RENDER 7 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00007.png 9.741
+01:20.009  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00008.png'
+RENDER 8 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00008.png 10.478
+01:31.655  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00009.png'
+RENDER 9 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00009.png 11.644
+01:43.267  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00010.png'
+RENDER 10 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00010.png 11.611
+01:54.187  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00011.png'
+RENDER 11 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00011.png 10.92
+02:05.154  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00012.png'
+RENDER 12 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00012.png 10.966
+02:15.375  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00013.png'
+RENDER 13 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00013.png 10.22
+02:24.885  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00014.png'
+RENDER 14 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00014.png 9.507
+02:33.690  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00015.png'
+RENDER 15 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00015.png 8.804
+02:43.048  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00016.png'
+RENDER 16 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00016.png 9.359
+02:52.511  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00017.png'
+RENDER 17 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00017.png 9.46
+03:01.059  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00018.png'
+RENDER 18 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00018.png 8.547
+03:09.592  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00019.png'
+RENDER 19 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00019.png 8.535
+03:18.126  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00020.png'
+RENDER 20 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00020.png 8.531
+03:27.427  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00021.png'
+RENDER 21 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00021.png 9.302
+03:38.148  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00022.png'
+RENDER 22 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00022.png 10.722
+03:52.439  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00023.png'
+RENDER 23 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00023.png 14.293
+04:07.201  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00024.png'
+RENDER 24 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00024.png 14.757
+04:19.809  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00025.png'
+RENDER 25 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00025.png 12.609
+04:32.125  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00026.png'
+RENDER 26 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00026.png 12.315
+04:47.408  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00027.png'
+RENDER 27 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00027.png 15.294
+05:03.248  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00028.png'
+RENDER 28 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00028.png 15.669
+05:15.994  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00029.png'
+RENDER 29 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00029.png 12.745
+05:31.200  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00030.png'
+RENDER 30 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00030.png 15.264
+05:48.097  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00031.png'
+RENDER 31 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00031.png 16.808
+06:00.360  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00032.png'
+RENDER 32 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00032.png 12.256
+06:13.492  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00033.png'
+RENDER 33 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00033.png 13.125
+06:25.476  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00034.png'
+RENDER 34 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00034.png 11.982
+06:37.507  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00035.png 12.029
+06:53.651  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00036.png'
+RENDER 36 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00036.png 16.15
+07:07.013  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00037.png'
+RENDER 37 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00037.png 13.353
+07:20.791  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00038.png'
+RENDER 38 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00038.png 13.781
+07:36.026  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00039.png'
+RENDER 39 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00039.png 15.229
+07:49.823  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00040.png 13.796
+08:03.612  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00041.png'
+RENDER 41 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00041.png 13.788
+08:16.690  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00042.png'
+RENDER 42 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00042.png 13.075
+08:28.709  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00043.png'
+RENDER 43 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00043.png 12.015
+08:41.382  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00044.png'
+RENDER 44 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00044.png 12.673
+08:53.887  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00045.png'
+RENDER 45 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00045.png 12.504
+09:08.340  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00046.png'
+RENDER 46 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00046.png 14.455
+09:23.078  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00047.png'
+RENDER 47 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00047.png 14.732
+09:34.983  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00048.png'
+RENDER 48 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00048.png 11.907
+09:49.454  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00049.png'
+RENDER 49 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00049.png 14.466
+10:03.387  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00050.png 13.932
+10:16.386  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00051.png'
+RENDER 51 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00051.png 12.998
+10:30.312  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00052.png'
+RENDER 52 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00052.png 13.925
+10:44.422  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00053.png'
+RENDER 53 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00053.png 14.1
+11:02.933  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00054.png'
+RENDER 54 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00054.png 18.501
+11:19.827  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00055.png'
+RENDER 55 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00055.png 16.893
+11:35.479  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00056.png'
+RENDER 56 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00056.png 15.653
+11:50.186  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00057.png'
+RENDER 57 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00057.png 14.703
+12:03.533  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00058.png'
+RENDER 58 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00058.png 13.346
+12:18.122  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00059.png 14.585
+12:31.893  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00060.png'
+RENDER 60 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00060.png 13.77
+12:48.306  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00061.png'
+RENDER 61 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00061.png 16.411
+13:06.596  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00062.png'
+RENDER 62 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00062.png 18.286
+13:24.930  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00063.png'
+RENDER 63 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00063.png 18.335
+13:44.802  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00064.png'
+RENDER 64 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00064.png 19.885
+14:05.989  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00065.png'
+RENDER 65 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00065.png 21.178
+14:25.619  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00066.png'
+RENDER 66 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00066.png 19.62
+14:45.957  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00067.png'
+RENDER 67 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00067.png 20.328
+15:05.636  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00068.png'
+RENDER 68 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00068.png 19.675
+15:23.379  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00069.png'
+RENDER 69 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00069.png 17.716
+15:40.670  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00070.png'
+RENDER 70 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00070.png 17.285
+16:01.815  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00071.png'
+RENDER 71 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00071.png 21.155
+16:22.283  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00072.png'
+RENDER 72 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00072.png 20.469
+16:44.222  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00073.png'
+RENDER 73 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00073.png 21.924
+17:04.685  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00074.png'
+RENDER 74 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00074.png 20.451
+17:23.191  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00075.png'
+RENDER 75 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00075.png 18.618
+17:43.481  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00076.png'
+RENDER 76 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00076.png 20.151
+18:04.492  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00077.png'
+RENDER 77 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00077.png 20.983
+18:19.818  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00078.png'
+RENDER 78 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00078.png 15.328
+18:34.848  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00079.png'
+RENDER 79 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00079.png 15.05
+18:49.981  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00080.png'
+RENDER 80 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00080.png 15.1
+19:07.323  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00081.png'
+RENDER 81 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00081.png 17.345
+19:24.536  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00082.png'
+RENDER 82 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00082.png 17.182
+19:39.444  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00083.png'
+RENDER 83 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00083.png 14.904
+19:55.160  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00084.png'
+RENDER 84 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00084.png 15.713
+20:12.272  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00085.png'
+RENDER 85 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00085.png 17.11
+20:28.096  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00086.png'
+RENDER 86 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00086.png 15.832
+20:44.351  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00087.png'
+RENDER 87 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00087.png 16.243
+21:03.047  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00088.png'
+RENDER 88 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00088.png 18.703
+21:21.074  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00089.png'
+RENDER 89 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00089.png 18.017
+21:39.020  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00091.png'
+RENDER 91 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00091.png 17.944
+21:57.237  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00092.png'
+RENDER 92 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00092.png 18.201
+22:14.199  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00093.png'
+RENDER 93 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00093.png 16.961
+22:32.054  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00094.png'
+RENDER 94 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00094.png 17.859
+22:50.456  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00095.png'
+RENDER 95 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00095.png 18.397
+23:09.384  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00096.png'
+RENDER 96 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00096.png 18.927
+23:27.280  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00097.png'
+RENDER 97 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00097.png 17.894
+23:46.082  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00098.png'
+RENDER 98 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00098.png 18.803
+24:04.809  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00099.png'
+RENDER 99 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00099.png 18.723
+24:22.791  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00100.png'
+RENDER 100 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00100.png 17.984
+24:41.987  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00101.png'
+RENDER 101 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00101.png 19.189
+24:56.991  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00102.png'
+RENDER 102 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00102.png 15.002
+25:10.661  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00103.png'
+RENDER 103 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00103.png 13.624
+25:23.657  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00104.png'
+RENDER 104 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00104.png 12.995
+25:37.274  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00105.png'
+RENDER 105 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00105.png 13.617
+25:52.434  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00106.png'
+RENDER 106 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00106.png 15.157
+26:08.547  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00107.png'
+RENDER 107 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00107.png 16.11
+26:26.385  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00108.png'
+RENDER 108 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00108.png 17.839
+26:45.500  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00109.png'
+RENDER 109 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00109.png 19.111
+27:02.915  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00110.png'
+RENDER 110 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00110.png 17.414
+27:19.700  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00111.png'
+RENDER 111 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00111.png 16.784
+27:35.846  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00112.png'
+RENDER 112 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00112.png 16.139
+27:48.959  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00113.png'
+RENDER 113 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00113.png 13.119
+28:01.791  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00114.png'
+RENDER 114 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00114.png 12.826
+28:15.384  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00115.png'
+RENDER 115 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00115.png 13.594
+28:29.005  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00116.png'
+RENDER 116 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00116.png 13.611
+28:43.911  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00117.png'
+RENDER 117 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00117.png 14.904
+29:00.161  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00118.png'
+RENDER 118 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00118.png 16.249
+29:21.491  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00119.png'
+RENDER 119 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00119.png 21.349
+29:43.137  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00120.png'
+RENDER 120 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00120.png 21.629
+30:04.761  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00121.png'
+RENDER 121 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00121.png 21.632
+30:23.832  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00122.png'
+RENDER 122 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00122.png 19.036
+30:45.570  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00123.png'
+RENDER 123 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00123.png 21.725
+31:07.239  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00124.png'
+RENDER 124 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00124.png 21.651
+31:28.000  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00125.png'
+RENDER 125 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00125.png 20.761
+31:47.366  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00126.png'
+RENDER 126 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00126.png 19.413
+32:06.733  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00127.png'
+RENDER 127 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00127.png 19.323
+32:26.176  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00128.png'
+RENDER 128 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00128.png 19.418
+32:46.942  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00129.png'
+RENDER 129 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00129.png 20.762
+34:09.850  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00130.png'
+RENDER 130 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00130.png 41.274
+34:30.056  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00131.png'
+RENDER 131 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00131.png 20.131
+34:55.452  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00132.png'
+RENDER 132 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00132.png 25.419
+35:15.716  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00133.png'
+RENDER 133 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00133.png 20.21
+35:35.311  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00134.png'
+RENDER 134 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00134.png 19.58
+35:54.724  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00135.png'
+RENDER 135 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00135.png 19.411
+36:12.701  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00136.png'
+RENDER 136 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00136.png 17.976
+36:29.858  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00137.png'
+RENDER 137 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00137.png 17.153
+36:46.618  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00138.png'
+RENDER 138 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00138.png 16.77
+37:12.285  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00139.png'
+RENDER 139 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00139.png 25.915
+37:29.391  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00140.png'
+RENDER 140 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00140.png 16.802
+37:42.679  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00141.png'
+RENDER 141 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00141.png 13.287
+37:58.117  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00142.png'
+RENDER 142 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00142.png 15.441
+38:13.214  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00143.png'
+RENDER 143 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00143.png 15.094
+38:24.147  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00144.png'
+RENDER 144 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/金线/_00144.png 10.928
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

@@ -1,0 +1,59 @@
+Input #0, image2, from '帧/花娘/%05d.png':
+  Duration: 00:00:07.00, start: 0.000000, bitrate: N/A
+  Stream #0:0: Video: png, rgb24(pc, gbr/bt709/iec61966-2-1), 1920x1080 [SAR 2834:2834 DAR 16:9], 24 fps, 24 tbr, 24 tbn
+[aist#1:0/pcm_s24le @ 0xb34c10480] Guessed Channel Layout: stereo
+Input #1, wav, from '配乐/花过虹桥-人声与伴奏.wav':
+  Duration: 00:01:33.20, bitrate: 2304 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (png (native) -> h264 (libx264))
+  Stream #1:0 -> #0:1 (pcm_s24le (native) -> aac (native))
+Press [q] to stop, [?] for help
+[libx264 @ 0xb35015180] using SAR=1/1
+[libx264 @ 0xb35015180] using cpu capabilities: ARMv8 NEON DotProd I8MM
+[libx264 @ 0xb35015180] profile High, level 4.0, 4:2:0, 8-bit
+[libx264 @ 0xb35015180] 264 - core 165 r3222 b35605a - H.264/MPEG-4 AVC codec - Copyleft 2003-2025 - http://www.videolan.org/x264.html - options: cabac=1 ref=2 deblock=1:0:0 analyse=0x3:0x113 me=hex subme=6 psy=1 psy_rd=1.00:0.00 mixed_ref=1 me_range=16 chroma_me=1 trellis=1 8x8dct=1 cqm=0 deadzone=21,11 fast_pskip=1 chroma_qp_offset=-2 threads=5 lookahead_threads=1 sliced_threads=0 nr=0 decimate=1 interlaced=0 bluray_compat=0 constrained_intra=0 bframes=3 b_pyramid=2 b_adapt=1 b_bias=0 direct=1 weightb=1 open_gop=0 weightp=1 keyint=250 keyint_min=24 scenecut=40 intra_refresh=0 rc_lookahead=30 rc=crf mbtree=1 crf=14.0 qcomp=0.60 qpmin=0 qpmax=69 qpstep=4 ip_ratio=1.40 aq=1:1.00
+Output #0, mp4, to '成片/花娘-转身赠花.mp4':
+  Metadata:
+    encoder         : Lavf62.12.100
+  Stream #0:0: Video: h264 (avc1 / 0x31637661), yuv420p(tv, bt709/bt709/iec61966-2-1, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 24 fps, 12288 tbn
+    Metadata:
+      encoder         : Lavc62.28.100 libx264
+    Side data:
+      EXIF metadata: (54 bytes)
+      CPB properties: bitrate max/min/avg: 0/0/0 buffer size: 0 vbv_delay: N/A
+  Stream #0:1: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 256 kb/s
+    Metadata:
+      encoder         : Lavc62.28.100 aac
+[mp4 @ 0xb34c1c500] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/mp4 @ 0xb350180c0] video:8570KiB audio:216KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.070349%
+frame=  168 fps= 39 q=-1.0 Lsize=    8792KiB time=00:00:06.91 bitrate=10412.9kbits/s speed= 1.6x elapsed=0:00:04.31    
+[libx264 @ 0xb35015180] frame I:1     Avg QP: 9.18  size:211638
+[libx264 @ 0xb35015180] frame P:42    Avg QP:11.66  size: 83524
+[libx264 @ 0xb35015180] frame B:125   Avg QP:12.71  size: 40442
+[libx264 @ 0xb35015180] consecutive B-frames:  0.6%  0.0%  1.8% 97.6%
+[libx264 @ 0xb35015180] mb I  I16..4: 12.0% 76.7% 11.3%
+[libx264 @ 0xb35015180] mb P  I16..4:  4.3% 14.2%  3.7%  P16..4: 33.8% 17.2% 16.5%  0.0%  0.0%    skip:10.3%
+[libx264 @ 0xb35015180] mb B  I16..4: 10.5% 10.7%  1.1%  B16..8: 28.9% 10.5%  1.7%  direct:18.8%  skip:17.9%  L0:44.9% L1:36.3% BI:18.9%
+[libx264 @ 0xb35015180] 8x8 transform intra:52.7% inter:57.6%
+[libx264 @ 0xb35015180] coded y,uvDC,uvAC intra: 54.0% 42.8% 33.6% inter: 30.9% 27.2% 7.2%
+[libx264 @ 0xb35015180] i16 v,h,dc,p: 57% 11% 11% 20%
+[libx264 @ 0xb35015180] i8 v,h,dc,ddl,ddr,vr,hd,vl,hu: 19%  8% 57%  2%  4%  4%  2%  3%  1%
+[libx264 @ 0xb35015180] i4 v,h,dc,ddl,ddr,vr,hd,vl,hu: 26%  6% 17%  2% 19% 16%  7%  5%  2%
+[libx264 @ 0xb35015180] i8c dc,h,v,p: 73%  9% 15%  3%
+[libx264 @ 0xb35015180] Weighted P-Frames: Y:19.0% UV:2.4%
+[libx264 @ 0xb35015180] ref P L0: 61.2% 38.8%
+[libx264 @ 0xb35015180] ref B L0: 81.6% 18.4%
+[libx264 @ 0xb35015180] ref B L1: 96.4%  3.6%
+[libx264 @ 0xb35015180] kb/s:10028.39
+[aac @ 0xb351b4380] Qavg: 727.112
+递花 d13f5f4d136f27db11c271a372084e4f67b6f6401eba2b0ae7b1302600b2b72c 168 2 7.000000
+赠花 168 正侧面峰值 (0.0725, 121) 候选 0 []
+花娘 96 正侧面峰值 (0.0843, 75) 候选 2 [(75, 0.0843), (76, 0.0831)]
+罗娘 96 正侧面峰值 (0.087, 76) 候选 2 [(75, 0.0829), (76, 0.087)]
+茶娘 96 正侧面峰值 (0.0707, 76) 候选 0 []
+船工 96 正侧面峰值 (0.0851, 75) 候选 1 [(75, 0.0851)]
+素胎 96 正侧面峰值 (0.0, 95) 候选 0 []
+机位 27 组，文件尺寸全部相符
+签收检查 9 256
+逐角度及赠花 {'花娘': [0.4897, 0.0843], '茶娘': [0.4582, 0.0707], '船工': [0.0851, 0.0851], '罗娘': [0.5056, 0.087], '素胎': [0.0, 0.0], '赠花': [0.3794, 0.0725]}

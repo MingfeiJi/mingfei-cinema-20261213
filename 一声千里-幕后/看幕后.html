@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>花过虹桥 · 两种结尾</title>
+<style>
+:root{--ink:#f3edde;--dim:#b7bbb5;--gold:#edc78b;--hair:#fbf4df27;--paper:#111716;color-scheme:dark;font-family:"PingFang SC","Microsoft Yahei",system-ui,sans-serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at 24% 5%,#243938,transparent 68%),linear-gradient(133deg,#101813,#101615 57%,#1a1717);min-height:100vh}
+a,button{color:inherit;cursor:pointer;font:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button{border:0;background:none;padding:0}a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offset:5px}svg{width:1.2em;height:1.2em;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.serif,h1,h2{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif}
+header,main,footer{width:min(calc(100% - 96px),1134px);margin:auto}
+header{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--hair);font-size:14px}
+.brand{display:flex;gap:14px;align-items:center}.brand svg{width:34px;height:34px;color:var(--gold);stroke-width:1.2}
+.brand strong{font-size:22px;letter-spacing:.09em}.brand span{color:#ceccbe;font-size:14px;letter-spacing:.12em;padding-left:15px;border-left:1px solid #ffffff36}
+nav{display:flex;align-items:center;gap:25px;color:#dad9cc}nav a:hover,footer a:hover,.dl a:hover{color:var(--gold)}
+main{padding:clamp(28px,4.4vh,52px) 0 43px;display:grid;grid-template-columns:clamp(330px,43.4vh,497px) minmax(0,1fr);gap:clamp(42px,7.5vw,120px);align-items:center}
+.screen{background:#010505;position:relative;aspect-ratio:9/16;border-radius:10px;isolation:isolate;overflow:hidden;box-shadow:0 32px 68px #0007,0 0 0 1px var(--hair);width:100%;display:grid;place-items:center}
+video{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;background:#000}
+#problem{position:absolute;left:8%;right:8%;font-size:16px;line-height:1.9;color:#f2dbc0;background:var(--paper);padding:16px}
+#posterplay{position:absolute;z-index:2;bottom:12%;width:56px;height:56px;border-radius:50%;border:1px solid #fdf4e875;background:#17170f87;backdrop-filter:blur(8px);color:var(--ink);line-height:1}
+#posterplay svg{width:24px;height:24px;margin-left:2px;fill:currentColor;stroke:none}
+#posterplay:hover{background:#ece4d3;color:var(--paper)}
+article{min-width:0;}#counter{font-variant-numeric:tabular-nums;font:14px ui-monospace,monospace;letter-spacing:.05em;color:var(--dim)}
+.tabset{display:flex;align-items:center;gap:30px;color:#bdc1b9;border-bottom:1px solid var(--hair)}
+.tabset button{font-weight:500;padding:14px 0 16px;position:relative;display:flex;align-items:center;gap:10px;white-space:nowrap;font-size:16px;letter-spacing:.05em}
+.tabset button[aria-pressed=true],.tabset button:hover{color:var(--gold)}
+.tabset button[aria-pressed=true]::after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--gold)}
+.tabset small{font-variant-numeric:tabular-nums;font-size:12px;opacity:.85;letter-spacing:0}
+h1{font-size:clamp(48px,5.2vw,74px);line-height:1.25;margin:clamp(18px,3.3vh,36px) 0 9px;letter-spacing:.04em;font-weight:700;text-wrap:balance}
+#intro{color:#c7c7bd;line-height:1.85;font-size:16px;max-width:33em;margin:0;min-height:3.7em}
+.actions{display:flex;gap:12px;align-items:center;margin:21px 0 27px}
+.ctrl{display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;border-radius:30px;padding:12px 21px;border:1px solid #e1dbc547;font-size:15px;min-height:47px}
+.ctrl:hover{background:#ffffff10;border-color:#e8dfc773}
+.main{background:var(--gold);color:#1b211b;border:1px solid var(--gold);font-weight:600;padding-inline:26px}
+.main:hover{background:#fce1b7}
+#voice[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+#cuebar{display:flex;align-items:center;justify-content:space-between;padding-bottom:10px;border-bottom:1px solid var(--hair)}
+#cuebar strong{font-weight:500;font-size:14px;letter-spacing:.15em}
+#cues{display:grid;grid-template-columns:1fr 1fr;column-gap:24px}
+#cues button{display:flex;gap:14px;font-weight:400;align-items:center;text-align:left;font-size:15px;line-height:1.45;padding:14px 0;border-bottom:1px solid var(--hair)}
+#cues button span{font-variant-numeric:tabular-nums;font-size:13px;letter-spacing:.03em;color:var(--dim)}
+#cues .now,#cues button:hover,#cues .now span{color:var(--gold)}
+#cues button svg{margin-left:auto;opacity:.34;width:14px;flex-shrink:0}
+#cues button:hover svg,#cues button.now svg{opacity:1}
+#how{font-size:13px;line-height:1.85;color:#a7afa8;margin:18px 0 5px}
+kbd{font:12px ui-monospace,monospace;display:inline-block;min-width:20px;padding:3px 5px 2px;border:1px solid var(--hair);border-radius:4px;color:#dddccf;text-align:center}
+#sleeves{padding-top:32px;margin-top:32px;border-top:1px solid var(--hair)}
+.detail.sleeve img{aspect-ratio:3/4}
+.prints{margin-top:10px}
+#extras{border-top:1px solid var(--hair);padding:30px 0 25px}
+h2{font-size:29px;letter-spacing:.07em;margin:0 0 20px}
+.extra{display:grid;grid-template-columns:1fr 1fr;gap:43px}
+.detail{display:grid;grid-template-columns:minmax(93px,32%) minmax(0,1fr);gap:23px;align-items:center}
+.detail img{display:block;width:100%;aspect-ratio:1.13;object-fit:cover;border-radius:5px}
+.detail strong{font:600 22px "Songti SC",serif;letter-spacing:.06em}
+.detail p{font-size:14px;line-height:1.9;color:var(--dim);margin:7px 0}
+.links{display:flex;gap:16px;flex-wrap:wrap}
+.links a,.links button{color:var(--gold);font-size:14px;line-height:1.55}
+.links :is(a,button):hover{color:white}
+.dl{margin-top:29px;display:flex;flex-wrap:wrap;align-items:center;gap:21px;font-size:14px;padding:22px 0;border-block:1px solid var(--hair)}
+.dl span{color:var(--dim);font-size:14px}.dl a{display:inline-flex;align-items:center;gap:6px}
+.copy{display:flex;justify-content:space-between;gap:27px;font-size:13px;line-height:1.8;color:var(--dim);padding:18px 0 0}
+dialog{background:#0b1010;color:var(--ink);border:1px solid var(--hair);border-radius:10px;padding:0;width:min(96vw,490px);max-height:95dvh;}dialog::backdrop{background:#000b}
+dialog div{display:flex;align-items:center;justify-content:space-between;padding:13px 22px}dialog button{font-size:18px;padding:4px 8px}
+dialog video{position:relative;inset:auto;width:100%;height:min(78dvh,153vw);background:#000}
+body.solo{overflow:hidden}body.solo .screen{position:fixed;inset:0;z-index:50;aspect-ratio:auto;height:100dvh;max-height:none;max-width:none;border-radius:0;background:#000}
+body.solo #posterplay{display:none}
+[hidden]{display:none!important}
+@media(max-height:800px) and (min-width:890px){
+ header{height:69px}main{padding:27px 0;grid-template-columns:minmax(302px,43.7vh) minmax(0,1fr);gap:7vw}
+ h1{font-size:53px;margin:17px 0 6px}#intro{font-size:15px}.actions{margin:15px 0 20px}.tabset button{padding:9px 0 12px}#cues button{padding:10px 0}#how{margin-top:13px}
+}
+@media(max-width:1030px){
+ header,main,footer{width:calc(100% - 58px)}main{grid-template-columns:min(39vw,46vh) minmax(0,1fr);gap:5vw}
+ .ctrl{font-size:14px;padding:12px 16px}#cues button{gap:8px;font-size:14px}.actions{gap:9px}.extra{gap:24px}.detail{gap:12px}
+}
+@media(max-width:850px){
+ header,main,footer{width:min(100% - 36px,640px)}header{height:65px}.brand span,nav [href="#keys"],#how{display:none}.brand strong{font-size:19px}.brand svg{width:28px}
+ main{padding:18px 0 29px;display:flex;flex-direction:column;gap:18px;align-items:stretch}
+ .screen{align-self:center;width:min(100%,37dvh,348px)}.tabset{gap:24px;justify-content:center}.tabset button{padding:6px 0 13px;font-size:15px}h1{font-size:clamp(35px,8.8vw,52px);margin:19px 0 8px}#intro{font-size:15px;min-height:0}
+ .actions{gap:9px;flex-wrap:wrap;margin:18px 0 22px}.ctrl{font-size:14px;padding:10px 17px;min-height:44px}#cues button{gap:9px;font-size:14px}#cues button svg{display:none}#cues{column-gap:15px}
+ .extra{grid-template-columns:1fr;gap:25px}.detail{gap:18px}#extras{padding-top:22px}.dl{gap:15px}.copy{display:block}.copy span{display:block;margin-bottom:6px}
+}
+@media(max-width:390px){.tabset{gap:17px}.ctrl{padding:9px 11px}.detail strong{font-size:19px}.detail{grid-template-columns:100px minmax(0,1fr)}#cues button{font-size:13px;gap:6px;padding:13px 0}#cues button span{font-size:12px}.brand{gap:9px}}
+#sleeves .links{gap:8px 19px}
+#sleeves .links a{white-space:nowrap}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+@media (max-width:370px){header nav{gap:13px}header .brand strong{font-size:17px}.detail.sleeve{gap:13px}}
+.lightbox{display:grid;grid-template-columns:minmax(256px,41%) 1fr;align-items:center;gap:clamp(22px,4vw,52px);margin-top:46px;padding:38px 0 0;border-top:1px solid var(--hair)}.same img{display:block;aspect-ratio:2.93;width:100%;object-fit:cover;object-position:50% 48%;border-radius:5px}
+.lightbox .serif{font-weight:600;font-size:26px;letter-spacing:.07em}.lightbox p{font-size:15px;line-height:1.92;color:var(--dim);margin:9px 0 13px;max-width:505px;text-wrap:pretty}
+@media(max-width:745px){.lightbox{grid-template-columns:1fr;margin-top:33px;padding-top:29px;gap:19px}.lightbox .serif{font-size:24px}.lightbox .links{column-gap:19px}.lightbox .links a,.lightbox .links button{font-size:14px}}
+</style>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><symbol id="petal" viewBox="-18 -18 36 36"><g id="bud"><path d="M0,-2C-12,-11 -4,-21 0,-14C5,-20 11,-10 0,-2Z"/></g><use href="#bud" transform="rotate(72)"/><use href="#bud" transform="rotate(144)"/><use href="#bud" transform="rotate(216)"/><use href="#bud" transform="rotate(288)"/><circle r="2"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 3L21 12 6 21Z"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3V16M6 10L12 16 18 10M4 16V21H20V16"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12 14 19"/></symbol>
+<symbol id="hold" viewBox="0 0 24 24"><path d="M8 4V20M16 4V20" stroke-width="4"/></symbol>
+</svg>
+<header><div class="brand"><svg><use href="#petal"/></svg><strong class="serif">鸣飞放映室</strong><span>幕后</span></div>
+<nav><a href="#extras">模型特写</a><a href="#sleeves">封面</a><a href="#keys">取分轨</a></nav></header>
+<main>
+<div class="screen">
+<video playsinline preload="metadata" id="movie" aria-label="影片"></video>
+<button id="posterplay" aria-label="开始播放"><svg><use href="#play"/></svg></button>
+<div role="status" id="problem" hidden>请确认整个「一声千里-幕后」已解压，影片和网页在同一个目录。</div>
+</div>
+<article>
+<div class="tabset" role="group" aria-label="选择影片"><button data-mode="0">人物篇 <small>01:00</small></button><button data-mode="1">三作篇 <small>01:12</small></button></div>
+<h1 id="title">这一枝不卖</h1><p id="intro"></p>
+<div class="actions"><button class="ctrl main" id="go"><svg><use href="#play"/></svg><span>播放</span></button><button class="ctrl" id="voice" aria-pressed="false">去掉解说</button><a download class="ctrl" id="take"><svg><use href="#down"/></svg>取这版</a></div>
+<div id="cuebar"><strong>跳到镜头</strong><span id="counter">00:00 / 01:00</span></div>
+<div id="cues"></div>
+<p id="how"><kbd>A</kbd> 切换解说　<kbd>←</kbd> <kbd>→</kbd> 逐帧看　<kbd>H</kbd> 只看画面　<kbd>空格</kbd> 播放或暂停</p>
+</article>
+</main>
+<footer id="extras">
+<h2>走近花娘</h2>
+<div class="extra">
+<div class="detail"><button data-clip="取形" aria-label="播放素胎转台"><img src="画面/瓷面.jpg" alt="转台上的素胎侧面"></button><div><strong>眼睛、鼻底和下巴</strong><p>镜头停在正侧面，沿着鼻尖看嘴唇怎样收进下巴。素胎视频没有声音。</p><div class="links"><button data-clip="取形">看 4.75 秒</button><a href="取形.blend" download>取 Blender 场景</a></div></div></div>
+<div class="detail"><button data-clip="眨眼" aria-label="播放眼睑特写"><img src="画面/金线.jpg" alt="眼皮上的金色网格"></button><div><strong>眼皮上的金线</strong><p>眨眼的一瞬，睫毛贴近下眼睑。金线随曲面一起弯曲，随后露出肤色。</p><div class="links"><button data-clip="眨眼">看 4 秒</button><a href="眨眼.blend" download>取 Blender 场景</a></div></div></div>
+</div>
+<section class="lightbox" aria-label="眼里有灯">
+<a class="same" href="眼里有灯/同帧对照.html"><img src="眼里有灯/窗光.jpg" alt="花市里，窗光映在花娘眼中"></a>
+<div><div class="serif">眼里有灯</div><p>抬起眼睛，窗子的倒影跟着眼睑露出来。再看她笑的时候，嘴角那条细线去了哪里。</p>
+<div class="links"><a href="眼里有灯/同帧对照.html">拖动金线看同一帧 →</a><button data-clip="眼里有灯/眼里有灯">看 15 秒</button><a download href="眼里有灯/细节-无字.mp4">取无字底片</a></div></div>
+</section>
+<section id="sleeves" aria-label="取展示封面">
+<h2>两张封面</h2>
+<div class="extra">
+<div class="detail sleeve">
+<button data-clip="封面/这一枝不卖-动态封面" aria-label="播放这一枝不卖的动态封面"><img src="封面/这一枝不卖-三比四.jpg" alt="一半是金线，一半是花娘的脸"></button>
+<div><strong>这一枝不卖</strong><p>封面取自第 46 帧。金线走到鼻梁旁，一只眼睛已经露了出来。</p>
+<div class="links"><button data-clip="封面/这一枝不卖-动态封面">看 3 秒</button><a download href="封面/这一枝不卖-动态封面.mp4">取视频</a></div><div class="links prints"><a download href="封面/这一枝不卖-竖版.jpg">竖版 9∶16</a><a download href="封面/这一枝不卖-三比四.jpg">竖版 3∶4</a></div></div>
+</div>
+<div class="detail sleeve">
+<button data-clip="封面/第三声从哪儿来-动态封面" aria-label="播放第三声从哪儿来的动态封面"><img src="封面/第三声从哪儿来-三比四.jpg" alt="花娘循声望向远处的冰环"></button>
+<div><strong>第三声从哪儿来</strong><p>星光绕过花娘的肩头。抬眼时，远处的冰环刚好亮起。</p>
+<div class="links"><button data-clip="封面/第三声从哪儿来-动态封面">看 3 秒</button><a download href="封面/第三声从哪儿来-动态封面.mp4">取视频</a></div><div class="links prints"><a download href="封面/第三声从哪儿来-竖版.jpg">竖版 9∶16</a><a download href="封面/第三声从哪儿来-三比四.jpg">竖版 3∶4</a></div></div>
+</div>
+</div>
+</section>
+<div class="dl" id="keys"><span id="parts">这一枝不卖</span><a download id="ed">剪辑工程</a><a download id="captions">全片字幕</a><a download id="speech">仅解说字幕</a><a download id="words">解说人声</a><a download id="bed">配乐和现场声</a><a download hidden id="music">三作音乐</a><a download id="map">剪辑点</a><a href="发布文案.txt">配文</a><a href="验收.md">制作说明</a></div>
+<div class="copy"><span>画面设定、解说和歌曲含 AI 合成内容。换配音版保留片中歌声。</span><span>1080 × 1920　·　24 帧 / 秒</span></div>
+</footer>
+<dialog id="modal"><div><strong id="short"></strong><button aria-label="返回正片" id="back">关闭</button></div><video controls playsinline loop id="mini"></video></dialog>
+<script>
+const id=q=>document.getElementById(q)
+const v=id('movie'),a=id('voice'),m=id('mini'),d=id('modal')
+const pair=[
+ {name:'这一枝不卖',duration:60,lead:'花摊前的姑娘原本没有五官。看一张脸怎样从三视图走进灯市，再听她把最后一枝花送给谁。',clip:'花娘',cues:[[27.4,'最后一枝'],[31.92,'花瓣落水'],[37.55,'月上虹桥'],[50.42,'这一枝不卖']]},
+ {name:'第三声从哪儿来',duration:72,lead:'船帮响了两下。等琴谱卷进星空，看冰环怎样把第三声送回虹桥。',clip:'夜市',cues:[[33,'三作联映'],[39.52,'跟谱听琴'],[46.75,'谱线入星河'],[59.63,'冰环的回答']]}
+]
+const shared=[[0,'花娘抬眼'],[4.55,'同机位对照'],[8.62,'三视图定位'],[16.03,'眼睑特写'],[20.68,'船上两声'],[23.18,'目光先动']]
+const tc=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+String(Math.floor(t)%60).padStart(2,'0')
+let mode=0,clean=false,ready=false,first=true,cues=[],epoch=0
+function play(){first=false;v.controls=!document.body.classList.contains('solo');id('posterplay').hidden=true;v.play().catch(()=>{})}
+function bar(){id('go').lastElementChild.textContent=v.paused?'播放':'暂停';id('go').querySelector('use').setAttribute('href',v.paused?'#play':'#hold');if(!v.paused){first=false;id('posterplay').hidden=true}}
+function tick(){
+ const now=v.currentTime||0
+ id('counter').textContent=tc(now)+' / '+tc(pair[mode].duration)
+ Array.from(id('cues').children).forEach((e,i)=>e.classList.toggle('now',cues[i][0]<=now&&(!cues[i+1]||now<cues[i+1][0])))
+}
+function select(next,rep,dub=false){
+ const stamp=++epoch,was=!v.paused&&ready
+ const t=rep?Math.min(v.currentTime,pair[next].duration-.08):0
+ ready=false;mode=next;clean=dub
+ const row=pair[next],src=row.name+(clean?'-换配音':'')+'.mp4'
+ v.pause();if(!rep){v.controls=false}else if(!first){v.controls=!document.body.classList.contains('solo')}id('problem').hidden=true
+ v.poster='画面/'+row.clip+'.jpg';v.src=src
+ v.onerror=()=>{if(stamp===epoch&&v.error)id('problem').hidden=false}
+ v.onloadedmetadata=()=>{if(stamp!==epoch)return;ready=true;if(t>0)v.currentTime=t;tick()}
+ v.load()
+ if(was)play()
+ else if(!rep){first=true;id('posterplay').hidden=false}
+ id('take').href=src;id('take').download=src
+ id('title').textContent=id('parts').textContent=row.name;id('intro').textContent=row.lead
+ id('ed').href=row.name+'-剪辑.blend';id('speech').href=row.name+'-解说.srt'
+ id('captions').href=row.name+'.srt';id('map').href=row.name+'-剪辑点.csv'
+ id('words').href=mode?'声音/分轨/01-国语旁白.wav':'声音/人物篇/人物解说.wav'
+ id('bed').href=mode?'声音/分轨/02-花市与船声.wav':'声音/人物篇/留出演唱.wav'
+ id('bed').textContent=mode?'花市和船声':'配乐和现场声'
+ id('music').hidden=mode===0;id('music').href='声音/分轨/03-联映与回响.wav'
+ a.textContent=clean?'听解说':'去掉解说';a.setAttribute('aria-pressed',String(clean))
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',String(+b.dataset.mode===mode)))
+ cues=shared.concat(row.cues)
+ id('cues').replaceChildren(...cues.map(([t,label])=>{
+  const b=document.createElement('button');b.innerHTML='<span>'+tc(t)+'</span>'+label+'<svg><use href="#more"/></svg>'
+  b.onclick=()=>{v.currentTime=t;play();if(innerWidth<851)v.scrollIntoView({block:'center'})};return b
+ }))
+ bar();tick()
+}
+const toggle=()=>v.paused?play():v.pause()
+v.addEventListener('click',()=>{if(first||document.body.classList.contains('solo'))toggle()});v.addEventListener('timeupdate',tick);v.addEventListener('play',bar);v.addEventListener('pause',bar)
+id('go').onclick=toggle;id('posterplay').onclick=play;a.onclick=()=>select(mode,true,!clean)
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{if(+b.dataset.mode!==mode)select(+b.dataset.mode,false,clean)})
+document.querySelectorAll('[data-clip]').forEach(b=>b.onclick=()=>{v.pause();m.src=b.dataset.clip+'.mp4';id('short').textContent=b.dataset.clip.split('/').pop().replace('-动态封面','　·　动态封面');d.showModal();m.play().catch(()=>{})})
+id('back').onclick=()=>d.close();d.onclose=()=>{m.pause();m.removeAttribute('src');m.load()}
+function solo(on){document.body.classList.toggle('solo',on);v.controls=!on&&!first}
+document.addEventListener('keydown',e=>{
+ if(d.open||e.altKey||e.ctrlKey||e.metaKey)return
+ if(e.code==='KeyA'){e.preventDefault();if(!e.repeat)a.click()}
+ else if(e.code==='KeyH'){e.preventDefault();if(!e.repeat)solo(!document.body.classList.contains('solo'))}
+ else if(e.code==='Escape')solo(false)
+ else if(e.code==='ArrowLeft'||e.code==='ArrowRight'){
+  e.preventDefault();v.pause();first=false;v.controls=!document.body.classList.contains('solo');id('posterplay').hidden=true
+  const k=Math.floor(v.currentTime*24+.015)+(e.code==='ArrowLeft'?-1:1)
+  v.currentTime=Math.min(pair[mode].duration-.03,Math.max(0,(k+.08)/24))
+ }
+ else if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle()}
+})
+select(location.hash==='#stars'?1:0,false)
+</script>
+</body></html>

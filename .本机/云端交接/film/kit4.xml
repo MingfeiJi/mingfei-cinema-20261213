@@ -1,0 +1,5 @@
+<h2>04　改摄影机和布景</h2>
+<figure view-type="Card"><source path="@./新包-kit4-1a460dcf5d091c8.zip" name="04-花过虹桥-27个双机位场景.zip"/></figure>
+<p>先打开「选镜头.html」，找到想拍的画面，再用 Blender 打开对应编号。右上角的场景菜单能切换横屏和竖屏。两台摄影机分别取景，共用演员、道具和灯光。</p>
+<p>想看一张小样，在 Mac 上装好 Blender、Python 3 和 FFmpeg，在工程目录运行 <code>bash 制作/出片.sh 看样 22 70 竖屏</code>。这里取第 22 镜第 70 帧。随包附的是可渲染场景，逐帧缓存留在工作盘。</p>
+<p>要先渲一条短的，运行 <code>bash 制作/出片.sh 预告 竖屏</code>，后期合成还会用到 Mac 的 Metal 和命令行编译工具。</p>

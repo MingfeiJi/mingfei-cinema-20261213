@@ -1,0 +1,22 @@
+00:01.177  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/眨眼.blend"
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/花雨.py:27: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(name);m.use_nodes=True
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/花雨.py:101: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  if world.use_nodes:
+取景 73 [0.042, -0.08, 1.476] [0.062, -0.324, 1.302]
+取景 98 [0.032, -0.079, 1.483] [0.008, -0.33, 1.345]
+取景 126 [0.018, -0.085, 1.474] [-0.088, -0.321, 1.366]
+取景 143 [0.016, -0.086, 1.474] [-0.1, -0.318, 1.367]
+00:11.234  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/花样/_0073.png'
+花雨 73 9.66
+00:19.262  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/花样/_0095.png'
+花雨 95 8.03
+00:28.035  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/花样/_0118.png'
+花雨 118 8.77
+00:35.383  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/花样/_0121.png'
+花雨 121 7.35
+00:42.153  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/花样/_0144.png'
+花雨 144 6.77
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

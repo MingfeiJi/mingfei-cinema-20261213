@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>鸣飞放映室 · 一声千里</title>
+<style>
+*{box-sizing:border-box}html{color-scheme:dark}
+:root{--bg:#101212;--ink:#f6efdd;--soft:#afa99c;--gold:#eac281;--line:#353630;--song:"Songti SC","Source Han Serif SC","STSong","Noto Serif CJK SC",serif;--digital:"SFMono-Regular",Consolas,monospace}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 -apple-system,"PingFang SC","Microsoft Yahei",sans-serif;-webkit-font-smoothing:antialiased}
+a,button,input{font:inherit;color:inherit;touch-action:manipulation}button,a{cursor:pointer;background:none;border:none;text-decoration:none;padding:0}button:not(:disabled):hover,a:hover,a:focus-visible,button:focus-visible{color:var(--gold)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+svg{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-linecap:round;stroke-width:1.55;vertical-align:middle}
+#wrap{max-width:1920px;margin:auto;padding:0 3.6vw}
+header{height:clamp(66px,9vh,92px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);margin-bottom:clamp(18px,3vh,36px)}
+.mark{display:flex;align-items:center;gap:14px;color:#fff3dc;letter-spacing:.15em;font:600 24px var(--song)}
+.mark svg{color:var(--gold);width:42px;height:42px;stroke-width:1.24}
+.tools,.change,#right,.link{display:flex;align-items:center;gap:24px}
+.tools{color:#d4cbb9;font-size:14px}
+.link{gap:7px}#download{color:var(--gold)}.link svg{width:17px;height:17px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(282px,22vw,385px);gap:clamp(22px,3vw,55px);align-items:start}
+#left,aside{min-width:0}
+#stage{background:#010101;position:relative;aspect-ratio:16 / 9;max-height:68vh;max-height:68dvh;width:100%;isolation:isolate;overflow:hidden}
+video,#mat,#hit{position:absolute;inset:0;width:100%;height:100%}video{object-fit:contain;cursor:pointer}
+#mat{background:#080a0a;pointer-events:none;object-fit:cover}
+.portrait #mat{object-fit:contain}.portrait #hit{align-items:flex-end;padding-bottom:1.3vh}.portrait #hit span{width:min(8.5vh,60px)}
+#hit{display:flex;align-items:center;justify-content:center;transition:background .25s;color:white}
+#hit:hover{background:#17100714;color:#fff}
+#hit span{flex:none;border:1.35px solid #fffbecb5;width:clamp(56px,5.5vw,88px);aspect-ratio:1;border-radius:50%;background:#15171473;backdrop-filter:blur(5px);display:grid;place-items:center;transition:transform .24s}
+#hit:hover span{transform:scale(1.07)}
+#hit svg{width:36%;margin-left:4%;fill:currentColor;stroke-width:.55}
+#hit.playing span,#stage.peek #hit span{opacity:0}
+#retry{position:absolute;inset:0;background:#151717;display:grid;align-content:center;text-align:center;padding:1rem}
+#retry a{color:var(--gold)}
+#bar{height:49px;display:flex;gap:13px;align-items:center;font:12.5px var(--digital);font-variant-numeric:tabular-nums;color:#d4cebe}
+#bar button{min-width:20px;min-height:26px}
+#bar svg{width:19px;height:19px}
+#track{flex:1;min-width:32px;position:relative;display:flex;align-items:center;height:25px}
+#progress{width:100%;padding:0;margin:0;background:transparent;appearance:none;-webkit-appearance:none;cursor:pointer;height:24px}
+#progress::-webkit-slider-runnable-track{height:3px;border-radius:2px;background:linear-gradient(to right,var(--gold) 0%,var(--gold) var(--pct,0%),#47453d var(--pct,0%),#47453d 100%)}
+#progress::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:10px;height:10px;margin-top:-3.5px;border-radius:100%;background:#f9dcaa}
+#progress::-moz-range-track{background:#454641;height:3px}
+#progress::-moz-range-progress{background:var(--gold);height:3px}
+#progress::-moz-range-thumb{width:10px;height:10px;border:none;background:var(--gold);border-radius:100%}
+#ticks{position:absolute;inset:0;pointer-events:none}#ticks i{display:block;position:absolute;top:50%;height:5px;width:1px;transform:translateY(-50%);background:#e6d8baa8}
+#time{color:var(--ink);letter-spacing:.02em}#total{color:#a69e8d}#mute{margin-left:5px}
+#scene{border-top:1px solid var(--line);padding-top:19px}
+#right{justify-content:space-between;gap:8px}
+h1,h2{margin:0;font-weight:500}
+h1{font:600 clamp(24px,2vw,36px) var(--song);letter-spacing:.1em}h2{font-size:14px;color:var(--gold);letter-spacing:.22em}
+small,#count,.select small,#mode{color:var(--soft);font-size:13px;letter-spacing:.02em}
+#count{font:12px var(--digital);letter-spacing:.07em}
+#mode{font-size:13px;letter-spacing:.01em;margin-top:3px}
+.cta{display:flex;gap:7px;flex-wrap:wrap;justify-content:flex-end}#rotate,#swap{font-size:13px;color:#e9d8b9;flex:none;display:flex;align-items:center;gap:7px;border:1px solid #575448;padding:5px 11px;border-radius:4px}
+#rotate svg,#swap svg{width:17px;height:17px}
+#note{color:#c9c1b1;margin:10px 0 13px;max-width:52em;font-size:15px}
+#chapters{display:flex;gap:6px 18px;flex-wrap:wrap}
+#chapters button{padding:6px 0;color:#aba697;font-size:14px;display:flex;align-items:baseline;gap:6px;border-bottom:2px solid transparent}
+#chapters button[aria-current=true]{color:var(--ink);border-color:var(--gold)}
+#chapters button:hover,#chapters button[aria-current=true] b{color:var(--gold)}
+#chapters b{font:11px var(--digital);color:#978b74}
+#heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+#reels{display:grid}
+.select{display:flex;text-align:left;width:100%;align-items:center;gap:16px;border-top:1px solid var(--line);padding:clamp(12px,1.75vh,22px) 0;position:relative}
+.select:last-child{border-bottom:1px solid var(--line)}
+.select img{width:42%;aspect-ratio:16 / 9;object-fit:cover;filter:saturate(.85);background:#292a26;transition:filter .2s}
+.select.active img,.select:hover img{filter:none}
+.select img.tall{object-position:50% 16%}
+.select b{display:block;font:600 clamp(16px,1.25vw,22px)/1.6 var(--song);letter-spacing:.045em}
+.select small{font-size:clamp(11px,.86vw,13px);display:block}
+.select.active b{color:var(--gold)}
+.select.active:before{content:'';display:block;position:absolute;left:0;top:50%;height:calc(100% - 2 * clamp(12px,1.75vh,22px));width:3px;background:var(--gold);transform:translateY(-50%);z-index:1}
+.select em{font:11px var(--digital);color:#c0ad8b;letter-spacing:.05em}
+aside p{margin:17px 0 0;color:#a9a293;font-size:13.5px;line-height:2}
+kbd{color:#d8c397;font:13px var(--digital)}
+footer{color:#918e83;font-size:12px;line-height:1.9;margin:30px 0;padding:16px 0;border-top:1px solid var(--line);text-wrap:pretty}
+footer span{display:inline-block;margin-right:14px}
+body.clean{overflow:hidden;background:black}
+.clean #stage{position:fixed;inset:0;aspect-ratio:auto;height:100%;max-height:none;z-index:99;cursor:none}
+.clean #hit{cursor:none;background:transparent!important}
+.clean #hit span,.clean #mat,.clean header,.clean aside,.clean footer,.clean #bar,.clean #scene{display:none}
+.clean #wrap{padding:0}
+@media(min-width:1700px){#wrap{padding:0 58px}}
+@media(max-width:1080px){
+#wrap{padding:0 22px}main{gap:22px;grid-template-columns:minmax(0,1fr) 250px}
+.select{gap:12px}.select b{font-size:16px}.select small{font-size:12px}
+#bar{gap:11px}header{height:68px}.mark{font-size:21px}.mark svg{width:34px;height:34px}
+#chapters{gap:4px 12px}
+}
+@media(max-width:880px){
+#wrap{padding:0 5vw}main{display:flex;flex-direction:column;gap:26px}main>*{width:100%}
+#reels{display:flex;overflow-x:auto;gap:11px;padding-bottom:6px;scroll-snap-type:x proximity}
+.select{min-width:148px;flex:0 0 27%;display:block;padding:0;border:0!important;scroll-snap-align:start}
+.select.active:before{height:3px;width:100%;top:0;transform:none}
+.select img{width:100%;display:block;margin-bottom:6px}
+.select em{font-size:10px}
+aside p,.tools .hide{display:none}
+header{margin:0 0 17px}.tools{gap:14px}
+footer{margin:12px 0}
+.portrait #stage{height:min(62dvh,135vw);max-height:none;aspect-ratio:auto}
+}
+@media(max-width:560px){
+#wrap{padding:0 14px}header{margin:0 0 12px;height:58px}
+.mark{gap:7px;font-size:18px;letter-spacing:.07em}.mark svg{width:29px;height:29px}
+.tools{gap:12px;font-size:12px}.tools .link{gap:4px}.tools svg{width:15px;height:15px}
+#scene{padding-top:12px}#bar{height:42px;gap:9px;font-size:11px}
+#bar #mute{margin-left:1px}#bar svg{width:17px}
+#note{font-size:14px;margin:9px 0}#rotate,#swap{padding:5px 6px;font-size:12px;gap:3px}#rotate svg,#swap svg{width:14px}#right{flex-wrap:wrap}.cta{gap:6px;justify-content:flex-start}#mode{font-size:12px}#chapters{gap:0 13px}#chapters button{font-size:13px;gap:3px}#chapters button b{font-size:10px}
+main{gap:22px}footer{font-size:11px}h1{font-size:24px}#reels{margin-right:-14px}.select{min-width:142px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div id="wrap">
+<header>
+ <div class="mark">
+  <svg viewBox="0 0 48 48" aria-hidden="true"><g transform="translate(24 24) rotate(-9)">
+   <path id="petal" d="M0 0C-3 -3 -10 -11 -7 -17Q-4 -22 0 -19Q4 -22 7 -17C10 -11 3 -3 0 0Z"/>
+   <use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="4" fill="#101212"/></g>
+  </svg>鸣飞放映室
+ </div>
+ <nav class="tools" aria-label="素材">
+   <a class="link" href="08-听见错音/index.html" id="ear" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 17V6l12-3v12M8 9l12-3"/><ellipse cx="5" cy="18" rx="3" ry="2.5"/><ellipse cx="17" cy="15" rx="3" ry="2.5"/></svg>亲自听谱</a>
+   <a id="download" class="link" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v13m-6-5 6 6 6-6M4 16v5h16v-5"/></svg>取原片</a>
+   <button class="hide link" id="hide" title="隐藏或恢复界面（H）"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="1"/><path d="M2 15h20M7 9h1"/></svg>隐藏界面</button>
+ </nav>
+</header>
+<main>
+<section id="left" aria-label="放映">
+ <div id="stage">
+   <video id="film" playsinline preload="auto" tabindex="-1" aria-label="放映画面"></video>
+   <img id="mat" alt="">
+   <button id="hit" aria-label="播放"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 2 22 12 5 22Z"/></svg></span></button>
+   <section id="retry" hidden><div>请先完整解压，再打开本页面。</div><a id="back" href="#">用本机播放器打开这部片</a></section>
+ </div>
+ <div id="bar">
+   <button id="play" aria-label="播放" title="播放和暂停（空格）"></button>
+   <time id="time">00:00</time>
+   <div id="track"><input title="拖动选取画面" aria-label="播放位置" type="range" id="progress" min="0" step="0.001" max="39" value="0"><div id="ticks"></div></div>
+   <time id="total">00:39</time>
+   <button id="mute" aria-label="静音" title="开关声音（M）"></button>
+   <button id="full" title="全屏（F）" aria-label="进入全屏"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+ </div>
+ <section id="scene">
+  <div id="right"><div>
+   <h1 id="name" aria-live="polite"></h1><div id="mode"></div>
+  </div>
+  <div class="cta"><button id="rotate" hidden title="保留当前时间，切换横竖屏（V）"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M11 19h2"/></svg><span>看竖屏</span></button><button id="swap" hidden title="保留当前时间，切换版本（B）"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h17l-4-5m5 13H4l4 5"/></svg><span></span></button></div>
+  </div>
+  <p id="note"></p>
+  <nav id="chapters" aria-label="跳到片段"></nav>
+ </section>
+</section>
+<aside aria-label="选择影片">
+ <div id="heading"><h2>本场片单</h2><span id="count"></span></div>
+ <div id="reels"></div>
+ <p><kbd>1–5</kbd> 换片　<kbd>B</kbd> 切换版本<br><kbd>V</kbd> 横竖切换　<kbd>F</kbd> 全屏<br><kbd>← →</kbd> 逐帧看　<kbd>空格</kbd> 播放或暂停<br><kbd>H</kbd> 隐藏界面　<kbd>Esc</kbd> 恢复</p>
+</aside>
+</main>
+<footer><span>《听见错音》由可达鸭与鸣飞共同选题。</span><span>《花过虹桥》采用 AI 辅助设定及合成演唱。人物、桥船和灯市在 Blender 中拍摄。</span><br><span>钢琴采样　Salamander Grand Piano v3 · Alexander Holm · CC BY 3.0　经剪辑、移调和混音。</span><span>取用请保留署名，来源见 <a href="一声千里/验收.md">制作说明</a>。</span></footer>
+</div>
+<script>
+const films=[
+ {
+  "key": "show",
+  "label": "三作联映",
+  "name": "一声千里",
+  "main": "一声千里/一声千里-4K.mp4",
+  "size": "4K",
+  "frames": 936,
+  "fps": 24,
+  "pic": "星河",
+  "still": 16.455,
+  "alt": "一声千里/一声千里-配解说.mp4",
+  "other": "解说底片",
+  "prev": "4K 正片",
+  "hint": "听船舷上的两声轻响。等谱线卷进星空，看冰带把最后一束光交给谁。",
+  "altHint": "这版留出说话的空间。歌声换成了敲船、风声和弦音，解说词可按自己的语速改。",
+  "cues": [
+   [
+    0,
+    "船过虹桥"
+   ],
+   [
+    4.625,
+    "花落水面"
+   ],
+   [
+    6.5,
+    "琴声接上"
+   ],
+   [
+    13.75,
+    "谱线卷起"
+   ],
+   [
+    20.25,
+    "驶入日蚀"
+   ],
+   [
+    26.75,
+    "冰环回声"
+   ],
+   [
+    28.875,
+    "月下送花"
+   ]
+  ],
+  "phone": "一声千里/一声千里-竖屏.mp4",
+  "phoneHint": "桥上人的眼神、上下两行曲谱、斜穿竖屏的冰环，都按手机画面重新取景。"
+ },
+ {
+  "key": "river",
+  "label": "先导片",
+  "name": "花过虹桥",
+  "main": "04-行舟/花过虹桥-十五秒横屏-4K.mp4",
+  "size": "4K",
+  "frames": 360,
+  "fps": 24,
+  "pic": "花娘",
+  "still": 0.52,
+  "alt": "04-行舟/十五秒-横屏-配解说.mp4",
+  "other": "解说底片",
+  "prev": "4K 歌曲版",
+  "hint": "从花娘眸光里的灯，到虹桥上空的月亮。船从脚下穿过，天色跟着一瓣花暗下来。",
+  "altHint": "没有歌声、片名和歌词。开头两声敲船可以用来对准第一句旁白。",
+  "cues": [
+   [
+    0,
+    "花娘抬眼"
+   ],
+   [
+    1.375,
+    "船到桥下"
+   ],
+   [
+    2.834,
+    "越过桥面"
+   ],
+   [
+    4.88,
+    "涟漪"
+   ],
+   [
+    6.5,
+    "灯火满城"
+   ],
+   [
+    10.375,
+    "递花"
+   ]
+  ],
+  "phone": "04-行舟/花过虹桥-十五秒竖屏.mp4",
+  "phoneHint": "竖屏机位靠近花娘，桥和灯影从她身后升起来。留意右下角递向镜头的那枝花。"
+ },
+ {
+  "key": "guess",
+  "label": "竖屏挑战",
+  "name": "第几个音变了",
+  "main": "08-手机盲听/preview.mp4",
+  "size": "竖屏",
+  "frames": 641,
+  "fps": 30,
+  "pic": "盲听",
+  "still": 0.9667,
+  "hint": "第一遍看着谱子听，第二遍在心里数到十。揭晓前，点一下暂停，记住你的答案。",
+  "cues": [
+   [
+    0,
+    "原谱"
+   ],
+   [
+    4.267,
+    "只听旋律"
+   ],
+   [
+    8.18,
+    "想好了吗"
+   ],
+   [
+    9.267,
+    "揭晓"
+   ],
+   [
+    11.7,
+    "再听一次"
+   ]
+  ]
+ },
+ {
+  "key": "keys",
+  "label": "听见错音",
+  "name": "山雨初歇",
+  "main": "08-琴谱大屏/听见错音-4K.mp4",
+  "size": "4K",
+  "frames": 1165,
+  "fps": 30,
+  "pic": "琴谱",
+  "still": 22.167,
+  "alt": "08-听见错音/preview.mp4",
+  "other": "原画幅",
+  "prev": "4K 重绘",
+  "hint": "跟着金线听一遍，再看三枚朱圈落在哪里。点「亲自听谱」，试试导入自己的录音。",
+  "altHint": "这一版按原来的 1920 × 1080 画布绘谱。切回 4K 重绘，回到同一颗琴键。",
+  "cues": [
+   [
+    0,
+    "跟谱盲听"
+   ],
+   [
+    15.17,
+    "朱圈标错"
+   ],
+   [
+    18.7,
+    "第一处"
+   ],
+   [
+    23.43,
+    "第二处"
+   ],
+   [
+    28.29,
+    "第三处"
+   ],
+   [
+    32.47,
+    "尾声"
+   ]
+  ]
+ },
+ {
+  "key": "orbit",
+  "label": "太空短片",
+  "name": "日蚀线",
+  "main": "09-冰环大屏/日蚀线-4K.mp4",
+  "size": "4K",
+  "frames": 1344,
+  "fps": 24,
+  "pic": "冰环",
+  "still": 36.75,
+  "alt": "09-日蚀线/preview.mp4",
+  "other": "宽银幕",
+  "prev": "4K 满幅",
+  "hint": "两短一长。探测器进影后，第三声迟迟不来。最后七秒，留意左下方的冰环。",
+  "altHint": "宽银幕版的上下视野较窄。切换时保持同一时间，可以比较冰带的轮廓和太阳翼的投影。",
+  "cues": [
+   [
+    0,
+    "光圈"
+   ],
+   [
+    5.7,
+    "掠过风暴"
+   ],
+   [
+    11.5,
+    "翻入环下"
+   ],
+   [
+    22.75,
+    "入影"
+   ],
+   [
+    31.875,
+    "冰面日出"
+   ],
+   [
+    40.1,
+    "远去"
+   ],
+   [
+    48.9,
+    "三束光"
+   ]
+  ]
+ }
+]
+const $=id=>document.getElementById(id),m=$('film'),q=new URLSearchParams(location.search)
+const artwork=film=>'放映海报/'+film.pic+'.jpg'
+let row,vertical=false,mode=false,buttons=[],loading=false,p=0,last=0,request=0
+const pad=i=>String(i).padStart(2,'0')
+const timecode=v=>pad(Math.floor(v/60))+':'+pad(Math.floor(v%60))
+const glyph=(path,fill='none')=>'<svg viewBox="0 0 24 24" aria-hidden="true" style="fill:'+fill+'">'+path+'</svg>'
+const play=glyph('<path d="M5 3 21 12 5 21Z"/>','currentColor'),pause=glyph('<path d="M5 4h4v16H5z M15 4h4v16h-4z"/>','currentColor')
+const speaker='<path d="M3 9h4l5-5v16l-5-5H3Z"/>'
+function sound(){
+ $('mute').innerHTML=glyph(speaker+(m.muted?'<path d="m16 9 6 6m0-6-6 6"/>':'<path d="M16 8q4 4 0 8M19 5q7 7 0 14"/>'))
+ $('mute').setAttribute('aria-label',m.muted?'取消静音':'静音')
+}
+function showtime(t){
+ const len=row.frames/row.fps,at=Math.max(0,Math.min(len,t))
+ $('progress').value=at
+ $('progress').style.setProperty('--pct',(at/len*100)+'%')
+ $('time').textContent=timecode(at)
+ $('progress').setAttribute('aria-valuetext',timecode(at)+'，总长 '+len.toFixed(2)+' 秒')
+ const i=row.cues.reduce((j,x,k)=>at+.005>=x[0]?k:j,0)
+ if(i!==last){buttons.forEach((b,a)=>b.setAttribute('aria-current',a===i?'true':'false'));last=i}
+}
+function tick(){
+ showtime(m.currentTime)
+ if(!m.paused&&!m.ended)request=requestAnimationFrame(tick)
+}
+function update(){
+ let go=!m.paused&&!m.ended
+ if(go)$('mat').hidden=true
+ $('hit').classList.toggle('playing',go)
+ $('play').innerHTML=go?pause:play
+ for(let k of ['play','hit'])$(k).setAttribute('aria-label',go?'暂停':m.ended?'重放':'播放')
+ cancelAnimationFrame(request)
+ if(go)tick()
+}
+function start(){
+ $('mat').hidden=true
+ if(m.ended)m.currentTime=0
+ m.play().catch(()=>update())
+}
+function toggle(){
+ m.paused?start():m.pause()
+}
+function second(t,freeze=false){
+ if(freeze)m.pause()
+ $('mat').hidden=true
+ $('stage').classList.toggle('peek',m.paused&&t>0)
+ const at=Math.max(0,Math.min(Number(t)||0,(row.frames-.6)/row.fps))
+ p=at
+ if(m.readyState>=1)m.currentTime=at
+ showtime(at)
+}
+function switchTo(i,other=false,at=0,replay=false){
+ let part=++serial
+ m.pause()
+ row=films[i]
+ vertical=Boolean(row.phone&&other==="phone")
+ mode=Boolean(other&&other!=="phone"&&row.alt)
+ let file=vertical?row.phone:mode?row.alt:row.main
+ p=Number.isFinite(at)?Math.max(0,Math.min((row.frames-.6)/row.fps,at)):0
+ loading=true
+ $('name').textContent=row.name
+ $('note').textContent=vertical?row.phoneHint:mode?row.altHint:row.hint
+ $('mode').textContent=(vertical?'竖屏 · 1080 × 1920':mode?row.other+' · 1920 × 1080':row.size==='4K'?'3840 × 2160':'1080 × 1920')+'　'+row.fps+' 帧 / 秒　'+(Math.round(row.frames/row.fps*100)/100)+' 秒'
+ document.title=row.name+' · 鸣飞放映室'
+ $('rotate').hidden=!row.phone
+ $('rotate').querySelector('span').textContent=vertical?'看横屏':'看竖屏'
+ $('swap').hidden=!row.alt
+ $('swap').querySelector('span').textContent='看'+(mode?row.prev:row.other||'')
+ $('download').href=$('back').href=file
+ $('download').download=row.name+'-'+(vertical?'竖屏':mode?row.other:row.size)+'.mp4'
+ $('count').textContent=pad(i+1)+' / '+pad(films.length)
+ $('total').textContent=timecode(row.frames/row.fps)
+ $('progress').max=row.frames/row.fps
+ $('mat').src=artwork(row)
+ $('mat').hidden=mode||vertical||at>0||replay
+ $('stage').classList.toggle('peek',at>0)
+ document.body.classList.toggle('portrait',vertical||row.key==='guess')
+ $('retry').hidden=true
+ $('chapters').replaceChildren()
+ $('ticks').replaceChildren()
+ last=-1
+ buttons=row.cues.map(([s,n])=>{
+  let b=document.createElement('button')
+  b.innerHTML='<b>'+timecode(Math.round(s))+'</b>'+n
+  b.title='从 '+s.toFixed(2)+' 秒看起'
+  b.onclick=()=>{second(s);start()}
+  $('chapters').appendChild(b)
+  if(s>0){let k=document.createElement('i');k.style.left=100*s/(row.frames/row.fps)+'%';$('ticks').appendChild(k)}
+  return b
+ })
+ ;[...$('reels').children].forEach((t,j)=>{
+  t.classList.toggle('active',i===j)
+  t.setAttribute('aria-current',i===j?'true':'false')
+ })
+ if(innerWidth<=880){
+  let b=$('reels').children[i]
+  $('reels').scrollLeft=b.offsetLeft-$('reels').children[0].offsetLeft
+ }
+ showtime(p)
+ m.onloadedmetadata=()=>{
+  if(part!==serial)return
+  loading=false
+  if(p>0)m.currentTime=p
+  showtime(p)
+ }
+ m.onerror=()=>{if(part===serial)$('retry').hidden=false}
+ m.src=file;m.load()
+ update()
+ if(replay)start()
+}
+let serial=0
+function swapVersion(){if(row.alt)switchTo(films.indexOf(row),!mode,loading?p:m.currentTime,!m.paused)}
+function portrait(){if(row.phone)switchTo(films.indexOf(row),vertical?false:'phone',loading?p:m.currentTime,!m.paused)}
+function hide(flag=!document.body.classList.contains('clean')){
+ document.body.classList.toggle('clean',flag)
+ if(flag)$('mat').hidden=true
+}
+async function full(){
+ try{
+  if(document.fullscreenElement){await document.exitFullscreen();return}
+  if(document.documentElement.requestFullscreen){await document.documentElement.requestFullscreen();hide(true)}
+  else if(m.webkitEnterFullscreen){m.webkitEnterFullscreen()}
+  else hide()
+ }catch{hide()}
+}
+document.addEventListener('fullscreenchange',()=>{hide(Boolean(document.fullscreenElement))})
+films.forEach((f,i)=>{
+ const b=document.createElement('button')
+ b.className='select'
+ const cover='<img alt="" class="'+(f.key==='guess'?'tall':'')+'" src="'+artwork(f)+'">'
+ b.innerHTML=cover+'<span><small>'+f.label+'</small><b>'+f.name+'</b><em>'+timecode(f.frames/f.fps)+'　'+f.size+'</em></span>'
+ b.onclick=()=>{switchTo(i);if(innerWidth<=880)window.scrollTo({top:0,behavior:'instant'})}
+ $('reels').appendChild(b)
+})
+m.addEventListener('play',()=>{$('stage').classList.remove('peek');update()})
+m.addEventListener('pause',()=>{$('stage').classList.toggle('peek',m.currentTime>.001&&!m.ended);update()})
+m.addEventListener('ended',()=>{$('stage').classList.remove('peek');update()})
+m.addEventListener('timeupdate',()=>{if(!loading)showtime(m.currentTime)})
+m.addEventListener('volumechange',sound);sound()
+$('progress').oninput=e=>second(e.target.value)
+$('ear').onclick=()=>m.pause()
+$('play').onclick=$('hit').onclick=toggle
+$('mute').onclick=()=>m.muted=!m.muted
+$('swap').onclick=swapVersion
+$('rotate').onclick=portrait
+$('hide').onclick=()=>hide()
+$('full').onclick=full
+$('hit').ondblclick=()=>{
+ if(document.fullscreenElement) document.exitFullscreen().catch(()=>hide(false))
+ else if(document.body.classList.contains('clean')) hide(false)
+}
+window.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey)return
+ const k=e.key.toLowerCase()
+ if(k===' '){e.preventDefault();if(!e.repeat)toggle()}
+ else if(k==='escape'){hide(false)}
+ else if(k==='h'){hide()}
+ else if(k==='m'){m.muted=!m.muted}
+ else if(k==='f'){full()}
+ else if(k==='b'){swapVersion()}
+ else if(k==='v'){portrait()}
+ else if(k==='arrowright'||k==='arrowleft'){
+  e.preventDefault()
+  let f=Math.floor(m.currentTime*row.fps+.001)
+  second((f+(e.shiftKey?row.fps:1)*(k==='arrowright'?1:-1)+.08)/row.fps,true)
+ }
+ else if(k==='home'){e.preventDefault();second(0,true)}
+ else if(/^[1-5]$/.test(k))switchTo(Number(k)-1)
+})
+switchTo(Math.max(0,films.findIndex(f=>f.key===q.get('film'))),q.get('v')==='phone'?'phone':q.get('v')==='alt',Number(q.get('t'))||0)
+if(q.get('h')==='1')hide(true)
+</script>
+</body>
+</html>

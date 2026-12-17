@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>花过虹桥 · 选镜头</title>
+<style>
+:root{color-scheme:dark;--hint:#b9aa94;--seal:#e8b675;--ink:#161513;--line:#fff2dc20;--same:#e7dece;--font:"Songti SC","Noto Serif CJK SC",serif}
+html{scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0 auto;background:#0f0f0e;padding:0 3.7vw 20px;font:15px/1.62 -apple-system,"PingFang SC",sans-serif;color:var(--same);max-width:1790px}
+h1,h2,h3,p{margin:0}h1,h2{font-family:var(--font)}h1{font-size:clamp(24px,2.5vw,42px)}h2{font-size:clamp(23px,1.8vw,34px)}
+button,a{font:inherit;color:inherit;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}a{color:var(--seal)}a:hover{text-decoration:underline}
+header,.nav,.options,.tool,.actions,.pitch{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header{padding:23px 0;justify-content:space-between}.hint{color:var(--hint);font-size:14px}
+.nav span{padding-left:15px;border-left:1px solid #765235}
+.options{gap:2px;background:#1d1c1a;border:1px solid var(--line);border-radius:5px;padding:3px}
+.options button{padding:6px 14px;border-radius:3px;font-size:14px}
+.options button[aria-pressed="true"]{background:#654224;color:#ffefd5}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(300px,29%);gap:29px}
+.lens{display:flex;justify-content:center;align-items:center;width:100%;margin:0;aspect-ratio:16/9;background:#070706;position:relative;overflow:hidden}
+.lens video,.lens img{height:100%;width:100%;object-fit:contain;position:absolute;inset:0}
+.lens.up{aspect-ratio:auto;height:min(calc(100vh - 320px),720px);min-height:470px;background:radial-gradient(ellipse at center,#523b31,#100f0f 76%)}
+.lens.up video,.lens.up img{max-width:405px;left:50%;transform:translateX(-50%);background:#000}
+.marker,.rule{padding:20px 0;border-bottom:1px solid var(--line)}
+.marker,.rule{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+code{font-family:"SF Mono",ui-monospace,Menlo,monospace;letter-spacing:.035em;color:#d4b98d;font-size:13px;font-variant-numeric:tabular-nums}
+#beat{margin-top:3px;color:var(--hint);font:18px/1.64 var(--font)}
+.actions{gap:8px}.actions a,.actions button{font-size:14px;border-radius:4px;padding:8px 14px;border:1px solid #bca5835e}
+.actions .main{color:#211506;background:#eac18a}.actions .main:hover{text-decoration:none;background:#f7ddaf}
+[hidden]{display:none!important}
+.side{background:#191815;align-self:stretch;display:flex;flex-direction:column;min-width:0;height:clamp(535px,calc(100dvh - 132px),918px)}
+.tool{border-bottom:1px solid var(--line);padding:13px 14px;gap:12px}
+#term{border:1px solid var(--line);padding:7px 10px;background:#100f0d;border-radius:4px;font:inherit;flex:1;min-width:0;color:#fff3e1}
+#list{overflow:auto;scrollbar-color:#715b44 #171612;scrollbar-width:thin;flex:1}
+#list button{min-width:0;width:100%;padding:13px 15px;display:grid;grid-template-columns:90px 1fr;align-items:center;text-align:left;gap:17px;border-bottom:1px solid var(--line);position:relative}
+#list button:hover{background:#241e18}
+#list img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#0e0e0e}
+#list b{display:block;font:600 18px var(--font);margin-bottom:6px}#list code{font-size:12px;color:var(--hint)}
+#list button[aria-current]{border-left:3px solid var(--seal);padding-left:12px;background:#392b20;color:#ffddac}
+#result{font-size:13px;color:var(--hint)}.manual{color:#aba397;padding:18px 0;font-size:14px}
+#prev,#next{padding:3px 10px;border:1px solid var(--line);border-radius:5px;display:inline-block}
+#prev:hover,#next:hover{background:#332618}.pitch{justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:14px}
+#sound[aria-pressed=true]{color:#18140e;background:#dfc397}
+.lens #oops{color:#dcc5a3;padding:20px;z-index:2;max-width:80%;background:#0f0c09;text-align:center}
+@media(max-width:1090px){body{padding:0 2.4vw 20px}main{gap:18px;grid-template-columns:minmax(0,1fr) 304px}.nav{gap:7px}.side{height:680px}.actions a,.actions button{padding:6px 11px}}
+@media(max-width:870px){header{padding:12px 2px;gap:10px}.options button{padding:5px 10px}.nav span{font-size:13px;padding-left:10px}main{display:block}.side{height:480px}.marker{padding:13px 0;gap:8px}.manual{font-size:13px}.lens.up{min-height:0;height:min(151vw,64vh)}.actions{gap:6px}.tool{padding:10px}.side{margin-top:16px}#beat{font-size:17px}.rule{padding:11px 0}.hint{font-size:13px}.pitch{gap:10px}.lens.up video,.lens.up img{max-width:100%}#list button{padding-block:10px}.note{display:none}}
+@media(max-width:450px){body{padding:0 3.2vw 20px}.nav .hint{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><div class="nav"><h1>花过虹桥</h1><span id="cuttype" class="hint"></span></div><div class="options"><button id="land">横屏</button><button id="up">竖屏</button></div><span class="hint note">←　→　切换镜头</span></header>
+<main>
+<div class="view">
+<div class="lens" id="lens"><video muted autoplay playsinline loop controls preload="metadata" id="video" hidden></video><img id="frame" alt="" hidden><p id="oops" hidden>请先解压整包，保留文件夹里的层级。</p></div>
+<div class="marker"><div><h2 id="heading"></h2><p id="beat"></p></div><div class="actions"><button id="sound" aria-pressed="false" hidden>听原声</button><a class="main" id="go" href="#">打开文件</a></div></div>
+<div class="rule"><code id="entry"></code><div class="actions"><button id="prev" aria-label="上一个镜头">←</button><button id="next" aria-label="下一个镜头">→</button></div></div>
+<p id="use" class="manual"></p></div>
+<aside class="side"><div class="tool"><input id="term" type="search" placeholder="搜镜号、歌词或场景" aria-label="筛选镜头"><span id="result"></span></div><div id="list"></div></aside>
+</main>
+<audio id="music" preload="none"></audio>
+<script>
+const all=[{"key":1,"slug":"01-灯下海棠","start":0,"frames":76,"cue":"琴起，案上有风","stage":"卷轴"},{"key":2,"slug":"02-画里有船","start":76,"frames":92,"cue":"顺着金粉找到虹桥","stage":"卷轴"},{"key":3,"slug":"03-汴河醒来","start":168,"frames":92,"cue":"画里的船穿过晨雾","stage":"汴河"},{"key":4,"slug":"04-歇拍","start":260,"frames":78,"cue":"市声先到，风吹帘子","stage":"花市"},{"key":5,"slug":"05-天亮啦","start":338,"frames":118,"cue":"一声卖花 天亮啦","stage":"花市"},{"key":6,"slug":"06-半篓春风","start":456,"frames":56,"cue":"半篓春风","stage":"花市"},{"key":7,"slug":"07-早茶","start":512,"frames":69,"cue":"飘进早茶","stage":"茶铺"},{"key":8,"slug":"08-春来","start":581,"frames":72,"cue":"我把三月","stage":"花市"},{"key":9,"slug":"09-分花","start":653,"frames":76,"cue":"拆成一把一把","stage":"花市"},{"key":10,"slug":"10-簪花","start":729,"frames":61,"cue":"只留一枝红的","stage":"花市"},{"key":11,"slug":"11-不答","start":790,"frames":89,"cue":"谁问都不答","stage":"花市"},{"key":12,"slug":"12-桨声","start":879,"frames":71,"cue":"听那船桨","stage":"船边"},{"key":13,"slug":"13-循声","start":950,"frames":59,"cue":"一下 又一下","stage":"船边"},{"key":14,"slug":"14-信号","start":1009,"frames":57,"cue":"是你敲着船帮","stage":"船边"},{"key":15,"slug":"15-听见了","start":1066,"frames":73,"cue":"催我回家","stage":"花市"},{"key":16,"slug":"16-落桅","start":1139,"frames":85,"cue":"长音里落下船桅","stage":"汴河"},{"key":17,"slug":"17-花过虹桥","start":1224,"frames":121,"cue":"花过虹桥 水映着霞","stage":"汴河"},{"key":18,"slug":"18-桥上人","start":1345,"frames":75,"cue":"桥上的人儿","stage":"桥上"},{"key":19,"slug":"19-相认","start":1420,"frames":66,"cue":"你可认得她","stage":"汴河"},{"key":20,"slug":"20-入水","start":1486,"frames":60,"cue":"轻轻一划","stage":"水面"},{"key":21,"slug":"21-千盏","start":1546,"frames":74,"cue":"千盏灯花","stage":"夜市"},{"key":22,"slug":"22-汴京月","start":1620,"frames":140,"cue":"满城的月亮 都跟你回家","stage":"夜市"},{"key":23,"slug":"23-夜问","start":1760,"frames":82,"cue":"你问这枝红的","stage":"桥上"},{"key":24,"slug":"24-几文钱","start":1842,"frames":67,"cue":"卖多少钱呀","stage":"船边"},{"key":25,"slug":"25-不卖","start":1909,"frames":88,"cue":"这一枝不卖","stage":"桥上"},{"key":26,"slug":"26-送你啦","start":1997,"frames":79,"cue":"送你啦","stage":"桥上"},{"key":27,"slug":"27-花落画心","start":2076,"frames":84,"cue":"琴声落回画卷","stage":"卷轴"}],isScene=false;
+const $=q=>document.getElementById(q),movie=$('video'),still=$('frame'),song=$('music');
+let n=0,portrait=false,withSound=false,nodes=[],present=[];
+function clock(k){const zero=v=>String(v).padStart(2,'0');return [Math.floor(k/1440),Math.floor(k/24)%60,k%24].map(zero).join(':')}
+$('cuttype').textContent=isScene?'27 个 Blender 镜头':'27 个镜头 · 横竖两版'
+$('use').textContent=isScene?'图片来自成片。每份 .blend 都有横屏、竖屏两个场景，画幅在 Blender 右上方的场景菜单切换。场景文件保存在「镜头」文件夹。分、秒、帧按每秒 24 帧换算。影片帧号减去镜头起点再加 1，就是 Blender 里的镜内帧号。':'每段是画面原片，保留片名和调色，歌词可在剪辑工程里改。点「听原声」试听这一段的混音。下载的镜头是无声视频，四条声音另存在「配乐／剪辑分轨」。时间按分、秒和帧显示，结束位置不包含在内。'
+if(!isScene){$('sound').hidden=false;song.src='../配乐/同步试听.m4a'}
+const thumb=(i,v)=>'样张/'+(v?'竖':'横')+all[i].slug+'.jpg'
+function sync(force){
+ if(isScene||!withSound)return
+ const at=all[n].start/24+movie.currentTime
+ if(force||Math.abs(song.currentTime-at)>.087)song.currentTime=at
+ if(!movie.paused&&song.paused)song.play().catch(()=>{})
+}
+movie.addEventListener('timeupdate',()=>sync(false))
+movie.addEventListener('playing',()=>sync(true))
+movie.addEventListener('seeked',()=>sync(true))
+movie.addEventListener('pause',()=>song.pause())
+movie.addEventListener('waiting',()=>song.pause())
+movie.onerror=still.onerror=()=>{$('oops').hidden=false}
+$('sound').onclick=()=>{
+ withSound=!withSound;$('sound').setAttribute('aria-pressed',String(withSound));$('sound').textContent=withSound?'关原声':'听原声';
+ if(withSound){if(movie.paused)movie.play().catch(()=>{});sync(true)}else song.pause()
+}
+function go(i,reveal=false){
+ if(i<0||i>=all.length)return
+ const pos=movie.currentTime,stay=n===i&&movie.readyState>0
+ n=i;const q=all[i];$('oops').hidden=true
+ $('heading').textContent=q.slug.replace('-','　');$('beat').textContent=q.cue
+ $('entry').textContent=clock(q.start)+' — '+clock(q.start+q.frames)+'　/　'+q.frames+' 帧'
+ $('land').setAttribute('aria-pressed',String(!portrait));$('up').setAttribute('aria-pressed',String(portrait))
+ $('lens').classList.toggle('up',portrait)
+ let a=$('go')
+ if(isScene){
+  still.hidden=false;still.src=thumb(i,portrait);still.alt=q.slug+' 剧照'
+  a.href='镜头/'+q.slug+'.blend';a.textContent='取 Blender 文件 ↓'
+ }else{
+  song.pause();movie.hidden=false;movie.poster=thumb(i,portrait)
+  const path=(portrait?'竖屏':'横屏')+'镜头/'+q.slug+'.mp4'
+  a.href=path;a.textContent=portrait?'取竖屏视频 ↓':'取横屏视频 ↓'
+  movie.onloadedmetadata=()=>{if(stay)movie.currentTime=Math.min(pos,movie.duration-.04)}
+  movie.src=path;movie.load();movie.play().catch(()=>{})
+ }
+ a.download=q.slug+(isScene?'.blend':(portrait?'-竖屏.mp4':'-横屏.mp4'))
+ nodes.forEach((b,k)=>k===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))
+ const r=nodes[i],box=$('list')
+ if(r.offsetTop-box.offsetTop<box.scrollTop||r.offsetTop-box.offsetTop+r.offsetHeight>box.scrollTop+box.clientHeight)box.scrollTop=r.offsetTop-box.offsetTop-box.clientHeight*.36
+ if(reveal&&innerWidth<870)window.scrollTo(0,0)
+}
+all.forEach((q,i)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<img alt="" loading="lazy" src="'+thumb(i,false)+'"><span><b>'+q.slug.replace('-','　')+'</b><code>'+clock(q.start)+'　'+(q.frames/24).toFixed(2)+' 秒</code></span>'
+ b.onclick=()=>go(i,true);$('list').append(b);nodes.push(b)
+})
+function filter(){
+ const term=$('term').value.trim()
+ present=[]
+ all.forEach((q,i)=>{const show=(q.slug+q.stage+q.cue).includes(term);nodes[i].hidden=!show;if(show)present.push(i)})
+ $('result').textContent=present.length+' / '+all.length
+}
+function step(v){if(!present.length)return;const i=present.indexOf(n);go(present[i<0?0:(i+v+present.length)%present.length])}
+$('term').oninput=filter;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1)
+$('land').onclick=()=>{if(portrait){portrait=false;go(n)}};$('up').onclick=()=>{if(!portrait){portrait=true;go(n)}}
+window.addEventListener('keydown',e=>{if(e.target===$('term')||e.target===movie)return;if(e.code==='ArrowLeft'||e.code==='ArrowRight'){e.preventDefault();step(e.code==='ArrowLeft'?-1:1)}})
+filter();const want=Number(location.hash.slice(1));go(want>=1&&want<=27?want-1:4)
+</script>
+</html>

@@ -1,0 +1,35 @@
+00:04.334  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/恢复/片场/镜头/26-送你啦.blend"
+00:04.866  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend"
+大屏26 花娘 · 面部连续曲面 3212 位移 0.00044158648
+区域 大屏26 58 58 GPU True
+00:29.329  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/大屏26/_00028.png'
+实拍 大屏26 28 (1468, 935, 2432, 1289) 23.57
+00:38.195  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/大屏26/_00043.png'
+实拍 大屏26 43 (818, 626, 2021, 978) 8.71
+00:49.765  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/大屏26/_00052.png'
+实拍 大屏26 52 (133, 309, 1612, 737) 11.64
+00:49.935  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/恢复/片场/镜头/24-几文钱.blend"
+00:52.186  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+大屏24 船工 · 面部连续曲面 3274 位移 0.00051523995
+区域 大屏24 24 15 GPU True
+01:28.019  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/大屏24/_00023.png'
+实拍 大屏24 23 (486, 960, 1703, 1300) 34.86
+01:28.404  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/恢复/片场/镜头/26-送你啦.blend"
+01:29.550  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/26-送你啦.blend"
+竖屏26 花娘 · 面部连续曲面 3212 位移 0.00044158648
+区域 竖屏26 79 56 GPU True
+01:42.515  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/竖屏26/_00028.png'
+实拍 竖屏26 28 (228, 920, 773, 1112) 11.78
+01:45.985  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/竖屏26/_00043.png'
+实拍 竖屏26 43 (0, 774, 572, 956) 4.87
+01:53.568  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/竖屏26/_00052.png'
+实拍 竖屏26 52 (0, 624, 226, 836) 7.26
+01:54.805  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/恢复/片场/镜头/24-几文钱.blend"
+01:55.922  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+竖屏24 船工 · 面部连续曲面 3274 位移 0.00051523995
+区域 竖屏24 67 58 GPU True
+02:05.124  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊/新灯/竖屏24/_00023.png'
+实拍 竖屏24 23 (116, 915, 875, 1109) 8.25
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

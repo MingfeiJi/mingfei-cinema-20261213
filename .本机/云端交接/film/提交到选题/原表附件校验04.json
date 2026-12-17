@@ -1,0 +1,26 @@
+{
+ "name": "汴河一日 · 39 秒游览重制版.mp4",
+ "rev": 117,
+ "hash": "8eba324dedf28df2264e695b67d58d8220a3f9473f3b690b784bde86645eb614",
+ "asset": "d8e5172f92b007380e48638ba80d55ac927ef0ad695a82db23a374c94eb19357",
+ "video": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1920,
+    "height": 1080,
+    "duration": "39.000000",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "duration": "39.000000"
+   }
+  ]
+ },
+ "size": 133150530
+}

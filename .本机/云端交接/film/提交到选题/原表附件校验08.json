@@ -1,0 +1,26 @@
+{
+ "name": "听见错音 · 4K 钢琴对听.mp4",
+ "rev": 118,
+ "hash": "2d2aa90019659add5f8caf3bf6431bf8bc39afe7a4f9b29e77ffa96e518aba7e",
+ "asset": "5d03c9132497b84057dc4736d1067cb82c18b8e5a1c93e6043725102e1144a53",
+ "video": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 3840,
+    "height": 2160,
+    "duration": "38.833333",
+    "side_data_list": [
+     {}
+    ]
+   },
+   {
+    "codec_name": "aac",
+    "duration": "38.832993"
+   }
+  ]
+ },
+ "size": 86062880
+}

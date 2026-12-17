@@ -1,0 +1,9 @@
+01-花过虹桥-放映室与汴河漫游 580 校验通过 本机克隆 576 解包 MB 4.88
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/本机留存.py", line 71, in <module>
+    for key in sys.argv[1:]:project(key)
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/本机留存.py", line 39, in project
+    else:clone(S/name if key=='S' else H/'交付'/name,target)
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/本机留存.py", line 20, in clone
+    assert here(p) and not z.exists() and not z.is_symlink(),(p,z)
+AssertionError: (PosixPath('/Users/temptrip/Documents/汴河人物-三视图重建-20261213/交付/02-花过虹桥-剪辑工程与四条分轨.zip'), PosixPath('/Users/temptrip/Movies/鸣飞放映室-20261213/压缩包/02-花过虹桥-剪辑工程与四条分轨.zip'))

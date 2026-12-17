@@ -1,0 +1,160 @@
+[
+ {
+  "key": 1,
+  "blur": 0.293,
+  "samples": 12,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/01-灯下海棠",
+  "min_samples": 5
+ },
+ {
+  "key": 2,
+  "blur": 0.331,
+  "samples": 12,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/02-画里有船",
+  "min_samples": 5
+ },
+ {
+  "key": 3,
+  "samples": 19,
+  "min_samples": 8,
+  "threshold": 0.059,
+  "blur": 0.304,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/03-汴河醒来"
+ },
+ {
+  "key": 4,
+  "samples": 12,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/04-歇拍"
+ },
+ {
+  "key": 5,
+  "samples": 15,
+  "min_samples": 6,
+  "threshold": 0.051,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/05-天亮啦"
+ },
+ {
+  "key": 6,
+  "samples": 12,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/06-半篓春风"
+ },
+ {
+  "key": 7,
+  "samples": 15,
+  "min_samples": 6,
+  "threshold": 0.059,
+  "blur": 0.31,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/07-早茶"
+ },
+ {
+  "key": 8,
+  "samples": 12,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/08-春来"
+ },
+ {
+  "key": 9,
+  "samples": 14,
+  "min_samples": 6,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/09-分花"
+ },
+ {
+  "key": 10,
+  "samples": 14,
+  "min_samples": 6,
+  "threshold": 0.059,
+  "blur": 0.301,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/10-簪花"
+ },
+ {
+  "key": 11,
+  "samples": 12,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.277,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/11-不答"
+ },
+ {
+  "key": 12,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.346,
+  "upright": true,
+  "folder": "竖帧/12-桨声"
+ },
+ {
+  "key": 13,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.293,
+  "upright": true,
+  "folder": "竖帧/13-循声"
+ },
+ {
+  "key": 14,
+  "samples": 16,
+  "min_samples": 6,
+  "threshold": 0.059,
+  "compression": 55,
+  "blur": 0.324,
+  "upright": true,
+  "folder": "竖帧/14-信号"
+ },
+ {
+  "key": 15,
+  "samples": 13,
+  "min_samples": 5,
+  "threshold": 0.059,
+  "blur": 0.291,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/15-听见了"
+ },
+ {
+  "key": 16,
+  "samples": 18,
+  "min_samples": 7,
+  "threshold": 0.059,
+  "blur": 0.347,
+  "compression": 55,
+  "upright": true,
+  "folder": "竖帧/16-落桅"
+ }
+]

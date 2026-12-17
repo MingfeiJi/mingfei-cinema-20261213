@@ -1,0 +1,1 @@
+{"scene": "Blender/花娘-金线开妆.blend", "folder": "测试/口形检查/重算/试拍", "first": 1, "last": 144, "gpu": true, "samples": 9, "min_samples": 4, "threshold": 0.053, "compression": 55, "blur": 0.28, "size": [1080, 1920], "frames": [1, 38, 59, 72, 80, 89, 96, 104, 111, 120], "scale": 65}

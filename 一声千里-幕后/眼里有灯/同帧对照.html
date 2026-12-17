@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>眼里有灯 · 同帧对照</title>
+<style>
+:root{--gold:#f1c581;--ink:#faf1e0;--dim:#b6bfb8;--stroke:#f9e6c12e;font-size:16px;color:var(--ink);font-family:"PingFang SC","Microsoft Yahei",system-ui,sans-serif;background:#0e1718}
+*{box-sizing:border-box}body{margin:0;min-height:100svh;background:radial-gradient(ellipse 83% 67% at 5% 0,#26494969,transparent),radial-gradient(ellipse 55% 62% at 92% 93%,#5e30202b,transparent);letter-spacing:.02em}
+button,a{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;text-decoration:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--gold);outline-offset:4px}button:hover,a:hover{color:var(--gold)}
+h1,h2,.name,.tab,.serif{font-family:"Songti SC","STSong","Noto Serif CJK SC",serif}svg{width:1.18em;height:1.18em;vertical-align:middle;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.6}
+#toolbar,main,#notes{width:min(calc(100% - 88px),1252px);margin:0 auto}
+#toolbar,#notes{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}#toolbar{border-bottom:1px solid var(--stroke)}.name{font-weight:600;font-size:22px;display:flex;align-items:center;gap:14px;letter-spacing:.14em}.name svg{width:33px;height:33px;stroke-width:1;color:var(--gold)}.small{font-size:14px;color:var(--dim)}.back svg{margin-right:8px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(310px,31vw,414px);gap:clamp(30px,5vw,78px);align-items:center;padding:clamp(24px,4vh,51px) 0}
+#lens{position:relative;isolation:isolate;max-width:min(100%,calc((100vh - 222px)*1.125));min-width:min(100%,450px);margin:auto;aspect-ratio:9/8;background:#152626 url("窗光.jpg") center/cover;user-select:none;touch-action:none;box-shadow:0 22px 62px #0005;cursor:ew-resize;--divide:50%}
+#lens canvas{display:block;width:100%;height:100%}#preview,#copy{position:fixed;width:2px;height:2px;left:-50px;top:0;opacity:0;pointer-events:none}
+.divider{position:absolute;inset:0 auto 0 var(--divide);width:2px;transform:translateX(-1px);background:#fff0c9ee;box-shadow:0 0 10px #2b1009a0;pointer-events:none}.divider span{display:grid;place-items:center;position:absolute;left:50%;top:69%;width:47px;height:47px;border-radius:50%;background:#191e1be0;border:1px solid #f9e7c9df;box-shadow:0 6px 19px #15110856;transform:translate(-50%,-50%)}
+.divider svg{width:26px;height:26px;stroke-width:1.3;color:#fff1d1}
+.badge{position:absolute;top:4%;font-size:clamp(14px,1.2vw,18px);padding:7px 18px;background:#21110ac4;border-left:2px solid #fff2d5;letter-spacing:.17em;line-height:1.4;pointer-events:none}.badge.left{left:4%}.badge.right{right:4%;background:#6b271dd9;border-color:var(--gold)}
+.visual{min-width:0}.footage{display:flex;justify-content:space-between;align-items:center;padding-top:17px;font-size:14px;color:var(--dim)}.counter{font-variant-numeric:tabular-nums;letter-spacing:.04em;color:var(--gold)}#show{font-weight:500}#show svg{margin-right:6px}.intro{display:flex;gap:10px;align-items:center;color:var(--gold);letter-spacing:.21em;font-size:14px}.intro:before{content:'';width:40px;height:1px;background:var(--gold)}
+h1{font-size:clamp(48px,5.3vw,81px);letter-spacing:.114em;line-height:1.18;margin:16px 0 27px}
+nav{display:flex;gap:36px;border-bottom:1px solid var(--stroke);margin-bottom:16px}.tab{font-size:25px;letter-spacing:.06em;line-height:1;padding:11px 0 16px;margin-bottom:-1px;color:var(--dim);border-bottom:2px solid transparent}.tab[aria-pressed=true]{color:var(--ink);border-color:var(--gold);font-weight:700}
+#desc{font-size:16px;line-height:1.9;color:#d4d8ce;margin:0 0 12px;min-height:6em;text-wrap:pretty}
+#seek{width:100%;height:28px;margin:0;accent-color:var(--gold);cursor:pointer;padding:0}
+.actions{display:flex;align-items:center;justify-content:space-between;gap:13px;margin:5px 0 23px}.playrow{display:flex;align-items:center;gap:16px}.playrow button{width:35px;height:40px;font-size:18px}.playrow #play{border-radius:50%;width:47px;height:47px;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center}.playrow #play:hover{color:#251504;background:var(--gold)}
+#again{font-size:15px}#again svg{margin-right:7px}
+#entry{width:100%;min-height:54px;text-align:center;display:flex;align-items:center;justify-content:center;gap:12px;background:var(--ink);color:#301c0e;border:1px solid transparent;font-size:17px;letter-spacing:.04em;font-weight:600}
+#entry:hover{background:#ebcd94}.aside{border-top:1px solid var(--stroke);padding-top:24px}.aside p{display:flex;justify-content:space-between;gap:15px;margin:17px 0 0;color:var(--gold);font-size:14px}.aside p a{padding-bottom:4px;border-bottom:1px solid #f1c58169}
+#notes{border-top:1px solid var(--stroke);height:auto;padding:22px 0 36px;font-size:13px;line-height:1.8;color:var(--dim);flex-wrap:wrap}#notes p{margin:0}#notes strong{font-weight:500;color:var(--gold)}
+#film{position:fixed;inset:0;z-index:10;background:#070807f3;border:none;margin:0;padding:0;width:100%;height:100dvh;max-width:none;max-height:none}#film[open]{display:grid;place-items:center}#film video{max-height:100%;height:100dvh;width:min(100%,56.25dvh);object-fit:contain}#close{position:absolute;right:clamp(16px,3vw,52px);top:max(20px,env(safe-area-inset-top));background:#141613da;border:1px solid var(--stroke);border-radius:50%;font-size:19px;width:48px;height:48px}
+#load{position:absolute;bottom:4%;left:4%;max-width:92%;padding:11px 16px;background:#151819e6;color:var(--ink);pointer-events:none}#load[hidden]{display:none}
+#notice{font-size:13px;color:var(--gold);min-height:22px;margin-top:10px}
+body.clean{background:#060607;overflow:hidden}body.clean header,body.clean aside,body.clean .footage,body.clean #notes,body.clean .badge,body.clean .divider span{display:none}body.clean main{width:100%;padding:0;display:grid;place-items:center;height:100dvh;grid-template-columns:1fr;gap:0}body.clean #lens{min-width:0;width:min(100vw,112.5dvh);max-width:none;box-shadow:none}body.clean .divider{width:1px}body.clean .visual{width:100%}
+@media(max-width:830px){
+ #toolbar,main,#notes{width:min(calc(100% - 40px),650px)}
+ #toolbar{height:65px}main{grid-template-columns:1fr;gap:22px;padding:22px 0}#lens{min-width:100%;margin:0 auto}
+ .intro{display:none}.name{font-size:19px;gap:9px}.name svg{width:27px;height:27px}h1{font-size:42px;line-height:1.1;margin:0 0 15px}
+ nav{margin:0 0 13px}.tab{font-size:22px}.footage{padding-top:12px;font-size:13px}#desc{min-height:0;font-size:15px;line-height:1.8;margin-bottom:6px}#notes{gap:8px}#notes p{flex:1 1 100%}body.clean #lens{min-width:0;margin:auto}
+}
+@media(max-width:450px){.name{font-size:17px}.back{font-size:13px}.divider span{width:40px;height:40px}.badge{font-size:14px;padding:6px 11px}.actions{margin-bottom:18px}.playrow{gap:9px}.footage{font-size:12px}.aside p{font-size:14px}#toolbar{gap:8px}#notice{margin-top:10px}}
+@media(max-width:345px){#toolbar,main,#notes{width:calc(100% - 32px)}h1{font-size:35px}.back svg{display:none}#show svg{display:none}}
+</style>
+</head>
+<body>
+<header id="toolbar">
+<a href="../看幕后.html" class="name"><svg viewBox="0 0 36 36" aria-hidden="true"><g id="petal"><path d="M18 15C3 3 27-7 20 14Q20 16 18 15Z"/></g><use href="#petal" transform="rotate(72 18 18)"/><use href="#petal" transform="rotate(144 18 18)"/><use href="#petal" transform="rotate(216 18 18)"/><use href="#petal" transform="rotate(288 18 18)"/><circle cx="18" cy="18" r="2"/></svg>花过虹桥</a>
+<a href="../看幕后.html#extras" class="small back"><svg viewBox="0 0 24 24"><path d="M11 6L4 12L11 18M5 12H21"/></svg>回到人物片场</a>
+</header>
+<main>
+<section class="visual" aria-label="同机位双版本">
+<div id="lens" tabindex="0" role="slider" aria-label="拖动分界线。往左看修后，往右看修前" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+<canvas id="frame" width="1080" height="960" aria-label="同一镜头修前与修后"></canvas>
+<div class="badge left serif">修前</div><div class="badge right serif">修后</div>
+<div class="divider"><span><svg viewBox="0 0 28 28"><path d="M10 8L4 14L10 20 M18 8L24 14L18 20"/></svg></span></div>
+<div id="load" role="status">正在定位同一帧…</div>
+</div>
+<div class="footage"><span class="counter" id="count">第 11 镜　·　第 33 帧</span><button id="show"><svg viewBox="0 0 24 24"><path d="M4 10V4H10M14 4H20V10M20 14V20H14M10 20H4V14"/></svg>隐藏面板</button></div>
+</section>
+<aside>
+<div class="intro">人物特写　·　同帧比对</div>
+<h1>眼里有灯</h1>
+<nav aria-label="选择动作">
+<button class="tab" id="eye" aria-pressed="true">抬眼</button><button class="tab" id="lip" aria-pressed="false">微笑</button>
+</nav>
+<p id="desc"></p>
+<input id="seek" type="range" min="0" max="66" value="15" step="1" aria-label="移动时间线">
+<div class="actions">
+<div class="playrow">
+<button id="prev" aria-label="上一帧"><svg viewBox="0 0 24 24"><path d="M5 5V19 M19 5L8 12L19 19Z"/></svg></button>
+<button id="play" aria-label="播放片段"></button>
+<button id="next" aria-label="下一帧"><svg viewBox="0 0 24 24"><path d="M19 5V19 M5 5L16 12L5 19Z"/></svg></button>
+</div>
+<button id="again"><svg viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1.3 7 M4 4V10H10"/></svg>重看对照</button>
+</div>
+<div class="aside">
+<button id="entry"><svg viewBox="0 0 24 24"><path d="M6 4L20 12L6 20Z"/></svg>看 15 秒有声成片</button>
+<p><a href="眼里有灯.mp4" download>取成片 ↓</a><a href="细节-无字.mp4" download>取无字底片 ↓</a></p>
+</div>
+</aside>
+</main>
+<footer id="notes">
+<p><strong>拖动金线</strong>　比较同一个动作。点两下画面可收起或恢复面板。</p>
+<p><strong>空格</strong> 播放或暂停　<strong>← →</strong> 逐帧　<strong>R</strong> 重放对照　<strong>H</strong> 隐去面板　<strong>Esc</strong> 返回</p>
+</footer>
+<video id="preview" src="细节-无字.mp4" preload="auto" muted playsinline></video>
+<dialog id="film" aria-label="15 秒有声短片"><video src="眼里有灯.mp4" preload="metadata" controls playsinline></video><button id="close" aria-label="关闭放映"><svg viewBox="0 0 24 24"><path d="M5 5L19 19M19 5L5 19"/></svg></button></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),v=$('preview'),box=$('lens'),ctx=$('frame').getContext('2d',{alpha:false}),plot=$('seek'),dialog=$('film'),master=dialog.querySelector('video');
+const clip=[
+{start:42,n:67,step:1,source:18,at:15,shot:'11',desc:'左右拖动金线，看看花娘眼里的窗影。按下播放，留意她合眼再睁开时，光是怎么跟着眼睑走的。'},
+{start:197,n:26,step:2,source:20,at:8,shot:'26',desc:'看嘴角外面那条细线。唱「啦」时，上唇提起，脸颊也要接住这点变化。这一段用半速播放，方便逐帧看。'}];
+let who=0,idx=15,x=.5,playing=false,raf=0,anim=0,ready=false,dirty=false,done=0,goal=null,lastTouch=0;
+const pick=()=>clip[who],clamp=(a,b,c)=>Math.min(c,Math.max(b,a));
+const icon=()=>{$('play').setAttribute('aria-label',playing?'暂停片段':'播放片段');$('play').innerHTML='<svg viewBox="0 0 24 24"><path d="'+(playing?'M7 5V19M17 5V19':'M7 4L20 12L7 20Z')+'" stroke-width="2"/></svg>'};
+function paint(){
+ if(!ready||v.readyState<2||v.seeking)return;
+ let col=Math.round(1080*x);
+ if(col>0)ctx.drawImage(v,0,0,col,960,0,0,col,960);
+ if(col<1080)ctx.drawImage(v,col,960,1080-col,960,col,0,1080-col,960);
+ $('load').hidden=true;
+ box.dataset.frame=String(pick().source+idx);box.dataset.clip=String(who);done++;
+}
+function pos(){plot.value=idx;$('count').textContent='第 '+pick().shot+' 镜　·　第 '+(idx+pick().source)+' 帧'+(who?'　半速':'')}
+function split(n){x=clamp(n,0,1);box.style.setProperty('--divide',(100*x)+'%');box.setAttribute('aria-valuenow',Math.round(100*x));box.querySelector('.left').hidden=x<.24;box.querySelector('.right').hidden=x>.76;box.querySelector('.divider span').style.opacity=(x<.09||x>.91)?'0':'1';paint()}
+function stop(){playing=false;v.pause();cancelAnimationFrame(raf);icon()}
+function queue(index){
+ idx=clamp(index,0,pick().n-1);pos();goal=(pick().start+idx*pick().step+.22)/24;
+ if(!ready)return;
+ if(Math.abs(v.currentTime-goal)<.002&&!v.seeking){paint();return}
+ v.currentTime=goal;
+}
+function step(n){stop();queue((idx+n+pick().n)%pick().n)}
+function choose(i){
+ stop();cancelAnimationFrame(anim);who=i;
+ $('eye').setAttribute('aria-pressed',String(i===0));$('lip').setAttribute('aria-pressed',String(i===1));$('desc').textContent=pick().desc;
+ plot.max=pick().n-1;
+ queue(pick().at);split(.5);
+}
+function tick(){
+ if(!playing)return;
+ if(!v.seeking&&v.readyState>=2){
+  let k=Math.floor((v.currentTime*24+.001-pick().start)/pick().step);
+  if(k>=pick().n){queue(0)}
+  else if(k>=0){idx=k;pos();paint()}
+ }
+ raf=requestAnimationFrame(tick)
+}
+function play(){
+ if(playing){stop();return}
+ if(idx>=pick().n-1)queue(0);
+ v.muted=true;playing=true;icon();v.play().then(()=>{cancelAnimationFrame(raf);tick()}).catch(()=>{if(playing)stop()})
+}
+function again(){
+ stop();cancelAnimationFrame(anim);queue(pick().at);let a=performance.now();
+ function scan(t){let q=clamp((t-a)/2350,0,1);let r=q<.08?0:q<.72?(q-.08)/.64:1;split(1-.5*(1-Math.cos(Math.PI*r)));if(q<1)anim=requestAnimationFrame(scan)}
+ anim=requestAnimationFrame(scan)
+}
+function clean(on){document.body.classList.toggle('clean',on);box.focus({preventScroll:true})}
+function switchMode(){clean(!document.body.classList.contains('clean'))}
+function go(p){let r=box.getBoundingClientRect();split((p.clientX-r.left)/r.width)}
+box.onpointerdown=p=>{cancelAnimationFrame(anim);box.setPointerCapture(p.pointerId);go(p);if(p.pointerType==='touch'){let at=Date.now();if(at-lastTouch<300){switchMode();lastTouch=0}else lastTouch=at}};
+box.onpointermove=p=>{if(box.hasPointerCapture(p.pointerId))go(p)};
+box.ondblclick=e=>{if(e.pointerType!=='touch'&&!e.sourceCapabilities?.firesTouchEvents)switchMode()};
+$('show').onclick=switchMode;$('eye').onclick=()=>choose(0);$('lip').onclick=()=>choose(1);$('play').onclick=play;$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+plot.oninput=()=>{stop();queue(+plot.value)};$('again').onclick=again;
+$('entry').onclick=()=>{stop();dialog.showModal();master.currentTime=0;master.play().catch(()=>{})};$('close').onclick=()=>dialog.close();
+dialog.onclose=()=>master.pause();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+v.onloadedmetadata=()=>{ready=true;queue(idx)};
+v.onseeked=()=>{if(!playing&&goal!==null&&Math.abs(v.currentTime-goal)>.019){v.currentTime=goal;return}paint()};
+v.addEventListener('error',()=>{$('load').hidden=false;$('load').textContent='请把本页和「细节-无字.mp4」放在同一文件夹内。'});
+document.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||dialog.open)return;
+ if(e.key==='Escape'){clean(false);return}
+ if(e.code==='KeyH')switchMode();else if(e.code==='KeyR')again();else if(e.code==='Digit1')choose(0);else if(e.code==='Digit2')choose(1);
+ else if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();step(e.key==='ArrowRight'?1:-1)}
+ else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cancelAnimationFrame(anim);split(x+(e.key==='ArrowUp'?-.04:.04))}
+ else if(e.code==='Space'){e.preventDefault();play()}
+});
+if(v.readyState>=1)ready=true;choose(0);
+</script></body></html>

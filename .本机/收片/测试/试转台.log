@@ -1,0 +1,13 @@
+00:01.276  blend            | Read blend: "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/Blender/汴河人物-四人转台.blend"
+ACTOR 花娘 height 1.4770000371932983 parts 62
+00:05.927  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/花娘/_000.jpg'
+TURN 花娘 0 3.941
+00:08.678  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/花娘/_011.jpg'
+TURN 花娘 11 2.736
+00:12.507  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/花娘/_024.jpg'
+TURN 花娘 24 3.84
+00:16.244  render           | Saved: '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/试转台/花娘/_048.jpg'
+TURN 花娘 48 3.865
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

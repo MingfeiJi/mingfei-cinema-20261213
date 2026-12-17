@@ -1,0 +1,758 @@
+{
+  "title": "花过虹桥",
+  "version": 2,
+  "packs": {
+    "01": "01-花过虹桥-放映室与汴河漫游",
+    "02": "02-花过虹桥-剪辑工程与四条分轨",
+    "03": "03-花过虹桥-人物建模与音乐制作",
+    "04": "04-花过虹桥-27个双机位场景"
+  },
+  "usage": "按 kit 在解压后的对应包中找文件。无歌词版仍有歌声与片名字样。横竖镜头均为独立摄影机，文件时间轴从 0 开始，末帧不计入。发布时保留创作说明和署名。",
+  "files": [
+    {
+      "usage": "手机先导片",
+      "kit": "01",
+      "file": "成片/花过虹桥-十五秒竖屏.mp4",
+      "frames": 360,
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "duration": 15.0,
+      "size": 50497442,
+      "sha256": "14cbf17dc5fcc586a612b603d627a2a381bdff17d01e3a3814a33982976fe54e",
+      "cover": "发布/竖屏封面.jpg",
+      "srt": "成片/花过虹桥-十五秒竖屏.srt"
+    },
+    {
+      "usage": "横屏先导片",
+      "kit": "01",
+      "file": "成片/花过虹桥-十五秒横屏.mp4",
+      "frames": 360,
+      "fps": 24,
+      "width": 1920,
+      "height": 1080,
+      "duration": 15.0,
+      "size": 51573632,
+      "sha256": "0650513fc485aaa9501381d947d35701ac75805885f209afec021fb1d5a428d7",
+      "cover": "发布/横屏封面.jpg",
+      "srt": "成片/花过虹桥-十五秒横屏.srt"
+    },
+    {
+      "usage": "横屏 MV",
+      "kit": "01",
+      "file": "成片/花过虹桥.mp4",
+      "frames": 2160,
+      "fps": 24,
+      "width": 1920,
+      "height": 1080,
+      "duration": 90.0,
+      "size": 205311637,
+      "sha256": "6a2201cb26cb77c37f4fcfd4b2b6bcc611c8326800d2c8eb1fe028a29422abc4",
+      "cover": "发布/横屏封面.jpg",
+      "srt": "成片/花过虹桥.srt"
+    },
+    {
+      "usage": "汴河一日完整实机录制",
+      "kit": "01",
+      "file": "汴河一日/preview.mp4",
+      "frames": 1170,
+      "fps": 30,
+      "width": 1920,
+      "height": 1080,
+      "duration": 39.0,
+      "size": 133150530,
+      "sha256": "8eba324dedf28df2264e695b67d58d8220a3f9473f3b690b784bde86645eb614"
+    },
+    {
+      "usage": "三项合辑",
+      "kit": "01",
+      "file": "成片/从汴河到星海-人物重制.mp4",
+      "frames": 1770,
+      "fps": 30,
+      "width": 1920,
+      "height": 1080,
+      "duration": 59.0,
+      "size": 144314777,
+      "sha256": "db199fd99537cd732b0e7fe7bbcdbf0325509c5b4cb6121aa35da7a41a2bb94c",
+      "credit": "保留钢琴采样署名和许可，详见「发布文案.txt」。"
+    },
+    {
+      "usage": "材质展示",
+      "kit": "01",
+      "file": "成片/花娘-金线开妆.mp4",
+      "frames": 144,
+      "fps": 24,
+      "width": 1080,
+      "height": 1920,
+      "duration": 6.0,
+      "size": 10301759,
+      "sha256": "fc7459889cb027ad97aafd3c5a6507eaa59775d2e24b7641ee6fff820897e7e1"
+    },
+    {
+      "usage": "表演试镜",
+      "kit": "01",
+      "file": "成片/花娘-转身赠花.mp4",
+      "frames": 168,
+      "fps": 24,
+      "width": 1920,
+      "height": 1080,
+      "duration": 7.0,
+      "size": 9134655,
+      "sha256": "4405adb8bc83120b1698e79ca437b71b015268150f5d354562daed8052587ce5"
+    },
+    {
+      "usage": "横屏无歌词母版",
+      "kit": "02",
+      "file": "成片/花过虹桥-无歌词.mp4",
+      "frames": 2160,
+      "fps": 24,
+      "width": 1920,
+      "height": 1080,
+      "duration": 90.0,
+      "size": 205744904,
+      "sha256": "dc916c10a7a51bac08075c7804b602f6be0b3a7e68950cdb421d3f1ff2e84362",
+      "srt": "成片/花过虹桥.srt"
+    }
+  ],
+  "edit": {
+    "fps": 24,
+    "in": 0,
+    "out": 2160,
+    "audioSampleRate": 48000,
+    "samplesPerFrame": 2000,
+    "kit": "02",
+    "musicAndVoice": "配乐/剪辑分轨/1-歌与器乐.wav",
+    "effectsOnly": "配乐/花过虹桥-环境与动作.wav",
+    "tracks": [
+      "配乐/剪辑分轨/1-歌与器乐.wav",
+      "配乐/剪辑分轨/2-沿河市声.wav",
+      "配乐/剪辑分轨/3-动作拟音.wav",
+      "配乐/剪辑分轨/4-鼓与过门.wav"
+    ],
+    "chooser": "剪辑/选镜头.html",
+    "landscapeProject": "剪辑/花过虹桥-横屏剪辑.blend",
+    "portraitProject": "剪辑/花过虹桥-竖屏剪辑.blend"
+  },
+  "shots": [
+    {
+      "shot": 1,
+      "title": "01-灯下海棠",
+      "fromFrame": 0,
+      "untilFrame": 76,
+      "cue": "琴起，案上有风",
+      "stage": "卷轴",
+      "wide": "剪辑/横屏镜头/01-灯下海棠.mp4",
+      "tall": "剪辑/竖屏镜头/01-灯下海棠.mp4",
+      "scene04": "镜头/01-灯下海棠.blend"
+    },
+    {
+      "shot": 2,
+      "title": "02-画里有船",
+      "fromFrame": 76,
+      "untilFrame": 168,
+      "cue": "顺着金粉找到虹桥",
+      "stage": "卷轴",
+      "wide": "剪辑/横屏镜头/02-画里有船.mp4",
+      "tall": "剪辑/竖屏镜头/02-画里有船.mp4",
+      "scene04": "镜头/02-画里有船.blend"
+    },
+    {
+      "shot": 3,
+      "title": "03-汴河醒来",
+      "fromFrame": 168,
+      "untilFrame": 260,
+      "cue": "画里的船穿过晨雾",
+      "stage": "汴河",
+      "wide": "剪辑/横屏镜头/03-汴河醒来.mp4",
+      "tall": "剪辑/竖屏镜头/03-汴河醒来.mp4",
+      "scene04": "镜头/03-汴河醒来.blend"
+    },
+    {
+      "shot": 4,
+      "title": "04-歇拍",
+      "fromFrame": 260,
+      "untilFrame": 338,
+      "cue": "市声先到，风吹帘子",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/04-歇拍.mp4",
+      "tall": "剪辑/竖屏镜头/04-歇拍.mp4",
+      "scene04": "镜头/04-歇拍.blend"
+    },
+    {
+      "shot": 5,
+      "title": "05-天亮啦",
+      "fromFrame": 338,
+      "untilFrame": 456,
+      "cue": "一声卖花 天亮啦",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/05-天亮啦.mp4",
+      "tall": "剪辑/竖屏镜头/05-天亮啦.mp4",
+      "scene04": "镜头/05-天亮啦.blend"
+    },
+    {
+      "shot": 6,
+      "title": "06-半篓春风",
+      "fromFrame": 456,
+      "untilFrame": 512,
+      "cue": "半篓春风",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/06-半篓春风.mp4",
+      "tall": "剪辑/竖屏镜头/06-半篓春风.mp4",
+      "scene04": "镜头/06-半篓春风.blend"
+    },
+    {
+      "shot": 7,
+      "title": "07-早茶",
+      "fromFrame": 512,
+      "untilFrame": 581,
+      "cue": "飘进早茶",
+      "stage": "茶铺",
+      "wide": "剪辑/横屏镜头/07-早茶.mp4",
+      "tall": "剪辑/竖屏镜头/07-早茶.mp4",
+      "scene04": "镜头/07-早茶.blend"
+    },
+    {
+      "shot": 8,
+      "title": "08-春来",
+      "fromFrame": 581,
+      "untilFrame": 653,
+      "cue": "我把三月",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/08-春来.mp4",
+      "tall": "剪辑/竖屏镜头/08-春来.mp4",
+      "scene04": "镜头/08-春来.blend"
+    },
+    {
+      "shot": 9,
+      "title": "09-分花",
+      "fromFrame": 653,
+      "untilFrame": 729,
+      "cue": "拆成一把一把",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/09-分花.mp4",
+      "tall": "剪辑/竖屏镜头/09-分花.mp4",
+      "scene04": "镜头/09-分花.blend"
+    },
+    {
+      "shot": 10,
+      "title": "10-簪花",
+      "fromFrame": 729,
+      "untilFrame": 790,
+      "cue": "只留一枝红的",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/10-簪花.mp4",
+      "tall": "剪辑/竖屏镜头/10-簪花.mp4",
+      "scene04": "镜头/10-簪花.blend"
+    },
+    {
+      "shot": 11,
+      "title": "11-不答",
+      "fromFrame": 790,
+      "untilFrame": 879,
+      "cue": "谁问都不答",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/11-不答.mp4",
+      "tall": "剪辑/竖屏镜头/11-不答.mp4",
+      "scene04": "镜头/11-不答.blend"
+    },
+    {
+      "shot": 12,
+      "title": "12-桨声",
+      "fromFrame": 879,
+      "untilFrame": 950,
+      "cue": "听那船桨",
+      "stage": "船边",
+      "wide": "剪辑/横屏镜头/12-桨声.mp4",
+      "tall": "剪辑/竖屏镜头/12-桨声.mp4",
+      "scene04": "镜头/12-桨声.blend"
+    },
+    {
+      "shot": 13,
+      "title": "13-循声",
+      "fromFrame": 950,
+      "untilFrame": 1009,
+      "cue": "一下 又一下",
+      "stage": "船边",
+      "wide": "剪辑/横屏镜头/13-循声.mp4",
+      "tall": "剪辑/竖屏镜头/13-循声.mp4",
+      "scene04": "镜头/13-循声.blend"
+    },
+    {
+      "shot": 14,
+      "title": "14-信号",
+      "fromFrame": 1009,
+      "untilFrame": 1066,
+      "cue": "是你敲着船帮",
+      "stage": "船边",
+      "wide": "剪辑/横屏镜头/14-信号.mp4",
+      "tall": "剪辑/竖屏镜头/14-信号.mp4",
+      "scene04": "镜头/14-信号.blend"
+    },
+    {
+      "shot": 15,
+      "title": "15-听见了",
+      "fromFrame": 1066,
+      "untilFrame": 1139,
+      "cue": "催我回家",
+      "stage": "花市",
+      "wide": "剪辑/横屏镜头/15-听见了.mp4",
+      "tall": "剪辑/竖屏镜头/15-听见了.mp4",
+      "scene04": "镜头/15-听见了.blend"
+    },
+    {
+      "shot": 16,
+      "title": "16-落桅",
+      "fromFrame": 1139,
+      "untilFrame": 1224,
+      "cue": "长音里落下船桅",
+      "stage": "汴河",
+      "wide": "剪辑/横屏镜头/16-落桅.mp4",
+      "tall": "剪辑/竖屏镜头/16-落桅.mp4",
+      "scene04": "镜头/16-落桅.blend"
+    },
+    {
+      "shot": 17,
+      "title": "17-花过虹桥",
+      "fromFrame": 1224,
+      "untilFrame": 1345,
+      "cue": "花过虹桥 水映着霞",
+      "stage": "汴河",
+      "wide": "剪辑/横屏镜头/17-花过虹桥.mp4",
+      "tall": "剪辑/竖屏镜头/17-花过虹桥.mp4",
+      "scene04": "镜头/17-花过虹桥.blend"
+    },
+    {
+      "shot": 18,
+      "title": "18-桥上人",
+      "fromFrame": 1345,
+      "untilFrame": 1420,
+      "cue": "桥上的人儿",
+      "stage": "桥上",
+      "wide": "剪辑/横屏镜头/18-桥上人.mp4",
+      "tall": "剪辑/竖屏镜头/18-桥上人.mp4",
+      "scene04": "镜头/18-桥上人.blend"
+    },
+    {
+      "shot": 19,
+      "title": "19-相认",
+      "fromFrame": 1420,
+      "untilFrame": 1486,
+      "cue": "你可认得她",
+      "stage": "汴河",
+      "wide": "剪辑/横屏镜头/19-相认.mp4",
+      "tall": "剪辑/竖屏镜头/19-相认.mp4",
+      "scene04": "镜头/19-相认.blend"
+    },
+    {
+      "shot": 20,
+      "title": "20-入水",
+      "fromFrame": 1486,
+      "untilFrame": 1546,
+      "cue": "轻轻一划",
+      "stage": "水面",
+      "wide": "剪辑/横屏镜头/20-入水.mp4",
+      "tall": "剪辑/竖屏镜头/20-入水.mp4",
+      "scene04": "镜头/20-入水.blend"
+    },
+    {
+      "shot": 21,
+      "title": "21-千盏",
+      "fromFrame": 1546,
+      "untilFrame": 1620,
+      "cue": "千盏灯花",
+      "stage": "夜市",
+      "wide": "剪辑/横屏镜头/21-千盏.mp4",
+      "tall": "剪辑/竖屏镜头/21-千盏.mp4",
+      "scene04": "镜头/21-千盏.blend"
+    },
+    {
+      "shot": 22,
+      "title": "22-汴京月",
+      "fromFrame": 1620,
+      "untilFrame": 1760,
+      "cue": "满城的月亮 都跟你回家",
+      "stage": "夜市",
+      "wide": "剪辑/横屏镜头/22-汴京月.mp4",
+      "tall": "剪辑/竖屏镜头/22-汴京月.mp4",
+      "scene04": "镜头/22-汴京月.blend"
+    },
+    {
+      "shot": 23,
+      "title": "23-夜问",
+      "fromFrame": 1760,
+      "untilFrame": 1842,
+      "cue": "你问这枝红的",
+      "stage": "桥上",
+      "wide": "剪辑/横屏镜头/23-夜问.mp4",
+      "tall": "剪辑/竖屏镜头/23-夜问.mp4",
+      "scene04": "镜头/23-夜问.blend"
+    },
+    {
+      "shot": 24,
+      "title": "24-几文钱",
+      "fromFrame": 1842,
+      "untilFrame": 1909,
+      "cue": "卖多少钱呀",
+      "stage": "船边",
+      "wide": "剪辑/横屏镜头/24-几文钱.mp4",
+      "tall": "剪辑/竖屏镜头/24-几文钱.mp4",
+      "scene04": "镜头/24-几文钱.blend"
+    },
+    {
+      "shot": 25,
+      "title": "25-不卖",
+      "fromFrame": 1909,
+      "untilFrame": 1997,
+      "cue": "这一枝不卖",
+      "stage": "桥上",
+      "wide": "剪辑/横屏镜头/25-不卖.mp4",
+      "tall": "剪辑/竖屏镜头/25-不卖.mp4",
+      "scene04": "镜头/25-不卖.blend"
+    },
+    {
+      "shot": 26,
+      "title": "26-送你啦",
+      "fromFrame": 1997,
+      "untilFrame": 2076,
+      "cue": "送你啦",
+      "stage": "桥上",
+      "wide": "剪辑/横屏镜头/26-送你啦.mp4",
+      "tall": "剪辑/竖屏镜头/26-送你啦.mp4",
+      "scene04": "镜头/26-送你啦.blend"
+    },
+    {
+      "shot": 27,
+      "title": "27-花落画心",
+      "fromFrame": 2076,
+      "untilFrame": 2160,
+      "cue": "琴声落回画卷",
+      "stage": "卷轴",
+      "wide": "剪辑/横屏镜头/27-花落画心.mp4",
+      "tall": "剪辑/竖屏镜头/27-花落画心.mp4",
+      "scene04": "镜头/27-花落画心.blend"
+    }
+  ],
+  "spot": [
+    {
+      "fromFrame": 0,
+      "untilFrame": 16,
+      "shot": 23,
+      "sourceFromFrame": 1763,
+      "sourceUntilFrame": 1779
+    },
+    {
+      "fromFrame": 16,
+      "untilFrame": 33,
+      "shot": 14,
+      "sourceFromFrame": 1016,
+      "sourceUntilFrame": 1033
+    },
+    {
+      "fromFrame": 33,
+      "untilFrame": 68,
+      "shot": 17,
+      "sourceFromFrame": 1245,
+      "sourceUntilFrame": 1280
+    },
+    {
+      "fromFrame": 68,
+      "untilFrame": 92,
+      "shot": 19,
+      "sourceFromFrame": 1440,
+      "sourceUntilFrame": 1464
+    },
+    {
+      "fromFrame": 92,
+      "untilFrame": 106,
+      "shot": 18,
+      "sourceFromFrame": 1370,
+      "sourceUntilFrame": 1384
+    },
+    {
+      "fromFrame": 106,
+      "untilFrame": 137,
+      "shot": 20,
+      "sourceFromFrame": 1495,
+      "sourceUntilFrame": 1526
+    },
+    {
+      "fromFrame": 137,
+      "untilFrame": 156,
+      "shot": 21,
+      "sourceFromFrame": 1591,
+      "sourceUntilFrame": 1610
+    },
+    {
+      "fromFrame": 156,
+      "untilFrame": 225,
+      "shot": 22,
+      "sourceFromFrame": 1620,
+      "sourceUntilFrame": 1689
+    },
+    {
+      "fromFrame": 225,
+      "untilFrame": 249,
+      "shot": 24,
+      "sourceFromFrame": 1842,
+      "sourceUntilFrame": 1866
+    },
+    {
+      "fromFrame": 249,
+      "untilFrame": 307,
+      "shot": 26,
+      "sourceFromFrame": 2016,
+      "sourceUntilFrame": 2074
+    },
+    {
+      "fromFrame": 307,
+      "untilFrame": 360,
+      "shot": 22,
+      "sourceFromFrame": 1707,
+      "sourceUntilFrame": 1760
+    }
+  ],
+  "lyrics": [
+    {
+      "fromSec": 14.884,
+      "toSec": 18.686,
+      "text": "一声卖花　天亮啦"
+    },
+    {
+      "fromSec": 19.61,
+      "toSec": 24.184,
+      "text": "半篓春风　飘进早茶"
+    },
+    {
+      "fromSec": 24.793,
+      "toSec": 27.19,
+      "text": "我把三月"
+    },
+    {
+      "fromSec": 27.24,
+      "toSec": 30.214,
+      "text": "拆成一把一把"
+    },
+    {
+      "fromSec": 30.871,
+      "toSec": 32.972,
+      "text": "只留一枝红的"
+    },
+    {
+      "fromSec": 33.012,
+      "toSec": 36.381,
+      "text": "谁问都不答"
+    },
+    {
+      "fromSec": 36.656,
+      "toSec": 39.265,
+      "text": "听那船桨"
+    },
+    {
+      "fromSec": 39.309,
+      "toSec": 41.78,
+      "text": "一下　又一下"
+    },
+    {
+      "fromSec": 41.84,
+      "toSec": 44.059,
+      "text": "是你敲着船帮"
+    },
+    {
+      "fromSec": 44.101,
+      "toSec": 50.73,
+      "text": "催我回家"
+    },
+    {
+      "fromSec": 50.854,
+      "toSec": 55.976,
+      "text": "花过虹桥　水映着霞"
+    },
+    {
+      "fromSec": 56.044,
+      "toSec": 58.562,
+      "text": "桥上的人儿"
+    },
+    {
+      "fromSec": 58.607,
+      "toSec": 61.814,
+      "text": "你可认得她"
+    },
+    {
+      "fromSec": 61.911,
+      "toSec": 64.26,
+      "text": "轻轻一划"
+    },
+    {
+      "fromSec": 64.307,
+      "toSec": 67.474,
+      "text": "千盏灯花"
+    },
+    {
+      "fromSec": 67.509,
+      "toSec": 70.332,
+      "text": "满城的月亮"
+    },
+    {
+      "fromSec": 70.407,
+      "toSec": 74.197,
+      "text": "都跟你回家"
+    },
+    {
+      "fromSec": 75.051,
+      "toSec": 77.241,
+      "text": "你问这枝红的"
+    },
+    {
+      "fromSec": 77.284,
+      "toSec": 79.64,
+      "text": "卖多少钱呀"
+    },
+    {
+      "fromSec": 80.423,
+      "toSec": 83.155,
+      "text": "这一枝不卖"
+    },
+    {
+      "fromSec": 83.196,
+      "toSec": 85.491,
+      "text": "送你啦"
+    }
+  ],
+  "capture": {
+    "kit": "01",
+    "room": "放映室.html",
+    "turntable": "群像/index.html",
+    "street": "汴河一日/index.html",
+    "copy": "发布/发布文案.txt",
+    "directions": "浏览器打开转台，数字 1 至 4 换人，C 看花娘两种材质，H 隐藏操作栏，空格旋转。也可按编号导入各组图片，每组均可无缝接回第 0 帧。街道按 5 近看花摊，6 回街角。",
+    "angles": {
+      "numbering": "000.jpg 至 095.jpg",
+      "frames": 96,
+      "degreesPerFrame": 3.75,
+      "folders": [
+        "群像/角度/花娘",
+        "群像/角度/素胎",
+        "群像/角度/罗娘",
+        "群像/角度/茶娘",
+        "群像/角度/船工"
+      ]
+    },
+    "beforeAfter": {
+      "pairs": [
+        {
+          "state": "before",
+          "file": "对照/首版街道.mp4",
+          "frames": 129,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "sha256": "32df20e2f82f36f4b5098fe3ea8b8e3af62bd058f4b6496fc29868fb3392159f"
+        },
+        {
+          "state": "after",
+          "file": "汴河一日/原机位-花摊.mp4",
+          "frames": 129,
+          "fps": 30,
+          "width": 1920,
+          "height": 1080,
+          "sha256": "21054abe79912a3a8a67d6c70db13478b8580a7460b0e5761e622dc1cd02e1ac"
+        }
+      ],
+      "comparison": "对照/花摊原机位-首版与重制.jpg",
+      "cue": "同一机位，头尾对齐到第一个画格。两个镜头都为 30 帧，时长 4.3 秒。"
+    },
+    "stills": [
+      "设定/01-花娘-头部三视图.png",
+      "设定/02-花娘-全身三视图.png",
+      "定妆/花娘-面部.png",
+      "定妆/花娘-全身.png",
+      "定妆/花娘-泥塑.png",
+      "定妆/同棚四人.png",
+      "发布/花瓣落水与灯市.jpg"
+    ],
+    "screenCues": [
+      {
+        "tip": "新版街角",
+        "player": "放映室.html?film=walk&t=8.83"
+      },
+      {
+        "tip": "花娘叫卖",
+        "player": "放映室.html?film=mv&t=15.25"
+      },
+      {
+        "tip": "两声敲船",
+        "player": "放映室.html?film=mv&t=42.38"
+      },
+      {
+        "tip": "穿桥",
+        "player": "放映室.html?film=mv&t=51.1"
+      },
+      {
+        "tip": "落水",
+        "player": "放映室.html?film=mv&t=62.83"
+      },
+      {
+        "tip": "灯市",
+        "player": "放映室.html?film=mobile&t=69.45"
+      },
+      {
+        "tip": "赠花",
+        "player": "放映室.html?film=mv&t=83.3"
+      },
+      {
+        "tip": "4K 睫毛和眼神光",
+        "player": "放映室.html?film=uhd&t=0.16"
+      },
+      {
+        "tip": "4K 正月灯市",
+        "player": "放映室.html?film=uhd&t=7.68"
+      },
+      {
+        "tip": "素胎上妆",
+        "player": "放映室.html?film=gold&t=3.26"
+      },
+      {
+        "tip": "人物前后",
+        "player": "放映室.html?film=make&t=1.72"
+      },
+      {
+        "tip": "一镜看三项",
+        "player": "放映室.html?film=reel&t=0.0"
+      }
+    ]
+  },
+  "narration": {
+    "usage": "解说底片有自制拟音，未加歌唱、字幕或片名。如需换成独立 WAV，请先静音 MP4 里的音轨。SRT 是可选的旁白文案，没有配音。",
+    "kit": "02",
+    "files": {
+      "landscape": {
+        "file": "剪辑/配解说/十五秒-横屏-配解说.mp4",
+        "sha256": "44a34fe140162aed25a1f1807d6ebbed680b22fa55418a6fd175f8da611ad242",
+        "size": 54684179
+      },
+      "portrait": {
+        "file": "剪辑/配解说/十五秒-竖屏-配解说.mp4",
+        "sha256": "ba00efdeb6c925f2ef9c9f1a398f08d528e81ccc52f25e77e4c811d991443d41",
+        "size": 54293368
+      },
+      "ambience": {
+        "file": "配乐/十五秒-桥下拟音.wav",
+        "sha256": "3caed0b46ad7c4d508df0cef3d68a7ffc42fe0e73934a5d0635125d9750619f5",
+        "size": 4320102
+      },
+      "sampleText": {
+        "file": "剪辑/配解说/十五秒-旁白示例.srt",
+        "sha256": "1b23367261b0c8d72cc3b4e66a3bb009f8a8f196f006fad78894a34cf54d9ace",
+        "size": 247
+      },
+      "editList": {
+        "file": "剪辑/配解说/十五秒-剪点.csv",
+        "sha256": "628e13af08623fea69562212cc9829352a884c2bcc3f6534e455f4410ab4bd24",
+        "size": 599
+      }
+    },
+    "fps": 24,
+    "in": 0,
+    "out": 360
+  }
+}

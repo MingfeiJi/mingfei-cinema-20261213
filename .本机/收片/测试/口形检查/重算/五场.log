@@ -1,0 +1,18 @@
+00:02.175  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/05-天亮啦.blend"
+核对 05-天亮啦.blend 486 2 0 []
+00:02.630  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/24-几文钱.blend"
+核对 24-几文钱.blend 671 2 0 []
+00:02.945  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/25-不卖.blend"
+核对 25-不卖.blend 843 2 0 []
+00:03.315  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/镜头/26-送你啦.blend"
+核对 26-送你啦.blend 843 2 0 []
+00:03.846  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-金线开妆.blend"
+核对 花娘-金线开妆.blend 79 1 0 []
+变动 05-天亮啦.blend [('贴图', '3', '2')]
+变动 24-几文钱.blend [('贴图', '3', '2')]
+变动 25-不卖.blend [('贴图', '3', '2')]
+变动 26-送你啦.blend [('贴图', '3', '2')]
+变动 花娘-金线开妆.blend [('贴图', '2', '1')]
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

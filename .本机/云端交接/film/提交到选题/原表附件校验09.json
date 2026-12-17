@@ -1,0 +1,23 @@
+{
+ "name": "日蚀线 · 56 秒满幅 4K.mp4",
+ "rev": 119,
+ "hash": "790c54bc512b6395a4d995dacafcfcb71cf80c2298465cf85b53e34498c0152f",
+ "asset": "5f8a352e8463a6eeacc26acee9f867a24d9f360499d55ac00e9c681a9c77b0b2",
+ "video": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 3840,
+    "height": 2160,
+    "duration": "56.000000"
+   },
+   {
+    "codec_name": "aac",
+    "duration": "56.000000"
+   }
+  ]
+ },
+ "size": 323816900
+}

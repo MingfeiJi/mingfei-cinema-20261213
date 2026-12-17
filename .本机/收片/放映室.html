@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>花过虹桥 · 鸣飞放映室</title>
+<style>
+:root{--bg:#100f0e;--muted:#a09a90;--paper:#f1e7d6;--gold:#e2bf88;--line:#ffffff22;--song:"Songti SC","STSong","Noto Serif CJK SC","Songti TC",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:20px}body{background:radial-gradient(ellipse at 7% -8%,#39261d69,transparent 43%),var(--bg);margin:0;color:var(--paper);font:15px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(1600px,93%);margin:0 auto;padding-bottom:60px}button,a{color:inherit;font:inherit;cursor:pointer}button{background:none;border:0;padding:0}a{text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+button:hover,a:hover{color:#ffe7ae}header,nav,.rail,.pair,.meta,.tags,.smallnav,footer{display:flex;align-items:center}header{padding:23px 0 24px;justify-content:space-between;gap:20px}header a:first-child{display:inline-flex;align-items:center;gap:11px;font:600 20px var(--song);letter-spacing:.18em}
+header svg{color:#d5573c}nav{gap:clamp(18px,3vw,55px);font-size:14px;color:#c6bcb0}nav a:last-child{color:var(--gold)}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) clamp(265px,23.8vw,370px);background:#191714;border:1px solid var(--line)}
+.screen{min-width:0;display:grid;place-items:center;background:#040403;position:relative;aspect-ratio:16/9;align-self:center}
+video{display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:contain;background:#040403}
+.stage.portrait .screen{aspect-ratio:auto;height:min(76vh,918px);background:radial-gradient(ellipse at center,#46332b,#090807 76%)}
+.stage.portrait video{position:relative;max-width:min(42.75vh,516.375px)}
+#err{display:none;z-index:2;padding:30px;background:#211915;text-align:center}
+aside{margin:auto 0;padding:clamp(15px,2.15vw,38px);min-width:0}
+#logo{width:68%;max-width:211px;height:auto;display:block;margin:0 0 9px;filter:brightness(0) invert(94%) sepia(16%) saturate(517%) hue-rotate(339deg)}
+h1,h2,h3{font:600 clamp(23px,2.12vw,39px)/1.37 var(--song);margin:0}
+.meta{color:var(--gold);gap:9px;letter-spacing:.06em;font-size:13px;line-height:1.45}
+#intro{margin:13px 0 18px 0;color:#d1c6b5;line-height:1.8;font:17px/1.82 var(--song)}
+#marks{display:grid;border-top:1px solid var(--line);margin-bottom:1.2rem}
+#marks button{display:grid;grid-template-columns:50px auto 16px;align-items:center;gap:10px;text-align:left;font-size:14px;border-bottom:1px solid var(--line);line-height:1.51;padding:clamp(5px,.72vw,12px) 0;color:#d7cdbd}
+#marks button b{font:500 12px ui-monospace,"SF Mono",monospace;color:#afa494}
+#marks button i{display:block;text-align:center;font:normal 13px var(--song);opacity:0}
+#marks button[aria-current],#marks button[aria-current] b,#marks button:hover{color:var(--gold)}
+#marks button[aria-current] i{opacity:1}
+#take{font-size:13px;border-bottom:1px solid #ad875d;padding:3px 0;color:var(--gold)}
+.rail{gap:9px;flex-wrap:wrap;margin:22px 0 51px}
+.rail button,.tags button{padding:6px 13px;border-radius:3px;border:1px solid #ffffff23;color:#c0b6a8;font-size:14px;transition:color .2s,background .2s}
+button[aria-pressed="true"],.rail button:hover,.tags button:hover{border-color:#b39466;background:#483323;color:#ffe6bb}
+.smallnav{gap:17px;align-items:baseline;margin-bottom:18px}
+.number{color:var(--gold);font:italic 23px Georgia,serif}
+.divider{flex:1;height:1px;background:var(--line);min-width:10px}
+section{margin:54px 0}
+.pair{gap:clamp(22px,4vw,75px)}.pair>div:first-child{flex:1.98;min-width:0}.pair>div:nth-child(2){flex:1.05;min-width:0}
+.compare{width:100%;position:relative;aspect-ratio:16/9;overflow:hidden;isolation:isolate;--pos:47%;background:#191715}
+.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+.compare img+img{clip-path:inset(0 calc(100% - var(--pos)) 0 0)}
+.compare label{position:absolute;top:0;left:var(--pos);height:100%;width:1.5px;background:#ffeba8;pointer-events:none}
+.compare label:before{content:'‹  ›';position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#2b201cd9;border:1px solid #edcf97;border-radius:50%;display:grid;place-items:center;white-space:pre;width:46px;height:46px;font:27px/1.2 Georgia}
+.compare span{position:absolute;top:13px;background:#130c09cf;padding:3px 10px;color:#fff6e4;font-size:13px}
+.compare .old{left:15px}.compare .after{right:15px}
+.compare input{position:absolute;inset:0;height:100%;width:100%;margin:0;opacity:0;cursor:ew-resize;touch-action:pan-y}
+.compare:focus-within{outline:2px solid var(--gold)}
+.tale{max-width:33em;color:#c4b8a8;font:clamp(16px,1.26vw,21px)/1.92 var(--song)}
+a.jump,button.jump{color:var(--gold);display:inline-block;margin:6px 1.6em 4px 0;font-size:14px}
+.tags{gap:8px;flex-wrap:wrap;margin:19px 0 5px}#plate,#detail{width:100%;display:block}#plate{height:auto;background:#211d18}
+.detail{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.detail img{width:100%;display:block;pointer-events:none}
+.detail figure{margin:0;min-width:0}
+.detail figcaption{font-size:14px;color:#c4b6a4;margin:9px 0}
+footer{border-top:1px solid var(--line);padding:23px 0 0;gap:21px;justify-content:space-between;color:var(--muted);font-size:13px;align-items:flex-start}
+footer p{margin:0;max-width:78em}footer a{white-space:nowrap;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:1080px){.stage{grid-template-columns:1fr}aside{padding:21px 27px 24px}#logo{max-width:152px}#intro{font-size:17px;max-width:70ch}#marks{grid-template-columns:1fr 1fr;gap:0 24px}#marks button{padding:12px 0}.pair{align-items:flex-start}.pair>div:first-child{flex:1.43}.tags button{font-size:13px;padding:5px 12px}.tale{margin-top:0}.stage.portrait video{height:100%}}
+@media(max-width:780px){main{width:94%}header{padding:17px 1px;gap:7px}header a:first-child{font-size:17px;letter-spacing:.07em;gap:7px}nav{gap:13px;font-size:13px}header svg{width:23px}nav a:nth-child(2){display:none}.pair{display:grid;gap:15px}aside{padding:18px}h1,h2{font-size:24px}#marks button{font-size:13px;grid-template-columns:43px auto;gap:6px}#marks button i{display:none}#marks{gap:0 12px}#marks button b{font-size:11.5px}#intro{font-size:15px}section{margin:39px 0}.rail{gap:7px;margin:16px 0}.rail button{padding:6px 10px;font-size:13px}.smallnav{gap:9px}.number{font-size:18px}.detail{grid-template-columns:1fr}.tale{margin-bottom:7px}.tags{margin-top:11px}footer{display:block}footer p{margin:14px 0}.stage.portrait .screen{height:min(159vw,72vh)}.stage.portrait video{max-width:100%}}
+@media(max-width:375px){nav a:first-child{display:none}#marks{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<main id="top">
+<header><a href="#top"><svg width="29" height="29" viewBox="-20 -20 40 40" fill="currentColor" aria-hidden="true"><g id="mark"><path d="M0 -1 Q-11 -8 -6 -15 Q-3 -19 0 -15 Q4 -19 6 -15 Q11 -9 0 -1"/></g><use href="#mark" transform="rotate(72)"/><use href="#mark" transform="rotate(144)"/><use href="#mark" transform="rotate(216)"/><use href="#mark" transform="rotate(288)"/><circle fill="#ffe1a3" r="3"/></svg>鸣飞放映室</a>
+<nav><a href="#cast">定妆转台</a><a href="#contrast">首版对比</a><a href="./汴河一日/index.html" target="_blank" rel="noopener">进城漫游 ↗</a></nav></header>
+<div class="stage" id="stage">
+ <div class="screen"><video id="player" controls preload="metadata" playsinline></video><p id="err" role="status">没有找到影片。请将压缩包完整解压，再打开「放映室.html」。</p></div>
+ <aside>
+ <img id="logo" src="设定/08-片名字标.png" alt="花过虹桥"><h1 hidden id="name"></h1>
+ <div class="meta" id="meta"></div><p id="intro"></p>
+ <div id="marks" aria-label="跳到指定镜头"></div>
+ <a href="#" download id="take">下载这支影片 ↓</a>
+ </aside>
+</div>
+<div class="rail" id="films" aria-label="切换影片"></div>
+<section id="contrast">
+ <div class="smallnav"><span class="number">01</span><h2>同一条街，谁在卖花</h2><span class="divider"></span></div>
+ <div class="pair">
+  <div class="compare" id="compare">
+   <img loading="lazy" src="对照/原机位-花摊.jpg" alt="重制后的卖花人和提篮行人">
+   <img loading="lazy" src="对照/首版街道.jpg" alt="首版的街道">
+   <label for="scrub"></label><span class="old">首版</span><span class="after">人物重制</span>
+   <input type="range" min="0" max="100" value="47" id="scrub" aria-label="左右拖动比较首版和人物重制版">
+  </div>
+  <div><p class="tale">把金线拖到最左。第 8.83 秒，左边摊主手里多了花，右边的姑娘提着篮子经过。她们的眉眼、鬓发和衣襟各不相同。</p>
+   <p class="tale">进城后按 5，拖动看花娘的侧脸和耳后。按 6 回到原机位。登船后抬头看，桅杆会从桥腹下穿过去。</p>
+   <a class="jump" href="./对照/街角.html?focus=flower" target="_blank" rel="noopener">并排看两版人脸 ↗</a>
+   <button class="jump" data-open="walk" data-frame="7.4">看完整游览 ↗</button>
+   <a class="jump" href="./对照/街角.html?run=1" target="_blank" rel="noopener">播放 4.3 秒对照 ↗</a>
+   <a class="jump" href="./汴河一日/index.html" target="_blank" rel="noopener">打开三维场景 ↗</a></div>
+ </div>
+</section>
+<section id="cast">
+ <div class="smallnav"><span class="number">02</span><h2>把脸转过去</h2><span class="divider"></span></div>
+ <div class="pair">
+  <div><a id="large" href="定妆/花娘-面部.png" target="_blank" rel="noopener"><img id="plate" loading="lazy" src="定妆/花娘-面部.png" alt="花娘面部三视图"></a></div>
+  <div><p class="tale" id="desc"></p><div class="tags" id="models" aria-label="切换角色和材质"></div>
+  <a class="jump" href="./群像/index.html" target="_blank" rel="noopener">拖动四个人物看一圈 ↗</a><button class="jump" data-open="gold">看金线上色 ↗</button><button class="jump" data-open="spin">看转身赠花 ↗</button>
+  </div>
+ </div>
+</section>
+<section id="plan">
+ <div class="smallnav"><span class="number">03</span><h2>先看三视图，再看动作</h2><span class="divider"></span></div>
+ <div class="detail">
+  <figure><a href="设定/01-花娘-头部三视图.png" target="_blank" rel="noopener"><img loading="lazy" alt="头部参考设定" src="设定/01-花娘-头部三视图.png"></a><figcaption>头部设定 · 正面、斜侧、正侧</figcaption></figure>
+  <figure><a href="设定/02-花娘-全身三视图.png" target="_blank" rel="noopener"><img loading="lazy" alt="全身参考设定" src="设定/02-花娘-全身三视图.png"></a><figcaption>全身设定 · 正面、侧面、背面</figcaption></figure>
+ </div>
+</section>
+<footer><p>角色设定、片名和远景底图用 imagegen 生成。花娘和船工用 Blender 建模、表演和布光。歌词为本片编写，演唱与器乐由本机 ACE-Step 合成。街道漫游使用实时三维模型。<br>三项合辑《从汴河到星海》采用 Alexander Holm 的 <a href="https://archive.org/details/SalamanderGrandPianoV3">Salamander Grand Piano v3</a> 钢琴采样，按 <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> 使用，经过剪切、移调、编排和混音。</p><a href="#top">回到放映厅 ↑</a></footer>
+</main>
+<script>
+const get=id=>document.getElementById(id), player=get('player');
+const story='船过虹桥以前，花娘还留着最后一枝红花。船帮响了两下，她认出了来人。';
+const beats=[[0,'灯下开卷'],[7,'汴河醒来'],[14.083,'一声卖花'],[42.042,'舷边暗号'],[51,'落桅穿桥'],[67.5,'灯起汴京'],[79.542,'这一枝不卖']];
+const line=[
+['mv','正片','花过虹桥','花过虹桥',90,0,story,beats,'放映室剧照'],
+['mobile','竖屏','花过虹桥','花过虹桥-竖屏',90,1,'单独调整摄影机，竖屏里也能同时看到花枝和她的眼睛。',beats,'竖屏封面'],
+['uhd','4K 大屏','花过虹桥 · 4K 先导片','花过虹桥-十五秒横屏-4K',15,0,'3840 × 2160。全屏看开场眼神里的两点灯光，再看夜色里一盏盏离开虹桥的灯。',[[0,'眼神'],[1.375,'过桥'],[4.416,'花瓣落水'],[6.5,'灯市升月'],[10.375,'递花'],[12.792,'题名']],'横屏封面'],
+['short','横屏预告','花过虹桥 · 十五秒','花过虹桥-十五秒横屏',15,0,'听到两下敲船声之后，水里一瓣海棠，转眼间已是万家灯火。',[[0,'两声暗号'],[1.375,'过桥'],[4.416,'花瓣落水'],[6.5,'灯市升月'],[10.375,'递花']],'横屏封面'],
+['pocket','竖屏预告','花过虹桥 · 十五秒','花过虹桥-十五秒竖屏',15,1,'适合在手机上先看。把横竖屏预告来回切，看看同一个瞬间，哪一台摄影机离她更近。',[[0,'两声暗号'],[1.375,'过桥'],[4.416,'花瓣落水'],[6.5,'灯市升月'],[10.375,'递花']],'竖屏封面'],
+['hook','竖屏副歌','花过虹桥 · 副歌','花过虹桥-竖屏副歌',39,1,'从船头掠过虹桥，沿着水里的一瓣花走到灯市。',[[0,'花过虹桥'],[10.916,'花落水面'],[16.5,'满城灯火'],[28.542,'赠花']],'副歌封面'],
+['make','人脸前后','画里卖花人','花娘-从首版到银幕',26.5,1,'同一个街角，先看人物重建，再看泥塑上色，最后回到电影。',[[0,'花娘的眼神'],[1.54,'街角对照'],[5.72,'三视图'],[8.083,'金线开妆'],[14.083,'虹桥灯市']],'人物封面'],
+['walk','汴河漫游','汴河一日','../汴河一日/preview',39,0,'可以登船，也可以站在桥上看船。这里播放的是实时场景的连续录制。',[[0,'汴河远景'],[7.4,'走到花摊'],[11.7,'上虹桥'],[16.4,'漕船落桅'],[22.33,'桥下仰望'],[33.7,'回望汴河']],''],
+['gold','金线开妆','金线开妆','花娘-金线开妆',6,1,'观察同一张脸从素胎到上色的变化。头发、皮肤和衣领共用一个在场景里移动的上色平面。',[[0,'素胎侧影'],[2.53,'发丝显色'],[3.34,'越过鼻尖'],[4.38,'抬眼回望']],''],
+['spin','转身试镜','转身赠花','花娘-转身赠花',7,0,'让她慢慢转身。看鼻梁、下颌、发髻和耳坠在不同角度能否接得住。',[[0,'捧花'],[2.8,'侧脸转正'],[5.2,'向前递花']],''],
+['reel','三项合辑','从汴河到星海','从汴河到星海-人物重制',59,0,'卖花人回头，琴键上错了一个音。五线谱散成光点，带你去看冰环后的日出。',[[0,'探测器'],[2,'汴河一日'],[8.74,'人物近景'],[17,'听见错音'],[28.1,'五线谱散开'],[32,'日蚀线'],[43,'冰环日出']],'']
+];
+let chosen=null,marks=[],version=0;
+function show(id,now=false,offset=0){
+ const row=line.find(x=>x[0]===id);if(!row)return;
+ const same=chosen&&[['mv','mobile'],['short','pocket','uhd']].some(pair=>[chosen[0],id].every(k=>pair.includes(k)));const keep=same?player.currentTime:offset;
+ chosen=row;get('err').style.display='none';get('stage').classList.toggle('portrait',!!row[5]);
+ get('logo').hidden=!['mobile','mv'].includes(id);
+ get('logo').style.display=get('logo').hidden?'none':'block';get('name').hidden=!get('logo').hidden;get('name').textContent=row[2];
+ get('meta').textContent=(row[5]?'竖屏 9∶16':'横屏 16∶9')+'　·　'+row[4]+' 秒';
+ get('intro').textContent=row[6];
+ const src=id==='walk'?'汴河一日/preview.mp4':'成片/'+row[3]+'.mp4';
+ player.poster=row[8]?'发布/'+row[8]+'.jpg':(id==='walk'?'汴河一日/poster.jpg':'');
+ player.src=src;player.setAttribute('aria-label',row[2]);get('take').href=src;get('take').download=(id==='walk'?'汴河一日-人物重制':row[3])+'.mp4';
+ document.querySelectorAll('#films button').forEach(node=>node.setAttribute('aria-pressed',String(node.dataset.id===id)));
+ get('marks').replaceChildren();marks=row[7].map(([t,w])=>{
+ const b=document.createElement('button'),m=Math.floor(t/60);b.innerHTML='<b>'+String(m).padStart(2,'0')+':'+String(Math.floor(t%60)).padStart(2,'0')+'</b><span>'+w+'</span><i>●</i>';b.onclick=()=>{player.currentTime=t;play()};get('marks').append(b);return [b,t]});
+ const token=++version;
+ player.addEventListener('loadedmetadata',()=>{if(token===version&&keep>0)player.currentTime=keep},{once:true});
+ player.load();if(now)play()
+}
+function play(){player.play().catch(()=>{})}
+player.addEventListener('error',()=>get('err').style.display='block')
+player.ontimeupdate=()=>marks.forEach(([node,t],i)=>{if(player.currentTime+.006>=t&&(!marks[i+1]||player.currentTime+.006<marks[i+1][1])) node.setAttribute('aria-current','true');else node.removeAttribute('aria-current')})
+line.forEach(([id,label])=>{const b=document.createElement('button');b.textContent=label;b.dataset.id=id;b.onclick=()=>{if(chosen&&chosen[0]===id){player.currentTime=0;play()}else show(id,true);get('stage').scrollIntoView({block:'nearest'})};get('films').append(b)})
+document.querySelectorAll('[data-open]').forEach(node=>node.onclick=()=>{show(node.dataset.open,true,Number(node.dataset.frame||0));get('stage').scrollIntoView()})
+const scrub=get('scrub');scrub.oninput=()=>{get('compare').style.setProperty('--pos',scrub.value+'%')};
+const people=[
+['花娘','花娘-面部','同一个头模转到正面、斜侧和正侧。看发际贴着鬓角的碎发，再看耳垂下方的坠子。'],
+['罗娘','罗娘-面部','罗娘的眼形和下颌更收，盘发也更低。正面与斜侧对照，可以看清她的脸和花娘有什么区别。'],
+['茶娘','茶娘-面部','茶娘在茶铺里出场。斜着看能认出颧骨的起伏、髻边的白花和耳环。'],
+['船工','船工-面部','船工在桥下敲了两下船帮。抬起头时，额角、鼻背和唇边胡茬跟着光向改变。'],
+['素胎','花娘-泥塑','去掉颜色，只看鼻尖、唇峰和下巴的轮廓。花簪、发髻和耳坠同样有体积。'],
+['全身','花娘-全身','把镜头拉远，检查正面、侧面和背面的衣褶、裙摆与发饰。'],
+['四人','同棚四人','同一个灯棚里并排看四位角色。看围腰、花枝、绑腿和不同颜色的衣摆。']
+];
+people.forEach(([id,src,info],k)=>{const b=document.createElement('button');b.textContent=id;b.onclick=()=>{get('desc').textContent=info;get('large').href=get('plate').src='定妆/'+src+'.png';get('plate').alt=id+'定妆';document.querySelectorAll('#models button').forEach(q=>q.setAttribute('aria-pressed',String(q===b)))};get('models').append(b);if(!k)b.click()})
+const q=new URLSearchParams(location.search);
+const entry=line.find(r=>r[0]===q.get('film'))||line[0];
+const startAt=Math.min(Math.max(Number(q.get('t'))||0,0),entry[4]-.125);
+show(entry[0],false,startAt)
+</script>
+</html>

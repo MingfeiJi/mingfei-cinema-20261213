@@ -1,0 +1,27 @@
+00:00.690  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/一眼汴京/一眼汴京.blend"
+/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/制作/横眼.py:51: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m=bpy.data.materials.new(tag);m.use_nodes=True
+感光宽度和光轴 1 72.936 0.092 0.017
+感光宽度和光轴 45 66.804 0.0274 0.0434
+感光宽度和光轴 83 56.52 0.009 0.066
+感光宽度和光轴 117 57.119 0.0398 0.0571
+感光宽度和光轴 146 77.364 0.045 0.034
+00:06.120  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0044.png'
+横幅试景 44 4.99
+00:09.241  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0062.png'
+横幅试景 62 3.11
+00:11.383  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0074.png'
+横幅试景 74 2.14
+00:15.131  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0083.png'
+横幅试景 83 3.75
+00:18.766  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0105.png'
+横幅试景 105 3.62
+00:21.000  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0122.png'
+横幅试景 122 2.23
+00:25.174  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0134.png'
+横幅试景 134 4.17
+00:28.603  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/一声千里-幕后/检片/瞳里/横向/窗棂/0146.png'
+横幅试景 146 3.42
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

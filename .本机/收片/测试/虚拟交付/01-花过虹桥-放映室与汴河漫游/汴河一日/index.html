@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>汴河一日 · 走进清明上河图</title>
+<link rel="stylesheet" href="src/layout.css"></head>
+<body style="background:#30271f;margin:0;overflow:hidden">
+<canvas id="view" style="display:block;width:100vw;height:100vh"></canvas>
+<div class="blind" id="load">汴 河 一 日</div>
+<header>
+ <div class="title"><strong>汴河一日</strong><i>虹橋</i></div>
+ <div class="tools">
+  <button id="flower" title="花娘近景（5） · 原机位（6）" aria-pressed="false">花摊</button>
+  <button id="guide" title="地标与操作（M）" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="m3 5 6-2 6 2 6-2v16l-6 2-6-2-6 2zM9 3v16m6-14v16"/></svg>图志</button>
+  <button id="sound" title="开关声音（V）" aria-label="开启声音"><svg viewBox="0 0 24 24"><path d="M3 10v4h4l5 4V6L7 10z"/><path id="soundpath" d="m16 10 5 5m0-5-5 5"/></svg></button>
+  <button id="hide" title="隐藏界面（H）" aria-label="隐藏界面"><svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg></button>
+ </div>
+</header>
+<button id="restore" title="显示界面（H）" aria-label="显示界面">＋</button>
+<aside hidden id="panel">
+ <div class="top"><h2>虹桥图志</h2><button id="close" aria-label="关闭">×</button></div>
+ <svg id="map" viewBox="0 0 326 129" aria-label="两岸道路、虹桥、十千脚店和漕船的实时位置">
+ <path d="M0 42 Q52 29 119 39T326 37V96Q222 101 154 93T0 100" fill="#91b4a8"/>
+ <g stroke="#5d705c" fill="none" opacity=".42"><path d="M0 41h326M0 93h326M0 28h326M0 106h326"/><path stroke-dasharray="4 3" d="M77 39v8h172v-8M77 95v-8h172v8"/></g>
+ <path fill="#804c31" d="M148 35h30v64h-30z"/><path stroke="#eac187" stroke-width="21" d="M163 35v64"/>
+ <path fill="#984025" d="M139 118l5-4h38l5 4v9h-48z"/>
+ <g font-size="11.5" fill="#493526"><text x="109" y="59">虹桥</text><text x="195" y="124">十千脚店</text><text x="25" y="73" fill="#355b5d" letter-spacing="4">汴河</text><text x="218" y="20">沿岸街市</text></g>
+ <g id="boatmark"><path fill="#533725" d="M-24 0q6-8 44-5v10q-38 3-44-5z"/><rect x="-2" y="-4" width="16" height="8" fill="#f1c284"/></g>
+ <g id="here"><path d="M0-13 -5-3h10z" fill="#b3381b"/><circle r="4" fill="#b3381b" stroke="#fff1c9" stroke-width="2"/></g></svg>
+ <div id="places">
+  <button data-place="1"><b>壹　十千脚店</b><span>桥头临街，转身便见虹桥</span></button>
+  <button data-place="2"><b>贰　虹桥</b><span>登上木拱，看市集与来船</span></button>
+  <button data-place="3"><b>叁　漕船</b><span>随船落桅、过桥、再立桅</span></button>
+  <button data-place="4"><b>肆　桥下</b><span>从栈道仰看木拱，沿河回望</span></button>
+  <button data-place="5"><b>伍　看花娘</b><span>拖动看侧脸，滚轮拉近</span></button>
+  <button data-place="6"><b>陆　看街景</b><span>回到花摊所在的原机位</span></button>
+ </div>
+ <p>取材自张择端《清明上河图》虹桥段。漕船按过桥情节调度。街巷纵深、栈道、塔影、远山、雨后光色与市声均为演绎补全。</p>
+ <p class="keys">拖动环顾　滚轮变焦　WASD 或方向键走动<br>空格暂停　R 回头　B 登船　H 隐藏　1–6 选景</p>
+</aside>
+<footer>
+ <div class="line">
+  <button id="pause" title="暂停或继续（空格）" aria-label="暂停"><svg viewBox="0 0 24 24"><path id="pausepath" d="M8 5v14m8-14v14"/></svg></button>
+  <nav><button id="tour" class="active">游览</button><button id="walk">步行</button><button id="ride">登船</button><button id="turn">回头</button></nav>
+  <span id="caption">长卷初展</span><span id="hint">拖动环顾　WASD 行走</span>
+ </div>
+ <input id="seek" type="range" step=".01" min="0" max="38.999" value="0" aria-label="游览进度">
+</footer>
+<div id="pad"><button data-key="w">↑</button><button data-key="a">←</button><button data-key="s">↓</button><button data-key="d">→</button></div>
+<div id="toast" aria-live="polite"></div>
+
+<script src="lib/three.js"></script>
+<script src="src/ink.js"></script>
+<script src="src/river.js"></script>
+<script src="src/market.js"></script>
+<script src="src/shore.js"></script>
+<script src="lib/figures.js"></script><script src="lib/clothes.js"></script><script src="src/cast.js"></script><script src="src/wardrobe.js"></script><script src="src/people.js"></script>
+<script src="src/boats.js"></script>
+<script src="src/visit.js"></script>
+<script src="lib/sound.js"></script>
+<script src="src/control.js"></script>
+<script>
+if(!window.ready){
+ const el=document.getElementById('load');
+ document.body.classList.add('clean');el.style.cssText='display:flex;flex-direction:column;justify-content:center;gap:20px;pointer-events:auto;font-size:24px';
+ el.innerHTML='<strong>此浏览器未能启动三维场景</strong><a style="color:#ffdfa3;font-size:17px" href="./preview.mp4">观看实机游览</a>';
+}
+</script>
+</body></html>

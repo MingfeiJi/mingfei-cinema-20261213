@@ -1,0 +1,11 @@
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/成片/花过虹桥-十五秒横屏-4K.mp4: No such file or directory
+Traceback (most recent call last):
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/../测试/大屏核验.py", line 68, in <module>
+    if __name__=='__main__':check()
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/../测试/大屏核验.py", line 23, in check
+    summary=json.loads(sp.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(file)]))
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 424, in check_output
+    return run(*popenargs, stdout=PIPE, timeout=timeout, check=True,
+  File "/Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/lib/python3.9/subprocess.py", line 528, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['ffprobe', '-v', 'error', '-show_streams', '-show_format', '-of', 'json', '/Users/temptrip/Documents/汴河人物-三视图重建-20261213/大屏/成片/花过虹桥-十五秒横屏-4K.mp4']' returned non-zero exit status 1.

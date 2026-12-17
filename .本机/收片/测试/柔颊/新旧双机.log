@@ -1,0 +1,33 @@
+00:21.591  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/25-不卖.blend"
+柔颊检查 花娘 · 面部连续曲面 改点 3392 原曲线差异 0 [] 最大移动 0.4416
+00:24.427  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/25-不卖.blend"
+Info: Saved as "25-不卖.blend"
+柔颊检查 花娘 · 面部连续曲面 改点 3392 原曲线差异 0 [] 最大移动 0.4416
+00:26.190  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/05-天亮啦.blend"
+Info: Saved as "25-不卖.blend"
+柔颊检查 花娘 · 面部连续曲面 改点 3392 原曲线差异 0 [] 最大移动 0.4416
+00:28.513  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/05-天亮啦.blend"
+Info: Saved as "05-天亮啦.blend"
+柔颊检查 花娘 · 面部连续曲面 改点 3392 原曲线差异 0 [] 最大移动 0.4416
+00:30.057  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/正本原样/26-送你啦.blend"
+Info: Saved as "05-天亮啦.blend"
+柔颊检查 花娘 · 面部连续曲面 改点 3392 原曲线差异 0 [] 最大移动 0.4416
+00:31.593  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/片场/镜头/24-几文钱.blend"
+Info: Saved as "26-送你啦.blend"
+柔颊检查 船工 · 面部连续曲面 改点 3468 原曲线差异 1628 [(48712, 130, 92, -43.612, 433.26, 1.564732793161077e-07), (48713, 130, 93, -42.616, 433.389, 1.9390136003494263e-06), (48714, 130, 94, -41.922, 433.477, 4.308304672518827e-06)] 最大移动 0.4418
+Traceback (most recent call last):
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 95, in <module>
+    apply(k,True);apply(k,False)
+    ~~~~~^^^^^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 68, in apply
+    info=[val for ob in bpy.data.objects if (val:=soften(ob))]
+                                                  ~~~~~~^^^^
+  File "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/测试/柔颊.py", line 54, in soften
+    assert len(act)>480 and not errors and peak<2.2
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Error: script failed, file: '测试/柔颊.py', exiting.
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

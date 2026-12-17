@@ -1,0 +1,344 @@
+{
+  "fileCount": 48,
+  "firstCorrect": 48,
+  "multiple": 0,
+  "wrong": [],
+  "report": [
+    {
+      "m": 31,
+      "out": 31,
+      "num": 1,
+      "first": 0.04789115646258504,
+      "correct": true
+    },
+    {
+      "m": 32,
+      "out": 32,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 33,
+      "out": 33,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 34,
+      "out": 34,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 35,
+      "out": 35,
+      "num": 1,
+      "first": 0.1197278911564626,
+      "correct": true
+    },
+    {
+      "m": 36,
+      "out": 36,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 37,
+      "out": 37,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 38,
+      "out": 38,
+      "num": 1,
+      "first": 0.04190476190476191,
+      "correct": true
+    },
+    {
+      "m": 39,
+      "out": 39,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 40,
+      "out": 40,
+      "num": 1,
+      "first": 0.02993197278911565,
+      "correct": true
+    },
+    {
+      "m": 41,
+      "out": 41,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 43,
+      "out": 43,
+      "num": 1,
+      "first": 0.04190476190476191,
+      "correct": true
+    },
+    {
+      "m": 45,
+      "out": 45,
+      "num": 1,
+      "first": 0.035918367346938776,
+      "correct": true
+    },
+    {
+      "m": 47,
+      "out": 47,
+      "num": 1,
+      "first": 0.02993197278911565,
+      "correct": true
+    },
+    {
+      "m": 48,
+      "out": 48,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 50,
+      "out": 50,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 52,
+      "out": 52,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 53,
+      "out": 53,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 54,
+      "out": 54,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 55,
+      "out": 55,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 56,
+      "out": 56,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 57,
+      "out": 57,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 58,
+      "out": 58,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 59,
+      "out": 59,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 60,
+      "out": 60,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 61,
+      "out": 61,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 62,
+      "out": 62,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 63,
+      "out": 63,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 64,
+      "out": 64,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 65,
+      "out": 65,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 66,
+      "out": 66,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 67,
+      "out": 67,
+      "num": 1,
+      "first": 0.04190476190476191,
+      "correct": true
+    },
+    {
+      "m": 69,
+      "out": 69,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 70,
+      "out": 70,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 71,
+      "out": 71,
+      "num": 1,
+      "first": 0.01197278911564626,
+      "correct": true
+    },
+    {
+      "m": 72,
+      "out": 72,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 73,
+      "out": 73,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 74,
+      "out": 74,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 75,
+      "out": 75,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 76,
+      "out": 76,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 77,
+      "out": 77,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 78,
+      "out": 78,
+      "num": 1,
+      "first": 0.02394557823129252,
+      "correct": true
+    },
+    {
+      "m": 79,
+      "out": 79,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 80,
+      "out": 80,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 81,
+      "out": 81,
+      "num": 1,
+      "first": 0.017959183673469388,
+      "correct": true
+    },
+    {
+      "m": 82,
+      "out": 82,
+      "num": 1,
+      "first": 0.035918367346938776,
+      "correct": true
+    },
+    {
+      "m": 83,
+      "out": 83,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    },
+    {
+      "m": 84,
+      "out": 84,
+      "num": 1,
+      "first": 0.00598639455782313,
+      "correct": true
+    }
+  ]
+}

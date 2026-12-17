@@ -1,0 +1,341 @@
+00:00.542  blend            | Read blend: "/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-转身赠花.blend"
+SCENE /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/Blender/花娘-转身赠花.blend 76 True 21 168 missing []
+00:15.446  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00001.png'
+RENDER 1 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00001.png 14.76
+00:29.986  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00002.png'
+RENDER 2 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00002.png 14.543
+00:44.335  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00003.png'
+RENDER 3 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00003.png 14.347
+00:59.474  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00004.png'
+RENDER 4 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00004.png 15.137
+01:14.736  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00005.png'
+RENDER 5 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00005.png 15.257
+01:30.924  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00006.png'
+RENDER 6 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00006.png 16.195
+01:47.380  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00007.png'
+RENDER 7 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00007.png 16.445
+02:02.227  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00008.png'
+RENDER 8 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00008.png 14.857
+02:13.160  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00009.png'
+RENDER 9 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00009.png 10.92
+02:23.833  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00010.png'
+RENDER 10 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00010.png 10.674
+02:36.186  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00011.png'
+RENDER 11 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00011.png 12.348
+02:52.736  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00012.png'
+RENDER 12 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00012.png 16.551
+03:11.176  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00013.png'
+RENDER 13 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00013.png 18.458
+03:25.859  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00014.png'
+RENDER 14 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00014.png 14.656
+03:37.717  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00015.png'
+RENDER 15 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00015.png 11.856
+03:47.642  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00016.png'
+RENDER 16 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00016.png 9.925
+03:57.463  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00017.png'
+RENDER 17 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00017.png 9.82
+04:09.588  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00018.png'
+RENDER 18 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00018.png 12.125
+04:24.200  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00019.png'
+RENDER 19 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00019.png 14.601
+04:41.672  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00020.png'
+RENDER 20 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00020.png 17.469
+04:52.070  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00021.png'
+RENDER 21 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00021.png 10.395
+05:01.915  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00022.png'
+RENDER 22 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00022.png 9.843
+05:13.355  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00023.png'
+RENDER 23 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00023.png 11.436
+05:27.234  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00024.png'
+RENDER 24 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00024.png 13.877
+05:43.648  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00025.png'
+RENDER 25 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00025.png 16.413
+05:53.705  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00026.png'
+RENDER 26 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00026.png 10.142
+06:03.799  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00027.png'
+RENDER 27 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00027.png 10.002
+06:15.428  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00028.png'
+RENDER 28 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00028.png 11.629
+06:29.345  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00029.png'
+RENDER 29 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00029.png 13.914
+06:45.638  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00030.png'
+RENDER 30 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00030.png 16.294
+07:00.753  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00031.png'
+RENDER 31 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00031.png 15.121
+07:11.884  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00032.png'
+RENDER 32 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00032.png 11.119
+07:22.014  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00033.png'
+RENDER 33 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00033.png 10.13
+07:34.533  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00034.png'
+RENDER 34 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00034.png 12.516
+07:52.319  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00035.png'
+RENDER 35 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00035.png 17.791
+08:23.531  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00036.png'
+RENDER 36 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00036.png 31.21
+08:37.084  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00037.png'
+RENDER 37 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00037.png 13.531
+08:48.919  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00038.png'
+RENDER 38 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00038.png 11.833
+09:01.577  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00039.png'
+RENDER 39 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00039.png 12.656
+09:14.061  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00040.png'
+RENDER 40 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00040.png 12.485
+09:26.868  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00041.png'
+RENDER 41 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00041.png 12.805
+09:38.803  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00042.png'
+RENDER 42 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00042.png 11.943
+09:50.610  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00043.png'
+RENDER 43 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00043.png 11.793
+10:02.777  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00044.png'
+RENDER 44 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00044.png 12.169
+10:22.329  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00045.png'
+RENDER 45 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00045.png 19.587
+10:37.251  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00046.png'
+RENDER 46 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00046.png 14.829
+10:49.240  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00047.png'
+RENDER 47 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00047.png 11.985
+11:01.125  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00048.png'
+RENDER 48 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00048.png 11.884
+11:11.955  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00049.png'
+RENDER 49 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00049.png 10.829
+11:26.878  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00050.png'
+RENDER 50 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00050.png 14.921
+11:53.755  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00051.png'
+RENDER 51 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00051.png 26.302
+12:14.961  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00052.png'
+RENDER 52 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00052.png 21.199
+12:38.214  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00053.png'
+RENDER 53 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00053.png 23.23
+13:03.789  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00054.png'
+RENDER 54 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00054.png 24.506
+13:27.602  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00055.png'
+RENDER 55 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00055.png 23.81
+13:46.333  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00056.png'
+RENDER 56 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00056.png 18.699
+14:03.711  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00057.png'
+RENDER 57 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00057.png 17.363
+14:19.216  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00058.png'
+RENDER 58 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00058.png 15.505
+14:32.214  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00059.png'
+RENDER 59 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00059.png 12.995
+14:42.851  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00060.png'
+RENDER 60 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00060.png 10.638
+14:56.160  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00061.png'
+RENDER 61 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00061.png 13.307
+15:07.612  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00062.png'
+RENDER 62 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00062.png 11.45
+15:19.355  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00063.png'
+RENDER 63 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00063.png 11.742
+15:32.143  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00064.png'
+RENDER 64 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00064.png 12.788
+15:42.940  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00065.png'
+RENDER 65 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00065.png 10.796
+15:53.768  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00066.png'
+RENDER 66 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00066.png 10.827
+16:04.872  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00067.png'
+RENDER 67 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00067.png 11.103
+16:18.438  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00068.png'
+RENDER 68 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00068.png 13.564
+16:40.638  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00069.png'
+RENDER 69 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00069.png 22.155
+16:57.437  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00070.png'
+RENDER 70 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00070.png 16.784
+17:15.601  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00071.png'
+RENDER 71 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00071.png 18.174
+17:29.541  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00072.png'
+RENDER 72 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00072.png 13.926
+17:45.911  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00073.png'
+RENDER 73 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00073.png 16.367
+17:57.108  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00074.png'
+RENDER 74 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00074.png 11.198
+18:08.303  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00075.png'
+RENDER 75 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00075.png 11.191
+18:17.643  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00076.png'
+RENDER 76 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00076.png 9.34
+18:26.838  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00077.png'
+RENDER 77 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00077.png 9.195
+18:37.446  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00078.png'
+RENDER 78 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00078.png 10.606
+18:49.104  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00079.png'
+RENDER 79 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00079.png 11.659
+19:02.198  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00080.png'
+RENDER 80 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00080.png 13.091
+19:15.127  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00081.png'
+RENDER 81 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00081.png 12.927
+19:28.688  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00082.png'
+RENDER 82 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00082.png 13.559
+19:41.203  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00083.png'
+RENDER 83 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00083.png 12.516
+19:53.790  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00084.png'
+RENDER 84 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00084.png 12.586
+20:05.988  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00085.png'
+RENDER 85 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00085.png 12.197
+20:18.739  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00086.png'
+RENDER 86 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00086.png 12.749
+20:31.285  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00087.png'
+RENDER 87 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00087.png 12.544
+20:44.554  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00088.png'
+RENDER 88 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00088.png 13.27
+20:58.641  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00089.png'
+RENDER 89 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00089.png 14.084
+21:11.908  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00090.png'
+RENDER 90 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00090.png 13.267
+21:25.283  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00091.png'
+RENDER 91 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00091.png 13.373
+21:35.203  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00092.png'
+RENDER 92 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00092.png 9.921
+21:46.363  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00093.png'
+RENDER 93 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00093.png 11.156
+21:57.212  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00094.png'
+RENDER 94 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00094.png 10.856
+22:06.920  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00095.png'
+RENDER 95 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00095.png 9.696
+22:20.274  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00096.png'
+RENDER 96 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00096.png 13.352
+22:40.603  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00097.png'
+RENDER 97 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00097.png 20.353
+22:58.199  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00098.png'
+RENDER 98 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00098.png 17.483
+23:10.746  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00099.png'
+RENDER 99 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00099.png 12.521
+23:24.056  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00100.png'
+RENDER 100 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00100.png 13.309
+23:38.072  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00101.png'
+RENDER 101 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00101.png 14.015
+23:54.169  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00102.png'
+RENDER 102 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00102.png 16.096
+24:09.700  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00103.png'
+RENDER 103 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00103.png 15.53
+24:26.869  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00104.png'
+RENDER 104 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00104.png 17.17
+24:50.863  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00105.png'
+RENDER 105 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00105.png 24.003
+25:06.547  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00106.png'
+RENDER 106 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00106.png 15.66
+25:19.561  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00107.png'
+RENDER 107 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00107.png 13.017
+25:31.366  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00108.png'
+RENDER 108 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00108.png 11.795
+25:42.395  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00109.png'
+RENDER 109 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00109.png 11.028
+26:01.806  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00110.png'
+RENDER 110 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00110.png 19.46
+26:27.012  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00111.png'
+RENDER 111 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00111.png 25.053
+26:40.260  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00112.png'
+RENDER 112 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00112.png 13.223
+26:50.692  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00113.png'
+RENDER 113 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00113.png 10.432
+27:01.030  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00114.png'
+RENDER 114 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00114.png 10.336
+27:14.246  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00115.png'
+RENDER 115 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00115.png 13.216
+27:32.552  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00116.png'
+RENDER 116 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00116.png 18.301
+27:44.389  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00117.png'
+RENDER 117 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00117.png 11.818
+27:56.144  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00118.png'
+RENDER 118 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00118.png 11.754
+28:09.910  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00119.png'
+RENDER 119 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00119.png 13.765
+28:23.551  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00120.png'
+RENDER 120 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00120.png 13.643
+28:38.002  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00121.png'
+RENDER 121 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00121.png 14.447
+28:50.344  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00122.png'
+RENDER 122 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00122.png 12.342
+29:03.870  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00123.png'
+RENDER 123 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00123.png 13.523
+29:18.498  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00124.png'
+RENDER 124 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00124.png 14.628
+29:33.386  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00125.png'
+RENDER 125 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00125.png 14.886
+29:48.983  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00126.png'
+RENDER 126 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00126.png 15.596
+30:03.692  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00127.png'
+RENDER 127 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00127.png 14.709
+30:12.753  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00128.png'
+RENDER 128 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00128.png 9.06
+30:23.404  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00129.png'
+RENDER 129 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00129.png 10.65
+30:33.774  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00130.png'
+RENDER 130 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00130.png 10.37
+30:43.065  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00131.png'
+RENDER 131 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00131.png 9.291
+30:53.902  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00132.png'
+RENDER 132 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00132.png 10.838
+31:06.013  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00133.png'
+RENDER 133 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00133.png 12.109
+31:16.887  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00134.png'
+RENDER 134 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00134.png 10.872
+31:27.569  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00135.png'
+RENDER 135 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00135.png 10.684
+31:40.499  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00136.png'
+RENDER 136 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00136.png 12.928
+33:41.784  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00137.png'
+RENDER 137 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00137.png 41.807
+34:00.865  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00138.png'
+RENDER 138 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00138.png 19.108
+34:15.873  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00139.png'
+RENDER 139 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00139.png 14.924
+34:43.526  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00140.png'
+RENDER 140 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00140.png 27.653
+34:55.842  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00141.png'
+RENDER 141 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00141.png 12.313
+35:09.458  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00142.png'
+RENDER 142 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00142.png 13.614
+35:23.974  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00143.png'
+RENDER 143 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00143.png 14.516
+35:37.769  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00144.png'
+RENDER 144 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00144.png 13.793
+35:52.935  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00145.png'
+RENDER 145 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00145.png 15.17
+36:08.994  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00146.png'
+RENDER 146 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00146.png 16.053
+36:26.243  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00147.png'
+RENDER 147 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00147.png 17.246
+36:43.834  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00148.png'
+RENDER 148 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00148.png 17.591
+37:01.113  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00149.png'
+RENDER 149 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00149.png 17.29
+37:20.486  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00150.png'
+RENDER 150 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00150.png 19.367
+37:37.255  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00151.png'
+RENDER 151 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00151.png 16.758
+37:54.226  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00152.png'
+RENDER 152 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00152.png 16.972
+38:11.173  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00153.png'
+RENDER 153 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00153.png 16.936
+38:26.989  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00154.png'
+RENDER 154 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00154.png 15.815
+38:41.778  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00155.png'
+RENDER 155 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00155.png 14.789
+38:54.450  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00156.png'
+RENDER 156 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00156.png 12.67
+39:07.053  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00157.png'
+RENDER 157 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00157.png 12.603
+39:17.941  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00158.png'
+RENDER 158 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00158.png 10.886
+39:29.517  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00159.png'
+RENDER 159 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00159.png 11.581
+39:43.245  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00160.png'
+RENDER 160 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00160.png 13.72
+39:55.924  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00161.png'
+RENDER 161 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00161.png 12.682
+40:09.360  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00162.png'
+RENDER 162 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00162.png 13.431
+40:23.766  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00163.png'
+RENDER 163 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00163.png 14.404
+40:38.281  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00164.png'
+RENDER 164 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00164.png 14.514
+40:56.644  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00165.png'
+RENDER 165 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00165.png 18.364
+41:14.549  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00166.png'
+RENDER 166 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00166.png 17.909
+43:02.944  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00167.png'
+RENDER 167 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00167.png 108.291
+43:35.968  render           | Saved: '/Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00168.png'
+RENDER 168 /Users/temptrip/Movies/鸣飞放映室-20261213/.本机/收片/帧/花娘/_00168.png 32.958
+Blender 5.2.1 LTS (hash 9e2066aef7ef built 2026-08-25 01:35:57)
+
+Blender quit

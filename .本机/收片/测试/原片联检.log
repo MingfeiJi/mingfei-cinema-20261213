@@ -1,0 +1,24 @@
+['花娘-从首版到银幕.mp4', 69019718, 1080, 1920, 636, 24, 26.5, '48000', 2, -15.5, -2.0, 11.99, 26, 0, '']
+回看 ['花娘-从首版到银幕.mp4', 69019718, 1080, 1920, 636, 24, 26.5, '48000', 2, -15.5, -2.0, 11.99, 26, 0, '']
+['花过虹桥.mp4', 21, '00:01:13,333', 9.8123, 0.7252, 0.0]
+['花过虹桥-竖屏副歌.mp4', 11, '00:00:22,333', 15.5439, 0.2395, 0.0]
+['花过虹桥-竖屏.mp4', 21, '00:01:13,333', '', '', 0.0]
+['花过虹桥.mp4', 781, 32.5417, 3876, np.float64(0.8047), np.float64(0.8269), 0, '一致']
+['花过虹桥-竖屏.mp4', 781, 32.5417, 6248, np.float64(0.4741), np.float64(0.1474), 0, '一致']
+17 cases [] []
+116 [] []
+Traceback (most recent call last):
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/../测试/取片清单.py", line 115, in <module>
+    if __name__=='__main__':table()
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/../测试/取片清单.py", line 102, in table
+    packages=[{},take(1),take(2)]
+  File "/Users/temptrip/Documents/汴河人物-三视图重建-20261213/测试/打包.py", line 50, in take
+    assert sum(k.startswith(('剪辑/横屏镜头/','剪辑/竖屏镜头/')) and k.endswith('.mp4') for k in items)==54
+AssertionError
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/发布/取片清单.json 13 27 11
+SyntaxError: Non-UTF-8 code starting with '\xe7' in file /Users/temptrip/Documents/汴河人物-三视图重建-20261213/制作/../测试/归档核对.py on line 97, but no encoding declared; see http://python.org/dev/peps/pep-0263/ for details
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/发布/取片清单.json 13 27 11
+验收数据齐备 12
+/Users/temptrip/Documents/汴河人物-三视图重建-20261213/发布/取片清单.json 13 27 11
+01-花过虹桥-放映室与汴河漫游 580 1426087639
+02-花过虹桥-剪辑工程与四条分轨 152 1091570776
